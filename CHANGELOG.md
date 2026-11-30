@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.1, 2026-11-30
+
+- Added a note to the ticker subscription docs in `ws`: the 1 millisecond `raw` interval describes event aggregation, ticker updates are sent at most once every 100 ms, and best bid, best ask or instrument state changes are still sent immediately.
+
 ## v0.4.0, 2026-11-20
 
 - Added `Currencies` (`*[]string`) to `PrivateGetAccountSummariesParams` to request summaries for chosen currencies only.

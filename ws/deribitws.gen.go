@@ -112,6 +112,8 @@ func BookInstrumentNameGroupDepthIntervalAddress(instrumentName, group, depth, i
 //
 // The `interval` parameter controls the frequency of updates: `raw` (finest granularity - events aggregated over a 1 millisecond interval, authorized users only), `100ms` (aggregated every 100 milliseconds), or `agg2` (aggregated every 2 seconds).
 //
+// **Note:** The 1 millisecond value for `raw` describes how events are aggregated, not how often messages are sent. Ticker updates for an instrument are sent at most once every 100 ms, including on the `raw` interval. A change of the best bid or best ask, or of the instrument state, is still sent immediately. Other ticker changes within the 100 ms window are not sent separately. They are included in the next ticker update for the instrument.
+//
 // This is the recommended method for real-time market data updates, as it provides efficient push-based notifications instead of requiring polling.
 //
 // **Note:** `stats.volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late. Trades with delayed publication do not affect `last_price` or the 24-hour `high`, `low` and `price_change`. `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). For spot instruments routed to Coinbase Exchange, `volume_notional`, `volume_usd` and their `_realtime`/`_delayed` breakdowns are omitted from `stats`.
