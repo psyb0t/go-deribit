@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.2, 2026-12-01
+
+- Added a rate limit note to the doc comments of `PublicGetOrderBook`, `PublicGetOrderBookByInstrumentId` and the `public/ticker` method, on `Client`, `ClientInterface`, `ClientWithResponses` and `ClientWithResponsesInterface`. The three endpoints share one limit of 1 request per second with a burst of 5, counted per sub-account when authenticated and per IP address otherwise. Requests over the limit fail with `too_many_requests` (code 10028).
+
 ## v0.4.1, 2026-11-30
 
 - Added a note to the ticker subscription docs in `ws`: the 1 millisecond `raw` interval describes event aggregation, ticker updates are sent at most once every 100 ms, and best bid, best ask or instrument state changes are still sent immediately.
