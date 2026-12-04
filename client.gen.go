@@ -20083,6 +20083,8 @@ type ClientInterface interface {
 	//
 	// Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
 	//
+	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
+	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
 	// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
@@ -20095,6 +20097,8 @@ type ClientInterface interface {
 	// PublicGetLastSettlementsByInstrument performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
 	//
 	// Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
+	//
+	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
 	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
@@ -24458,6 +24462,8 @@ func (c *Client) PublicGetInstruments(ctx context.Context, params *PublicGetInst
 //
 // Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
 //
+// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
+//
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //
 // Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
@@ -24480,6 +24486,8 @@ func (c *Client) PublicGetLastSettlementsByCurrency(ctx context.Context, params 
 // PublicGetLastSettlementsByInstrument performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
 //
 // Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
+//
+// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
 //
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //
@@ -42123,6 +42131,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
 	//
+	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
+	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
 	// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
@@ -42137,6 +42147,8 @@ type ClientWithResponsesInterface interface {
 	// PublicGetLastSettlementsByInstrumentWithResponse performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
 	//
 	// Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
+	//
+	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
 	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
@@ -53970,6 +53982,8 @@ func (c *ClientWithResponses) PublicGetInstrumentsWithResponse(ctx context.Conte
 //
 // Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
 //
+// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
+//
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //
 // Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
@@ -53990,6 +54004,8 @@ func (c *ClientWithResponses) PublicGetLastSettlementsByCurrencyWithResponse(ctx
 // PublicGetLastSettlementsByInstrumentWithResponse performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
 //
 // Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
+//
+// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
 //
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //

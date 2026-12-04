@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.3, 2026-12-04
+
+- Added a "Temporarily disabled" note to the doc comments of `PublicGetLastSettlementsByCurrency` and `PublicGetLastSettlementsByInstrument`, on `Client`, `ClientInterface`, `ClientWithResponses` and `ClientWithResponsesInterface`. Deribit switched both methods off for all connections. REST and WebSocket requests fail with `method_switched_off_by_admin` (code 13025). The note points to `private/get_settlement_history_by_instrument` and `private/get_settlement_history_by_currency` instead.
+
 ## v0.4.2, 2026-12-01
 
 - Added a rate limit note to the doc comments of `PublicGetOrderBook`, `PublicGetOrderBookByInstrumentId` and the `public/ticker` method, on `Client`, `ClientInterface`, `ClientWithResponses` and `ClientWithResponsesInterface`. The three endpoints share one limit of 1 request per second with a burst of 5, counted per sub-account when authenticated and per IP address otherwise. Requests over the limit fail with `too_many_requests` (code 10028).
