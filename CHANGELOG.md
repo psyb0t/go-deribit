@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.4, 2026-12-07
+
+- Updated the doc comments of `UserChangesInstrumentNameIntervalAddressTemplate` and `UserChangesKindCurrencyIntervalAddressTemplate` in `ws`. The `user.changes` channels send notifications that can include `trades`, `orders` and `positions` arrays. The `positions` array carries the updated position for each affected instrument, so callers can skip polling `private/get_positions`.
+
 ## v0.4.3, 2026-12-04
 
 - Added a "Temporarily disabled" note to the doc comments of `PublicGetLastSettlementsByCurrency` and `PublicGetLastSettlementsByInstrument`, on `Client`, `ClientInterface`, `ClientWithResponses` and `ClientWithResponsesInterface`. Deribit switched both methods off for all connections. REST and WebSocket requests fail with `method_switched_off_by_admin` (code 13025). The note points to `private/get_settlement_history_by_instrument` and `private/get_settlement_history_by_currency` instead.

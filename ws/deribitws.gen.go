@@ -567,9 +567,9 @@ func UserOrdersKindCurrencyIntervalAddress(kind, currency, interval string) stri
 
 // UserChangesInstrumentNameIntervalAddressTemplate is the address of the UserChangesInstrumentNameInterval channel with its parameters unfilled.
 //
-// User change stream (orders, trades, and related updates) for a specific instrument.
+// User change stream (orders, trades, and positions) for a specific instrument.
 //
-// This channel provides a consolidated private update stream for your account for the given instrument. Use it when you want a single feed instead of subscribing to orders and trades separately.
+// This channel provides a consolidated private update stream for your account for the given instrument. Each notification can include `trades`, `orders`, and `positions` arrays. The `positions` array carries the updated position for each affected instrument. Use it when you want a single feed instead of subscribing to orders and trades separately, or to receive position updates without polling `private/get_positions`.
 const UserChangesInstrumentNameIntervalAddressTemplate = "user.changes.{instrument_name}.{interval}"
 
 // UserChangesInstrumentNameIntervalAddress returns the address of the UserChangesInstrumentNameInterval channel with its parameters filled in.
@@ -581,9 +581,9 @@ func UserChangesInstrumentNameIntervalAddress(instrumentName, interval string) s
 
 // UserChangesKindCurrencyIntervalAddressTemplate is the address of the UserChangesKindCurrencyInterval channel with its parameters unfilled.
 //
-// User change stream (orders, trades, and related updates) across all instruments for a given kind and currency.
+// User change stream (orders, trades, and positions) across all instruments for a given kind and currency.
 //
-// This channel provides a consolidated private update stream for your account across all matching instruments. Use it when you want a single feed instead of subscribing to orders and trades separately.
+// This channel provides a consolidated private update stream for your account across all matching instruments. Each notification can include `trades`, `orders`, and `positions` arrays. The `positions` array carries the updated position for each affected instrument. Use it when you want a single feed instead of subscribing to orders and trades separately, or to receive position updates without polling `private/get_positions`.
 const UserChangesKindCurrencyIntervalAddressTemplate = "user.changes.{kind}.{currency}.{interval}"
 
 // UserChangesKindCurrencyIntervalAddress returns the address of the UserChangesKindCurrencyInterval channel with its parameters filled in.
