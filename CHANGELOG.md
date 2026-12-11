@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.5, 2026-12-11
+
+- Raised the `go` directive in `go.mod` to 1.26.12. Builds with an older toolchain now need to upgrade. The release fixes three `net/http` vulnerabilities in the Go standard library that `govulncheck` reported: GO-2026-7052, GO-2026-7051 and GO-2026-7049.
+- Moved the development image in `Dockerfile.dev` to `golang:1.26.12-trixie` and updated the Go version note in the setup reference. The exported API is unchanged.
+
 ## v0.4.4, 2026-12-07
 
 - Updated the doc comments of `UserChangesInstrumentNameIntervalAddressTemplate` and `UserChangesKindCurrencyIntervalAddressTemplate` in `ws`. The `user.changes` channels send notifications that can include `trades`, `orders` and `positions` arrays. The `positions` array carries the updated position for each affected instrument, so callers can skip polling `private/get_positions`.

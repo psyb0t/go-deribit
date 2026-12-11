@@ -1,10 +1,10 @@
 # Development image for all Makefile-driven Go checks.
 #
-# Pins the Go 1.26.11 toolchain and carries the linter and security scanners, so
+# Pins the Go 1.26.12 toolchain and carries the linter and security scanners, so
 # `make lint`, `make test` and `make sec` run identically
 # in a local shell and in CI (the pipeline runs every make target inside this
 # image, so there is no host toolchain to drift).
-FROM golang:1.26.11-trixie@sha256:fa340cb59ebeb1d53ac1cccfc334201d938fe5f3458003cccb767096d8e032b8
+FROM golang:1.26.12-trixie@sha256:d4ca7b1da911392371dfaa6475e733b7a6426da36ab8d28ccc7b0899c8191cf9
 
 # The base image records the snapshot.debian.org timestamp it was built from.
 # Installing from that snapshot ties every apt package to the base image digest,
