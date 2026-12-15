@@ -2,6 +2,14 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.5.0, 2026-12-15
+
+- Removed the types `QuoteAsksExecutionInstruction`, `QuoteAsksExecutionInstructionAllOrNone`, `QuoteAsksExecutionInstructionAnyPartOf`, `QuoteBidsExecutionInstruction`, `QuoteBidsExecutionInstructionAllOrNone` and `QuoteBidsExecutionInstructionAnyPartOf`. Use `BlockRfqQuoteLevelExecutionInstruction` and its `AllOrNone` and `AnyPartOf` constants instead.
+- Changed `QuoteAsks` and `QuoteBids` from slices of anonymous structs to `[]BlockRfqQuoteLevel`. Code that built or declared the old anonymous struct type must use `BlockRfqQuoteLevel`. The `ExecutionInstruction` field is now `*BlockRfqQuoteLevelExecutionInstruction`.
+- Added `BlockRfqQuoteLevel` and `BlockRfqQuoteLevelExecutionInstruction`, with a `Valid` method on the enum.
+- Updated the doc comments of `BlockRfq.Asks` and `BlockRfq.Bids`, and the `Asks` and `Bids` fields in `ws`. They are aggregated price levels: each `all_or_none` quote is its own level, and `any_part_of` quotes merge into at most one multi-maker level that appears once their total reaches the Block RFQ amount. After the Block RFQ closes, only the top level is kept.
+- Reworded the `Price`, `Amount` and `ExpiresAt` comments on the `ws` block RFQ taker `AsksItem` and `BidsItem` types to describe levels instead of single quotes.
+
 ## v0.4.5, 2026-12-11
 
 - Raised the `go` directive in `go.mod` to 1.26.12. Builds with an older toolchain now need to upgrade. The release fixes three `net/http` vulnerabilities in the Go standard library that `govulncheck` reported: GO-2026-7052, GO-2026-7051 and GO-2026-7049.

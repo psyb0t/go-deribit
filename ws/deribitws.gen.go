@@ -19751,11 +19751,23 @@ type BlockRfqTakerCurrencySubscriptionMessagePayloadParamsData struct {
 	// This value multiplied by the ratio of a leg gives trade size on that leg.
 	Amount *float64 `json:"amount,omitempty"`
 	// Minimum amount for trading
-	MinTradeAmount *float64                                                            `json:"min_trade_amount,omitempty"`
-	Asks           []BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataAsksItem `json:"asks,omitempty"`
-	Bids           []BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataBidsItem `json:"bids,omitempty"`
-	Legs           []BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataLegsItem `json:"legs,omitempty"`
-	Hedge          *BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataHedge     `json:"hedge,omitempty"`
+	MinTradeAmount *float64 `json:"min_trade_amount,omitempty"`
+	// Best asks of the Block RFQ as aggregated price levels, sorted lowest price first. Visible only to the taker.
+	//
+	// - Each `all_or_none` quote is its own level for the full Block RFQ amount.
+	// - `any_part_of` quotes are combined in price-time priority into one multi-maker level. The level appears only when their total amount reaches the Block RFQ amount; until then it is omitted. At most one `any_part_of` level is returned. Its `price` is the price of the last quote needed to fill the amount.
+	// - The array is empty when there are no levels and during the quote grace period after the Block RFQ is created.
+	// - After the Block RFQ is closed, only the top level at closing time is kept. It stays empty if the Block RFQ closed during the grace period.
+	Asks []BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataAsksItem `json:"asks,omitempty"`
+	// Best bids of the Block RFQ as aggregated price levels, sorted highest price first. Visible only to the taker.
+	//
+	// - Each `all_or_none` quote is its own level for the full Block RFQ amount.
+	// - `any_part_of` quotes are combined in price-time priority into one multi-maker level. The level appears only when their total amount reaches the Block RFQ amount; until then it is omitted. At most one `any_part_of` level is returned. Its `price` is the price of the last quote needed to fill the amount.
+	// - The array is empty when there are no levels and during the quote grace period after the Block RFQ is created.
+	// - After the Block RFQ is closed, only the top level at closing time is kept. It stays empty if the Block RFQ closed during the grace period.
+	Bids  []BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataBidsItem `json:"bids,omitempty"`
+	Legs  []BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataLegsItem `json:"legs,omitempty"`
+	Hedge *BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataHedge     `json:"hedge,omitempty"`
 	// Unique combo identifier
 	ComboID *string `json:"combo_id,omitempty"`
 	// User defined label for the Block RFQ (maximum 64 characters)
@@ -19900,7 +19912,7 @@ func (v BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataState) Validate
 
 type BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataAsksItem struct {
 	Makers []string `json:"makers,omitempty"`
-	// Price of a quote
+	// Price of the level
 	Price *float64 `json:"price,omitempty"`
 	// Timestamp of the last update of the quote (milliseconds since the UNIX epoch)
 	LastUpdateTimestamp *int64 `json:"last_update_timestamp,omitempty"`
@@ -19909,9 +19921,9 @@ type BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataAsksItem struct {
 	// - `"all_or_none (AON)"` - The quote can only be filled entirely or not at all, ensuring that its amount matches the amount specified in the Block RFQ. Additionally, 'all_or_none' quotes have priority over 'any_part_of' quotes at the same price level.
 	// - `"any_part_of (APO)"` - The quote can be filled either partially or fully, with the filled amount potentially being less than the Block RFQ amount.
 	ExecutionInstruction *BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataAsksItemExecutionInstruction `json:"execution_instruction,omitempty"`
-	// This value multiplied by the ratio of a leg gives trade size on that leg.
+	// Amount available at this level, capped at the Block RFQ amount. This value multiplied by the ratio of a leg gives trade size on that leg.
 	Amount *float64 `json:"amount,omitempty"`
-	// The timestamp when the quote expires (milliseconds since the Unix epoch), equal to the earliest expiry of placed quotes
+	// The timestamp when the level expires (milliseconds since the Unix epoch), equal to the earliest expiry of the quotes that form it. Omitted when none of them has an explicit expiry.
 	ExpiresAt *int64 `json:"expires_at,omitempty"`
 }
 
@@ -19969,7 +19981,7 @@ func (v BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataAsksItemExecuti
 
 type BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataBidsItem struct {
 	Makers []string `json:"makers,omitempty"`
-	// Price of a quote
+	// Price of the level
 	Price *float64 `json:"price,omitempty"`
 	// Timestamp of the last update of the quote (milliseconds since the UNIX epoch)
 	LastUpdateTimestamp *int64 `json:"last_update_timestamp,omitempty"`
@@ -19978,9 +19990,9 @@ type BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataBidsItem struct {
 	// - `"all_or_none (AON)"` - The quote can only be filled entirely or not at all, ensuring that its amount matches the amount specified in the Block RFQ. Additionally, 'all_or_none' quotes have priority over 'any_part_of' quotes at the same price level.
 	// - `"any_part_of (APO)"` - The quote can be filled either partially or fully, with the filled amount potentially being less than the Block RFQ amount.
 	ExecutionInstruction *BlockRfqTakerCurrencySubscriptionMessagePayloadParamsDataBidsItemExecutionInstruction `json:"execution_instruction,omitempty"`
-	// This value multiplied by the ratio of a leg gives trade size on that leg.
+	// Amount available at this level, capped at the Block RFQ amount. This value multiplied by the ratio of a leg gives trade size on that leg.
 	Amount *float64 `json:"amount,omitempty"`
-	// The timestamp when the quote expires (milliseconds since the Unix epoch), equal to the earliest expiry of placed quotes
+	// The timestamp when the level expires (milliseconds since the Unix epoch), equal to the earliest expiry of the quotes that form it. Omitted when none of them has an explicit expiry.
 	ExpiresAt *int64 `json:"expires_at,omitempty"`
 }
 
