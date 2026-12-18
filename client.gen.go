@@ -6466,9 +6466,13 @@ type PrivateBuyAndSellResponse struct {
 	// `oco_orders` and `trades` instead. A single regular-order result still uses `order`.
 	Result struct {
 		// OcoOrders The two orders placed by an OCO request; returned instead of order.
-		OcoOrders *[]Order    `json:"oco_orders,omitempty"`
-		Order     *Order      `json:"order,omitempty"`
-		Trades    []UserTrade `json:"trades"`
+		OcoOrders *[]Order `json:"oco_orders,omitempty"`
+		Order     *Order   `json:"order,omitempty"`
+
+		// Trades For spot orders routed to Coinbase Exchange, fills are reported asynchronously.
+		// `trades` can be empty (`[]`) in the initial response even if the order has filled.
+		// Subscribe to `user.trades.{instrument_name}.{interval}` to receive fills.
+		Trades []UserTrade `json:"trades"`
 	} `json:"result"`
 }
 
@@ -6824,7 +6828,11 @@ type PrivateEditResponse struct {
 	// Jsonrpc The JSON-RPC version (2.0)
 	Jsonrpc PrivateEditResponseJsonrpc `json:"jsonrpc"`
 	Result  struct {
-		Order  Order       `json:"order"`
+		Order Order `json:"order"`
+
+		// Trades For spot orders routed to Coinbase Exchange, fills are reported asynchronously.
+		// `trades` can be empty (`[]`) in the edit response even if the order has filled.
+		// Subscribe to `user.trades.{instrument_name}.{interval}` to receive fills.
 		Trades []UserTrade `json:"trades"`
 	} `json:"result"`
 }
@@ -12139,7 +12147,9 @@ type Position struct {
 	// AveragePriceUsd Only for options, average price in USD
 	AveragePriceUsd *float64 `json:"average_price_usd,omitempty"`
 
-	// Delta Delta parameter
+	// Delta Position delta expressed in the instrument's base currency
+	// (e.g., BTC for BTC instruments or AVAX for AVAX_USDC instruments).
+	// This applies to both inverse and linear instruments.
 	Delta float64 `json:"delta"`
 
 	// Direction Direction: `buy`, `sell` or `zero`
@@ -12249,7 +12259,9 @@ type PositionWithOpenOrdersMargin struct {
 	// AveragePriceUsd Only for options, average price in USD
 	AveragePriceUsd *float64 `json:"average_price_usd,omitempty"`
 
-	// Delta Delta parameter
+	// Delta Position delta expressed in the instrument's base currency
+	// (e.g., BTC for BTC instruments or AVAX for AVAX_USDC instruments).
+	// This applies to both inverse and linear instruments.
 	Delta float64 `json:"delta"`
 
 	// Direction Direction: `buy`, `sell` or `zero`

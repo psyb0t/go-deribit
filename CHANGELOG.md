@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.5.1, 2026-12-18
+
+- Documentation only. Doc comments on `Trades` in the `Result` of `PrivateBuyAndSellResponse` and `PrivateEditResponse` now say that spot orders routed to Coinbase Exchange report fills asynchronously. `trades` can be empty in the first response even if the order has filled, so callers should subscribe to `user.trades.{instrument_name}.{interval}`.
+- The doc comment on `Delta` in `Position` and `PositionWithOpenOrdersMargin` now says the value is in the instrument's base currency, for inverse and linear instruments.
+- No exported identifiers changed.
+
 ## v0.5.0, 2026-12-15
 
 - Removed the types `QuoteAsksExecutionInstruction`, `QuoteAsksExecutionInstructionAllOrNone`, `QuoteAsksExecutionInstructionAnyPartOf`, `QuoteBidsExecutionInstruction`, `QuoteBidsExecutionInstructionAllOrNone` and `QuoteBidsExecutionInstructionAnyPartOf`. Use `BlockRfqQuoteLevelExecutionInstruction` and its `AllOrNone` and `AnyPartOf` constants instead.
