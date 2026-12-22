@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.6.0, 2026-12-22
+
+- Breaking: removed the type `Settlement`. Use `UserSettlement` for private settlement history and `PublicSettlement` for public settlement results.
+- Breaking: changed `Settlements` in the `Result` of `PrivateSettlementResponse` from `[]Settlement` to `[]UserSettlement`. Callers that declare or pass `[]Settlement` must switch to `[]UserSettlement`.
+- Changed `Settlements` in the `Result` of `PublicSettlementResponse` to `[]PublicSettlement`. It has the same fields as the old `Settlement`.
+- Added `UserSettlement`. `Funding` is now optional (`*float64`), because it is present only on `settlement` records of perpetual instruments. `Type` is now `SettlementEventType` instead of `SettlementType`.
+- Added `SettlementEventType` with the constants `SettlementEventTypeSettlement`, `SettlementEventTypeDelivery`, `SettlementEventTypeExercise` and `SettlementEventTypeBankruptcy`, and a `Valid` method. `exercise` covers options on futures that deliver into a position in the underlying future.
+- Updated doc comments on the settlement types. `ProfitLoss` and `SessionProfitLoss` in `PublicSettlement` are platform-wide aggregates for the event, not per-account values.
+
 ## v0.5.1, 2026-12-18
 
 - Documentation only. Doc comments on `Trades` in the `Result` of `PrivateBuyAndSellResponse` and `PrivateEditResponse` now say that spot orders routed to Coinbase Exchange report fills asynchronously. `trades` can be empty in the first response even if the order has filled, so callers should subscribe to `user.trades.{instrument_name}.{interval}`.

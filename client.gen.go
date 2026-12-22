@@ -3834,6 +3834,30 @@ func (e SettlementCurrencyWithAnyAndGrouped) Valid() bool {
 	}
 }
 
+// Defines values for SettlementEventType.
+const (
+	SettlementEventTypeBankruptcy SettlementEventType = "bankruptcy"
+	SettlementEventTypeDelivery   SettlementEventType = "delivery"
+	SettlementEventTypeExercise   SettlementEventType = "exercise"
+	SettlementEventTypeSettlement SettlementEventType = "settlement"
+)
+
+// Valid indicates whether the value is a known member of the SettlementEventType enum.
+func (e SettlementEventType) Valid() bool {
+	switch e {
+	case SettlementEventTypeBankruptcy:
+		return true
+	case SettlementEventTypeDelivery:
+		return true
+	case SettlementEventTypeExercise:
+		return true
+	case SettlementEventTypeSettlement:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SettlementType.
 const (
 	SettlementTypeBankruptcy SettlementType = "bankruptcy"
@@ -8339,8 +8363,8 @@ type PrivateSettlementResponse struct {
 		// Continuation Continuation token for pagination.
 		//
 		// Example: xY7T6cutS3t2B9YtaDkE6TS379oKnkzTvmEDUnEUP2Msa9xKWNNaT
-		Continuation Continuation `json:"continuation"`
-		Settlements  []Settlement `json:"settlements"`
+		Continuation Continuation     `json:"continuation"`
+		Settlements  []UserSettlement `json:"settlements"`
 	} `json:"result"`
 }
 
@@ -9449,8 +9473,8 @@ type PublicSettlementResponse struct {
 		// Continuation Continuation token for pagination.
 		//
 		// Example: xY7T6cutS3t2B9YtaDkE6TS379oKnkzTvmEDUnEUP2Msa9xKWNNaT
-		Continuation Continuation `json:"continuation"`
-		Settlements  []Settlement `json:"settlements"`
+		Continuation Continuation       `json:"continuation"`
+		Settlements  []PublicSettlement `json:"settlements"`
 	} `json:"result"`
 }
 
@@ -12382,6 +12406,77 @@ type ProjectedMaintenanceMargin = float64
 // Example: -----BEGIN PUBLIC KEY----- MCowBQYDK2VwAyEApajFN0CSwIaaiIRPiFbiYYvpsLQLSccSLLsKPe984sc= -----END PUBLIC KEY-----
 type PublicKey = string
 
+// PublicSettlement defines model for public_settlement.
+type PublicSettlement struct {
+	// Funded funded amount (bankruptcy only)
+	//
+	// Example: 0
+	Funded *float64 `json:"funded,omitempty"`
+
+	// Funding funding (in base currency; settlement for perpetual product only)
+	//
+	// Example: -0.000002511
+	Funding float64 `json:"funding"`
+
+	// IndexPrice underlying index price at time of event (in quote currency; settlement and delivery only)
+	//
+	// Example: 11008.37
+	IndexPrice float64 `json:"index_price"`
+
+	// InstrumentName instrument name (settlement and delivery only)
+	//
+	// Example: BTC-30MAR18
+	InstrumentName string `json:"instrument_name"`
+
+	// MarkPrice mark price at the settlement time (in quote currency; settlement and delivery only)
+	//
+	// Example: 11000
+	MarkPrice *float64 `json:"mark_price,omitempty"`
+
+	// Position position size (in quote currency; settlement and delivery only)
+	//
+	// Example: 1000
+	Position float64 `json:"position"`
+
+	// ProfitLoss Platform-wide aggregate realized profit and loss for this settlement event, in base currency. This is the sum of the realized P&L of every position holder at the settlement or delivery price , it is **not** a per-account value. Present for `settlement` and `delivery` types only.
+	//
+	// Example: 0
+	ProfitLoss *float64 `json:"profit_loss,omitempty"`
+
+	// SessionBankruptcy value of session bankruptcy (in base currency; bankruptcy only)
+	//
+	// Example: 0.001160788
+	SessionBankruptcy *float64 `json:"session_bankruptcy,omitempty"`
+
+	// SessionProfitLoss Platform-wide aggregate total session profit and loss for this settlement event, in base currency. This is the sum of each position holder's session P&L (combining realized and unrealized components) across all users who held positions in the instrument , it is **not** a per-account value.
+	//
+	// Example: 0.001160788
+	SessionProfitLoss float64 `json:"session_profit_loss"`
+
+	// SessionTax total amount of paid taxes/fees (in base currency; bankruptcy only)
+	//
+	// Example: -0.001160788
+	SessionTax *float64 `json:"session_tax,omitempty"`
+
+	// SessionTaxRate rate of paid taxes/fees (in base currency; bankruptcy only)
+	//
+	// Example: 0.000103333
+	SessionTaxRate *float64 `json:"session_tax_rate,omitempty"`
+
+	// Socialized the amount of the socialized losses (in base currency; bankruptcy only)
+	//
+	// Example: -0.001160788
+	Socialized *float64 `json:"socialized,omitempty"`
+
+	// Timestamp The timestamp (milliseconds since the Unix epoch)
+	//
+	// Example: 1536569522277
+	Timestamp Timestamp `json:"timestamp"`
+
+	// Type The type of settlement event. `settlement`: daily settlement of futures and perpetual positions at 08:00 UTC, converting unrealized profit and loss into realized profit and loss (option positions do not settle). `delivery`: one-time expiration of a futures or options contract at 08:00 UTC, closing any remaining open position at the delivery price (does not apply to perpetual or spot instruments). `bankruptcy`: historical only; no longer produced.
+	Type SettlementType `json:"type"`
+}
+
 // PublicTrade defines model for public_trade.
 type PublicTrade struct {
 	// Amount Trade amount. For perpetual and inverse futures the amount is in USD units. For options and linear futures it is the underlying base currency coin.
@@ -12523,84 +12618,16 @@ type Role string
 // Example: 0.1
 type Rpl = float64
 
-// Settlement defines model for settlement.
-type Settlement struct {
-	// Funded funded amount (bankruptcy only)
-	//
-	// Example: 0
-	Funded *float64 `json:"funded,omitempty"`
-
-	// Funding funding (in base currency ; settlement for perpetual product only)
-	//
-	// Example: -0.000002511
-	Funding float64 `json:"funding"`
-
-	// IndexPrice underlying index price at time of event (in quote currency; settlement and delivery only)
-	//
-	// Example: 11008.37
-	IndexPrice float64 `json:"index_price"`
-
-	// InstrumentName instrument name (settlement and delivery only)
-	//
-	// Example: BTC-30MAR18
-	InstrumentName string `json:"instrument_name"`
-
-	// MarkPrice mark price for at the settlement time (in quote currency; settlement and delivery only)
-	//
-	// Example: 11000
-	MarkPrice *float64 `json:"mark_price,omitempty"`
-
-	// Position position size (in quote currency; settlement and delivery only)
-	//
-	// Example: 1000
-	Position float64 `json:"position"`
-
-	// ProfitLoss Platform-wide aggregate realized profit and loss for this settlement event, in base currency. This is the sum of the realized P&L of every position holder at the settlement or delivery price , it is **not** a per-account value. Present for `settlement` and `delivery` types only.
-	//
-	// Example: 0
-	ProfitLoss *float64 `json:"profit_loss,omitempty"`
-
-	// SessionBankruptcy value of session bankruptcy (in base currency; bankruptcy only)
-	//
-	// Example: 0.001160788
-	SessionBankruptcy *float64 `json:"session_bankruptcy,omitempty"`
-
-	// SessionProfitLoss Platform-wide aggregate total session profit and loss for this settlement event, in base currency. This is the sum of each position holder's session P&L (combining realized and unrealized components) across all users who held positions in the instrument , it is **not** a per-account value.
-	//
-	// Example: 0.001160788
-	SessionProfitLoss float64 `json:"session_profit_loss"`
-
-	// SessionTax total amount of paid taxes/fees (in base currency; bankruptcy only)
-	//
-	// Example: -0.001160788
-	SessionTax *float64 `json:"session_tax,omitempty"`
-
-	// SessionTaxRate rate of paid taxes/fees (in base currency; bankruptcy only)
-	//
-	// Example: 0.000103333
-	SessionTaxRate *float64 `json:"session_tax_rate,omitempty"`
-
-	// Socialized the amount of the socialized losses (in base currency; bankruptcy only)
-	//
-	// Example: -0.001160788
-	Socialized *float64 `json:"socialized,omitempty"`
-
-	// Timestamp The timestamp (milliseconds since the Unix epoch)
-	//
-	// Example: 1536569522277
-	Timestamp Timestamp `json:"timestamp"`
-
-	// Type The type of settlement event. `settlement`: daily settlement of futures and perpetual positions at 08:00 UTC, converting unrealized profit and loss into realized profit and loss (option positions do not settle). `delivery`: one-time expiration of a futures or options contract at 08:00 UTC, closing any remaining open position at the delivery price (does not apply to perpetual or spot instruments). `bankruptcy`.
-	Type SettlementType `json:"type"`
-}
-
 // SettlementCurrencyWithAnyAndGrouped Currency name or `"any"` if don't care or `"grouped"` if grouped by currencies
 type SettlementCurrencyWithAnyAndGrouped string
+
+// SettlementEventType The type of settlement event. `settlement`: daily settlement of futures and perpetual positions at 08:00 UTC, converting unrealized profit and loss into realized profit and loss (option positions do not settle). `delivery`: one-time expiration of a futures or options contract at 08:00 UTC, closing any remaining open position at the delivery price (does not apply to perpetual or spot instruments). `exercise`: expiration of an option on a futures contract, delivered into a position in the underlying future; it cannot be used as the `type` filter. `bankruptcy`: historical only; no longer produced.
+type SettlementEventType string
 
 // SettlementPrice Optional (not added for spot). The settlement price for the instrument. Only when `state = open`
 type SettlementPrice = float64
 
-// SettlementType The type of settlement event. `settlement`: daily settlement of futures and perpetual positions at 08:00 UTC, converting unrealized profit and loss into realized profit and loss (option positions do not settle). `delivery`: one-time expiration of a futures or options contract at 08:00 UTC, closing any remaining open position at the delivery price (does not apply to perpetual or spot instruments). `bankruptcy`.
+// SettlementType The type of settlement event. `settlement`: daily settlement of futures and perpetual positions at 08:00 UTC, converting unrealized profit and loss into realized profit and loss (option positions do not settle). `delivery`: one-time expiration of a futures or options contract at 08:00 UTC, closing any remaining open position at the delivery price (does not apply to perpetual or spot instruments). `bankruptcy`: historical only; no longer produced.
 type SettlementType string
 
 // SimpleOrderType Order type filter: `all`, `limit`, `trigger_all`, `stop`, `take`, or `trailing_stop`.
@@ -13159,6 +13186,77 @@ type Usd = float64
 //
 // Example: 57874
 type UserId = int
+
+// UserSettlement defines model for user_settlement.
+type UserSettlement struct {
+	// Funded funded amount (historical `bankruptcy` records only; no longer produced)
+	//
+	// Example: 0
+	Funded *float64 `json:"funded,omitempty"`
+
+	// Funding Funding paid or received by the user in the settlement session (in settlement currency). Present only on `settlement` records of perpetual instruments.
+	//
+	// Example: -0.000002511
+	Funding *float64 `json:"funding,omitempty"`
+
+	// IndexPrice Underlying index price at the time of the event (in quote currency). For `delivery` and `exercise`, the delivery price. Settlement, delivery and exercise only.
+	//
+	// Example: 11008.37
+	IndexPrice float64 `json:"index_price"`
+
+	// InstrumentName Instrument name (settlement, delivery and exercise only)
+	//
+	// Example: BTC-30MAR18
+	InstrumentName string `json:"instrument_name"`
+
+	// MarkPrice Mark price at the settlement time (in quote currency). For `delivery` and `exercise`, the price at which the position was closed. Settlement, delivery and exercise only.
+	//
+	// Example: 11000
+	MarkPrice *float64 `json:"mark_price,omitempty"`
+
+	// Position The user's position size in the instrument at the time of the event. For futures, in quote currency; for options, in contracts. Negative for short positions. Settlement, delivery and exercise only.
+	//
+	// Example: 1000
+	Position float64 `json:"position"`
+
+	// ProfitLoss The user's profit and loss in this instrument from this event, in the instrument's settlement currency. For `settlement`, the P&L from the change in mark price since the previous settlement (or since the position was opened, if later); funding is reported separately in `funding`. For `delivery` and `exercise`, the P&L from closing the position at the delivery price. Settlement, delivery and exercise only.
+	//
+	// Example: -0.001783937
+	ProfitLoss *float64 `json:"profit_loss,omitempty"`
+
+	// SessionBankruptcy value of session bankruptcy (in base currency; historical `bankruptcy` records only; no longer produced)
+	//
+	// Example: 0.001160788
+	SessionBankruptcy *float64 `json:"session_bankruptcy,omitempty"`
+
+	// SessionProfitLoss Platform-wide value, **not** the user's P&L: the total profit of all accounts that ended the settlement session with a net profit, in settlement currency. Each account's P&L is netted across all instruments settled in the session, and accounts with a net loss are excluded. The same value is returned on every record from the same session. The user's own result is in `profit_loss`.
+	//
+	// Example: 4587.697221535
+	SessionProfitLoss float64 `json:"session_profit_loss"`
+
+	// SessionTax total amount of paid taxes/fees (in base currency; historical `bankruptcy` records only; no longer produced)
+	//
+	// Example: -0.001160788
+	SessionTax *float64 `json:"session_tax,omitempty"`
+
+	// SessionTaxRate rate of paid taxes/fees (in base currency; historical `bankruptcy` records only; no longer produced)
+	//
+	// Example: 0.000103333
+	SessionTaxRate *float64 `json:"session_tax_rate,omitempty"`
+
+	// Socialized the amount of the socialized losses (in base currency; historical `bankruptcy` records only; no longer produced)
+	//
+	// Example: -0.001160788
+	Socialized *float64 `json:"socialized,omitempty"`
+
+	// Timestamp The timestamp (milliseconds since the Unix epoch)
+	//
+	// Example: 1536569522277
+	Timestamp Timestamp `json:"timestamp"`
+
+	// Type The type of settlement event. `settlement`: daily settlement of futures and perpetual positions at 08:00 UTC, converting unrealized profit and loss into realized profit and loss (option positions do not settle). `delivery`: one-time expiration of a futures or options contract at 08:00 UTC, closing any remaining open position at the delivery price (does not apply to perpetual or spot instruments). `exercise`: expiration of an option on a futures contract, delivered into a position in the underlying future; it cannot be used as the `type` filter. `bankruptcy`: historical only; no longer produced.
+	Type SettlementEventType `json:"type"`
+}
 
 // UserTrade defines model for user_trade.
 type UserTrade struct {
@@ -18861,7 +18959,9 @@ type ClientInterface interface {
 
 	// PrivateGetSettlementHistoryByCurrency performs a GET /private/get_settlement_history_by_currency (the `PrivateGetSettlementHistoryByCurrency` operationId) request.
 	//
-	// Retrieves settlement, delivery, and bankruptcy events that have affected your account for a specific currency.
+	// Retrieves settlement, delivery, and exercise events that have affected your account for a specific currency.
+	//
+	// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
@@ -18874,7 +18974,9 @@ type ClientInterface interface {
 
 	// PrivateGetSettlementHistoryByInstrument performs a GET /private/get_settlement_history_by_instrument (the `PrivateGetSettlementHistoryByInstrument` operationId) request.
 	//
-	// Retrieves settlement, delivery, and bankruptcy events for a specific instrument that have affected your account.
+	// Retrieves settlement, delivery, and exercise events for a specific instrument that have affected your account.
+	//
+	// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
@@ -22450,7 +22552,9 @@ func (c *Client) PrivateGetRewardEligibility(ctx context.Context, reqEditors ...
 
 // PrivateGetSettlementHistoryByCurrency performs a GET /private/get_settlement_history_by_currency (the `PrivateGetSettlementHistoryByCurrency` operationId) request.
 //
-// Retrieves settlement, delivery, and bankruptcy events that have affected your account for a specific currency.
+// Retrieves settlement, delivery, and exercise events that have affected your account for a specific currency.
+//
+// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 //
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //
@@ -22473,7 +22577,9 @@ func (c *Client) PrivateGetSettlementHistoryByCurrency(ctx context.Context, para
 
 // PrivateGetSettlementHistoryByInstrument performs a GET /private/get_settlement_history_by_instrument (the `PrivateGetSettlementHistoryByInstrument` operationId) request.
 //
-// Retrieves settlement, delivery, and bankruptcy events for a specific instrument that have affected your account.
+// Retrieves settlement, delivery, and exercise events for a specific instrument that have affected your account.
+//
+// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 //
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //
@@ -40751,7 +40857,9 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateGetSettlementHistoryByCurrencyWithResponse performs a GET /private/get_settlement_history_by_currency (the `PrivateGetSettlementHistoryByCurrency` operationId) request.
 	//
-	// Retrieves settlement, delivery, and bankruptcy events that have affected your account for a specific currency.
+	// Retrieves settlement, delivery, and exercise events that have affected your account for a specific currency.
+	//
+	// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
@@ -40766,7 +40874,9 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateGetSettlementHistoryByInstrumentWithResponse performs a GET /private/get_settlement_history_by_instrument (the `PrivateGetSettlementHistoryByInstrument` operationId) request.
 	//
-	// Retrieves settlement, delivery, and bankruptcy events for a specific instrument that have affected your account.
+	// Retrieves settlement, delivery, and exercise events for a specific instrument that have affected your account.
+	//
+	// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 	//
 	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 	//
@@ -52128,7 +52238,9 @@ func (c *ClientWithResponses) PrivateGetRewardEligibilityWithResponse(ctx contex
 
 // PrivateGetSettlementHistoryByCurrencyWithResponse performs a GET /private/get_settlement_history_by_currency (the `PrivateGetSettlementHistoryByCurrency` operationId) request.
 //
-// Retrieves settlement, delivery, and bankruptcy events that have affected your account for a specific currency.
+// Retrieves settlement, delivery, and exercise events that have affected your account for a specific currency.
+//
+// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 //
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //
@@ -52149,7 +52261,9 @@ func (c *ClientWithResponses) PrivateGetSettlementHistoryByCurrencyWithResponse(
 
 // PrivateGetSettlementHistoryByInstrumentWithResponse performs a GET /private/get_settlement_history_by_instrument (the `PrivateGetSettlementHistoryByInstrument` operationId) request.
 //
-// Retrieves settlement, delivery, and bankruptcy events for a specific instrument that have affected your account.
+// Retrieves settlement, delivery, and exercise events for a specific instrument that have affected your account.
+//
+// **Account values:** `position`, `profit_loss` and `funding` are your account's own values. `session_profit_loss` is the exception: it is a platform-wide value, the same on every record from the same settlement session.
 //
 // **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
 //
