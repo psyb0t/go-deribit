@@ -1,9 +1,8 @@
 # Imported by
 
-`github.com/psyb0t/go-deribit` is imported by **0 package(s)**.
+The importer count for `github.com/psyb0t/go-deribit` could not be read from
+[pkg.go.dev](https://pkg.go.dev/github.com/psyb0t/go-deribit?tab=importedby) on this run.
 
-Generated from [pkg.go.dev](https://pkg.go.dev/github.com/psyb0t/go-deribit?tab=importedby). Lists only PUBLIC packages that
-pkg.go.dev has crawled -- private and uncrawled importers are invisible here,
-and the crawl lags publication by days.
-
-No importers found.
+This is reported as `unknown` rather than `0` on purpose: a module that
+nothing imports and a page that could not be parsed are different facts,
+and rendering the second as the first would look exactly like data.
