@@ -720,6 +720,21 @@ func (e PrivateGetAffiliateProgramInfoResponseJsonrpc) Valid() bool {
 	}
 }
 
+// Defines values for PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpc.
+const (
+	PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpcN20 PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpc = "2.0"
+)
+
+// Valid indicates whether the value is a known member of the PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpc enum.
+func (e PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpc) Valid() bool {
+	switch e {
+	case PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpcN20:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PrivateGetBlockRfqMakersResponseJsonrpc.
 const (
 	PrivateGetBlockRfqMakersResponseJsonrpcN20 PrivateGetBlockRfqMakersResponseJsonrpc = "2.0"
@@ -945,6 +960,39 @@ const (
 func (e PrivateGetDepositsResponseJsonrpc) Valid() bool {
 	switch e {
 	case PrivateGetDepositsResponseJsonrpcN20:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PrivateGetDepositsResponseResultData1ClearanceState.
+const (
+	PrivateGetDepositsResponseResultData1ClearanceStatePending PrivateGetDepositsResponseResultData1ClearanceState = "pending"
+	PrivateGetDepositsResponseResultData1ClearanceStateSuccess PrivateGetDepositsResponseResultData1ClearanceState = "success"
+)
+
+// Valid indicates whether the value is a known member of the PrivateGetDepositsResponseResultData1ClearanceState enum.
+func (e PrivateGetDepositsResponseResultData1ClearanceState) Valid() bool {
+	switch e {
+	case PrivateGetDepositsResponseResultData1ClearanceStatePending:
+		return true
+	case PrivateGetDepositsResponseResultData1ClearanceStateSuccess:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PrivateGetDepositsResponseResultData1State.
+const (
+	PrivateGetDepositsResponseResultData1StateCompleted PrivateGetDepositsResponseResultData1State = "completed"
+)
+
+// Valid indicates whether the value is a known member of the PrivateGetDepositsResponseResultData1State enum.
+func (e PrivateGetDepositsResponseResultData1State) Valid() bool {
+	switch e {
+	case PrivateGetDepositsResponseResultData1StateCompleted:
 		return true
 	default:
 		return false
@@ -1494,6 +1542,21 @@ const (
 func (e PrivateSetAddressRequiresSecurityKeyResponseJsonrpc) Valid() bool {
 	switch e {
 	case PrivateSetAddressRequiresSecurityKeyResponseJsonrpcN20:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpc.
+const (
+	PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpcN20 PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpc = "2.0"
+)
+
+// Valid indicates whether the value is a known member of the PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpc enum.
+func (e PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpc) Valid() bool {
+	switch e {
+	case PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpcN20:
 		return true
 	default:
 		return false
@@ -2127,21 +2190,6 @@ const (
 func (e PublicListApiKeysResponseJsonrpc) Valid() bool {
 	switch e {
 	case PublicListApiKeysResponseJsonrpcN20:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PublicSettlementResponseJsonrpc.
-const (
-	PublicSettlementResponseJsonrpcN20 PublicSettlementResponseJsonrpc = "2.0"
-)
-
-// Valid indicates whether the value is a known member of the PublicSettlementResponseJsonrpc enum.
-func (e PublicSettlementResponseJsonrpc) Valid() bool {
-	switch e {
-	case PublicSettlementResponseJsonrpcN20:
 		return true
 	default:
 		return false
@@ -2837,15 +2885,12 @@ func (e CurrencyWithAprCoinType) Valid() bool {
 
 // Defines values for CustodyName.
 const (
-	CustodyNameCobo   CustodyName = "cobo"
 	CustodyNameCopper CustodyName = "copper"
 )
 
 // Valid indicates whether the value is a known member of the CustodyName enum.
 func (e CustodyName) Valid() bool {
 	switch e {
-	case CustodyNameCobo:
-		return true
 	case CustodyNameCopper:
 		return true
 	default:
@@ -4734,6 +4779,21 @@ func (e PrivateEnableCancelOnDisconnectParamsScope) Valid() bool {
 	}
 }
 
+// Defines values for PrivateGetAddressBookParamsCurrency1.
+const (
+	PrivateGetAddressBookParamsCurrency1All PrivateGetAddressBookParamsCurrency1 = "all"
+)
+
+// Valid indicates whether the value is a known member of the PrivateGetAddressBookParamsCurrency1 enum.
+func (e PrivateGetAddressBookParamsCurrency1) Valid() bool {
+	switch e {
+	case PrivateGetAddressBookParamsCurrency1All:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PrivateGetBlockRfqsParamsState.
 const (
 	PrivateGetBlockRfqsParamsStateCancelled PrivateGetBlockRfqsParamsState = "cancelled"
@@ -4815,6 +4875,21 @@ func (e PrivateGetMarginsParamsAmountType) Valid() bool {
 	case PrivateGetMarginsParamsAmountTypeBase:
 		return true
 	case PrivateGetMarginsParamsAmountTypeQuote:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PrivateRemoveFromAddressBookParamsCurrency1.
+const (
+	PrivateRemoveFromAddressBookParamsCurrency1All PrivateRemoveFromAddressBookParamsCurrency1 = "all"
+)
+
+// Valid indicates whether the value is a known member of the PrivateRemoveFromAddressBookParamsCurrency1 enum.
+func (e PrivateRemoveFromAddressBookParamsCurrency1) Valid() bool {
+	switch e {
+	case PrivateRemoveFromAddressBookParamsCurrency1All:
 		return true
 	default:
 		return false
@@ -5088,6 +5163,21 @@ func (e PrivateToggleSubaccountLoginParamsState) Valid() bool {
 	}
 }
 
+// Defines values for PrivateUpdateInAddressBookParamsCurrency1.
+const (
+	PrivateUpdateInAddressBookParamsCurrency1All PrivateUpdateInAddressBookParamsCurrency1 = "all"
+)
+
+// Valid indicates whether the value is a known member of the PrivateUpdateInAddressBookParamsCurrency1 enum.
+func (e PrivateUpdateInAddressBookParamsCurrency1) Valid() bool {
+	switch e {
+	case PrivateUpdateInAddressBookParamsCurrency1All:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PrivateUpdateInAddressBookParamsEntityType.
 const (
 	PrivateUpdateInAddressBookParamsEntityTypeIndividual   PrivateUpdateInAddressBookParamsEntityType = "individual"
@@ -5256,72 +5346,42 @@ func (e PublicGetIndexChartDataParamsRange) Valid() bool {
 	}
 }
 
-// Defines values for PublicGetOrderBookParamsDepth.
+// Defines values for PublicGetLastTradesByCurrencyParamsOptionKind.
 const (
-	PublicGetOrderBookParamsDepthN1     PublicGetOrderBookParamsDepth = 1
-	PublicGetOrderBookParamsDepthN10    PublicGetOrderBookParamsDepth = 10
-	PublicGetOrderBookParamsDepthN100   PublicGetOrderBookParamsDepth = 100
-	PublicGetOrderBookParamsDepthN1000  PublicGetOrderBookParamsDepth = 1000
-	PublicGetOrderBookParamsDepthN10000 PublicGetOrderBookParamsDepth = 10000
-	PublicGetOrderBookParamsDepthN20    PublicGetOrderBookParamsDepth = 20
-	PublicGetOrderBookParamsDepthN5     PublicGetOrderBookParamsDepth = 5
-	PublicGetOrderBookParamsDepthN50    PublicGetOrderBookParamsDepth = 50
+	PublicGetLastTradesByCurrencyParamsOptionKindAny  PublicGetLastTradesByCurrencyParamsOptionKind = "any"
+	PublicGetLastTradesByCurrencyParamsOptionKindCall PublicGetLastTradesByCurrencyParamsOptionKind = "call"
+	PublicGetLastTradesByCurrencyParamsOptionKindPut  PublicGetLastTradesByCurrencyParamsOptionKind = "put"
 )
 
-// Valid indicates whether the value is a known member of the PublicGetOrderBookParamsDepth enum.
-func (e PublicGetOrderBookParamsDepth) Valid() bool {
+// Valid indicates whether the value is a known member of the PublicGetLastTradesByCurrencyParamsOptionKind enum.
+func (e PublicGetLastTradesByCurrencyParamsOptionKind) Valid() bool {
 	switch e {
-	case PublicGetOrderBookParamsDepthN1:
+	case PublicGetLastTradesByCurrencyParamsOptionKindAny:
 		return true
-	case PublicGetOrderBookParamsDepthN10:
+	case PublicGetLastTradesByCurrencyParamsOptionKindCall:
 		return true
-	case PublicGetOrderBookParamsDepthN100:
-		return true
-	case PublicGetOrderBookParamsDepthN1000:
-		return true
-	case PublicGetOrderBookParamsDepthN10000:
-		return true
-	case PublicGetOrderBookParamsDepthN20:
-		return true
-	case PublicGetOrderBookParamsDepthN5:
-		return true
-	case PublicGetOrderBookParamsDepthN50:
+	case PublicGetLastTradesByCurrencyParamsOptionKindPut:
 		return true
 	default:
 		return false
 	}
 }
 
-// Defines values for PublicGetOrderBookByInstrumentIdParamsDepth.
+// Defines values for PublicGetLastTradesByCurrencyAndTimeParamsOptionKind.
 const (
-	PublicGetOrderBookByInstrumentIdParamsDepthN1     PublicGetOrderBookByInstrumentIdParamsDepth = 1
-	PublicGetOrderBookByInstrumentIdParamsDepthN10    PublicGetOrderBookByInstrumentIdParamsDepth = 10
-	PublicGetOrderBookByInstrumentIdParamsDepthN100   PublicGetOrderBookByInstrumentIdParamsDepth = 100
-	PublicGetOrderBookByInstrumentIdParamsDepthN1000  PublicGetOrderBookByInstrumentIdParamsDepth = 1000
-	PublicGetOrderBookByInstrumentIdParamsDepthN10000 PublicGetOrderBookByInstrumentIdParamsDepth = 10000
-	PublicGetOrderBookByInstrumentIdParamsDepthN20    PublicGetOrderBookByInstrumentIdParamsDepth = 20
-	PublicGetOrderBookByInstrumentIdParamsDepthN5     PublicGetOrderBookByInstrumentIdParamsDepth = 5
-	PublicGetOrderBookByInstrumentIdParamsDepthN50    PublicGetOrderBookByInstrumentIdParamsDepth = 50
+	PublicGetLastTradesByCurrencyAndTimeParamsOptionKindAny  PublicGetLastTradesByCurrencyAndTimeParamsOptionKind = "any"
+	PublicGetLastTradesByCurrencyAndTimeParamsOptionKindCall PublicGetLastTradesByCurrencyAndTimeParamsOptionKind = "call"
+	PublicGetLastTradesByCurrencyAndTimeParamsOptionKindPut  PublicGetLastTradesByCurrencyAndTimeParamsOptionKind = "put"
 )
 
-// Valid indicates whether the value is a known member of the PublicGetOrderBookByInstrumentIdParamsDepth enum.
-func (e PublicGetOrderBookByInstrumentIdParamsDepth) Valid() bool {
+// Valid indicates whether the value is a known member of the PublicGetLastTradesByCurrencyAndTimeParamsOptionKind enum.
+func (e PublicGetLastTradesByCurrencyAndTimeParamsOptionKind) Valid() bool {
 	switch e {
-	case PublicGetOrderBookByInstrumentIdParamsDepthN1:
+	case PublicGetLastTradesByCurrencyAndTimeParamsOptionKindAny:
 		return true
-	case PublicGetOrderBookByInstrumentIdParamsDepthN10:
+	case PublicGetLastTradesByCurrencyAndTimeParamsOptionKindCall:
 		return true
-	case PublicGetOrderBookByInstrumentIdParamsDepthN100:
-		return true
-	case PublicGetOrderBookByInstrumentIdParamsDepthN1000:
-		return true
-	case PublicGetOrderBookByInstrumentIdParamsDepthN10000:
-		return true
-	case PublicGetOrderBookByInstrumentIdParamsDepthN20:
-		return true
-	case PublicGetOrderBookByInstrumentIdParamsDepthN5:
-		return true
-	case PublicGetOrderBookByInstrumentIdParamsDepthN50:
+	case PublicGetLastTradesByCurrencyAndTimeParamsOptionKindPut:
 		return true
 	default:
 		return false
@@ -5349,51 +5409,96 @@ func (e PublicGetSupportedIndexNamesParamsType) Valid() bool {
 	}
 }
 
-// Defines values for PublicGetTradingviewChartDataParamsResolution.
+// Defines values for PublicGetTradingviewChartDataParamsResolution0.
 const (
-	PublicGetTradingviewChartDataParamsResolutionD    PublicGetTradingviewChartDataParamsResolution = "D"
-	PublicGetTradingviewChartDataParamsResolutionN1   PublicGetTradingviewChartDataParamsResolution = "1"
-	PublicGetTradingviewChartDataParamsResolutionN10  PublicGetTradingviewChartDataParamsResolution = "10"
-	PublicGetTradingviewChartDataParamsResolutionN120 PublicGetTradingviewChartDataParamsResolution = "120"
-	PublicGetTradingviewChartDataParamsResolutionN15  PublicGetTradingviewChartDataParamsResolution = "15"
-	PublicGetTradingviewChartDataParamsResolutionN180 PublicGetTradingviewChartDataParamsResolution = "180"
-	PublicGetTradingviewChartDataParamsResolutionN1D  PublicGetTradingviewChartDataParamsResolution = "1D"
-	PublicGetTradingviewChartDataParamsResolutionN3   PublicGetTradingviewChartDataParamsResolution = "3"
-	PublicGetTradingviewChartDataParamsResolutionN30  PublicGetTradingviewChartDataParamsResolution = "30"
-	PublicGetTradingviewChartDataParamsResolutionN360 PublicGetTradingviewChartDataParamsResolution = "360"
-	PublicGetTradingviewChartDataParamsResolutionN5   PublicGetTradingviewChartDataParamsResolution = "5"
-	PublicGetTradingviewChartDataParamsResolutionN60  PublicGetTradingviewChartDataParamsResolution = "60"
-	PublicGetTradingviewChartDataParamsResolutionN720 PublicGetTradingviewChartDataParamsResolution = "720"
+	PublicGetTradingviewChartDataParamsResolution0D    PublicGetTradingviewChartDataParamsResolution0 = "D"
+	PublicGetTradingviewChartDataParamsResolution0N1   PublicGetTradingviewChartDataParamsResolution0 = "1"
+	PublicGetTradingviewChartDataParamsResolution0N10  PublicGetTradingviewChartDataParamsResolution0 = "10"
+	PublicGetTradingviewChartDataParamsResolution0N120 PublicGetTradingviewChartDataParamsResolution0 = "120"
+	PublicGetTradingviewChartDataParamsResolution0N15  PublicGetTradingviewChartDataParamsResolution0 = "15"
+	PublicGetTradingviewChartDataParamsResolution0N180 PublicGetTradingviewChartDataParamsResolution0 = "180"
+	PublicGetTradingviewChartDataParamsResolution0N1D  PublicGetTradingviewChartDataParamsResolution0 = "1D"
+	PublicGetTradingviewChartDataParamsResolution0N3   PublicGetTradingviewChartDataParamsResolution0 = "3"
+	PublicGetTradingviewChartDataParamsResolution0N30  PublicGetTradingviewChartDataParamsResolution0 = "30"
+	PublicGetTradingviewChartDataParamsResolution0N360 PublicGetTradingviewChartDataParamsResolution0 = "360"
+	PublicGetTradingviewChartDataParamsResolution0N5   PublicGetTradingviewChartDataParamsResolution0 = "5"
+	PublicGetTradingviewChartDataParamsResolution0N60  PublicGetTradingviewChartDataParamsResolution0 = "60"
+	PublicGetTradingviewChartDataParamsResolution0N720 PublicGetTradingviewChartDataParamsResolution0 = "720"
 )
 
-// Valid indicates whether the value is a known member of the PublicGetTradingviewChartDataParamsResolution enum.
-func (e PublicGetTradingviewChartDataParamsResolution) Valid() bool {
+// Valid indicates whether the value is a known member of the PublicGetTradingviewChartDataParamsResolution0 enum.
+func (e PublicGetTradingviewChartDataParamsResolution0) Valid() bool {
 	switch e {
-	case PublicGetTradingviewChartDataParamsResolutionD:
+	case PublicGetTradingviewChartDataParamsResolution0D:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN1:
+	case PublicGetTradingviewChartDataParamsResolution0N1:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN10:
+	case PublicGetTradingviewChartDataParamsResolution0N10:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN120:
+	case PublicGetTradingviewChartDataParamsResolution0N120:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN15:
+	case PublicGetTradingviewChartDataParamsResolution0N15:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN180:
+	case PublicGetTradingviewChartDataParamsResolution0N180:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN1D:
+	case PublicGetTradingviewChartDataParamsResolution0N1D:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN3:
+	case PublicGetTradingviewChartDataParamsResolution0N3:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN30:
+	case PublicGetTradingviewChartDataParamsResolution0N30:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN360:
+	case PublicGetTradingviewChartDataParamsResolution0N360:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN5:
+	case PublicGetTradingviewChartDataParamsResolution0N5:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN60:
+	case PublicGetTradingviewChartDataParamsResolution0N60:
 		return true
-	case PublicGetTradingviewChartDataParamsResolutionN720:
+	case PublicGetTradingviewChartDataParamsResolution0N720:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PublicGetTradingviewChartDataParamsResolution1.
+const (
+	PublicGetTradingviewChartDataParamsResolution1N1   PublicGetTradingviewChartDataParamsResolution1 = 1
+	PublicGetTradingviewChartDataParamsResolution1N10  PublicGetTradingviewChartDataParamsResolution1 = 10
+	PublicGetTradingviewChartDataParamsResolution1N120 PublicGetTradingviewChartDataParamsResolution1 = 120
+	PublicGetTradingviewChartDataParamsResolution1N15  PublicGetTradingviewChartDataParamsResolution1 = 15
+	PublicGetTradingviewChartDataParamsResolution1N180 PublicGetTradingviewChartDataParamsResolution1 = 180
+	PublicGetTradingviewChartDataParamsResolution1N3   PublicGetTradingviewChartDataParamsResolution1 = 3
+	PublicGetTradingviewChartDataParamsResolution1N30  PublicGetTradingviewChartDataParamsResolution1 = 30
+	PublicGetTradingviewChartDataParamsResolution1N360 PublicGetTradingviewChartDataParamsResolution1 = 360
+	PublicGetTradingviewChartDataParamsResolution1N5   PublicGetTradingviewChartDataParamsResolution1 = 5
+	PublicGetTradingviewChartDataParamsResolution1N60  PublicGetTradingviewChartDataParamsResolution1 = 60
+	PublicGetTradingviewChartDataParamsResolution1N720 PublicGetTradingviewChartDataParamsResolution1 = 720
+)
+
+// Valid indicates whether the value is a known member of the PublicGetTradingviewChartDataParamsResolution1 enum.
+func (e PublicGetTradingviewChartDataParamsResolution1) Valid() bool {
+	switch e {
+	case PublicGetTradingviewChartDataParamsResolution1N1:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N10:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N120:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N15:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N180:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N3:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N30:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N360:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N5:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N60:
+		return true
+	case PublicGetTradingviewChartDataParamsResolution1N720:
 		return true
 	default:
 		return false
@@ -6800,8 +6905,8 @@ type PrivateDepositAddressResponse struct {
 	// Jsonrpc The JSON-RPC version (2.0)
 	Jsonrpc PrivateDepositAddressResponseJsonrpc `json:"jsonrpc"`
 
-	// Result Object if address is created, null otherwise
-	Result PrivateDepositAddressResponse_Result `json:"result"`
+	// Result Deposit address object, or `null` when the account has no deposit address for the requested currency (and network, for Coinbase wallet type accounts)
+	Result *PrivateDepositAddressResponse_Result `json:"result"`
 }
 
 // PrivateDepositAddressResponseJsonrpc The JSON-RPC version (2.0)
@@ -6826,7 +6931,7 @@ type PrivateDepositAddressResponseResult0 struct {
 	Type WalletAddressType `json:"type"`
 }
 
-// PrivateDepositAddressResponse_Result Object if address is created, null otherwise
+// PrivateDepositAddressResponse_Result Deposit address object, or `null` when the account has no deposit address for the requested currency (and network, for Coinbase wallet type accounts)
 type PrivateDepositAddressResponse_Result struct {
 	union json.RawMessage
 }
@@ -6918,6 +7023,21 @@ type PrivateGetAffiliateProgramInfoResponse struct {
 
 // PrivateGetAffiliateProgramInfoResponseJsonrpc The JSON-RPC version (2.0)
 type PrivateGetAffiliateProgramInfoResponseJsonrpc string
+
+// PrivateGetBlockRfqAccountQuoteLimitsResponse defines model for PrivateGetBlockRfqAccountQuoteLimitsResponse.
+type PrivateGetBlockRfqAccountQuoteLimitsResponse struct {
+	// Id The id that was sent in the request
+	Id *int `json:"id,omitempty"`
+
+	// Jsonrpc The JSON-RPC version (2.0)
+	Jsonrpc PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpc `json:"jsonrpc"`
+
+	// Result List of configured Block RFQ account quote limit entries. Empty when no matching limits exist.
+	Result []BlockRfqAccountQuoteLimit `json:"result"`
+}
+
+// PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpc The JSON-RPC version (2.0)
+type PrivateGetBlockRfqAccountQuoteLimitsResponseJsonrpc string
 
 // PrivateGetBlockRfqMakersResponse defines model for PrivateGetBlockRfqMakersResponse.
 type PrivateGetBlockRfqMakersResponse struct {
@@ -7307,12 +7427,89 @@ type PrivateGetDepositsResponse struct {
 		//
 		// Example: 101
 		Count ResultCount `json:"count"`
-		Data  []Deposit   `json:"data"`
+
+		// Data Deposits, newest first within each group. Legacy wallet type accounts receive legacy deposit objects. Coinbase wallet type accounts receive Coinbase deposit objects first, followed by their historical legacy deposit objects.
+		Data []PrivateGetDepositsResponse_Result_Data_Item `json:"data"`
 	} `json:"result"`
 }
 
 // PrivateGetDepositsResponseJsonrpc The JSON-RPC version (2.0)
 type PrivateGetDepositsResponseJsonrpc string
+
+// PrivateGetDepositsResponseResultData1 Deposit of a Coinbase wallet type account. Fields that are not set are omitted from the response.
+type PrivateGetDepositsResponseResultData1 struct {
+	// Address Deposit address that received the funds
+	//
+	// Example: <WALLET_ADDRESS>
+	Address *string `json:"address,omitempty"`
+
+	// Amount Amount of funds in given currency
+	//
+	// Example: 1
+	Amount CurrencyAmount `json:"amount"`
+
+	// ClearanceState Compliance clearance state of the deposit, `success` or `pending`
+	ClearanceState *PrivateGetDepositsResponseResultData1ClearanceState `json:"clearance_state,omitempty"`
+
+	// Currency Currency, i.e `"BTC"`, `"ETH"`, `"USDC"`
+	Currency Currency `json:"currency"`
+
+	// DestinationTag Destination tag / memo of the deposit
+	DestinationTag *string `json:"destination_tag,omitempty"`
+
+	// Network Network resource name of the deposit (e.g. `"networks/ethereum-mainnet"`)
+	//
+	// Example: networks/ethereum-mainnet
+	Network *string `json:"network,omitempty"`
+
+	// NetworkDisplayName Human-readable name of the network (e.g. `"Ethereum"`)
+	//
+	// Example: Ethereum
+	NetworkDisplayName *string `json:"network_display_name,omitempty"`
+
+	// Note Note attached to the deposit; empty string when not set
+	Note string `json:"note"`
+
+	// ReceivedTimestamp The timestamp (milliseconds since the Unix epoch)
+	//
+	// Example: 1536569522277
+	ReceivedTimestamp Timestamp `json:"received_timestamp"`
+
+	// SourceAddress Address the funds were sent from
+	SourceAddress *string `json:"source_address,omitempty"`
+
+	// State State of the deposit
+	State PrivateGetDepositsResponseResultData1State `json:"state"`
+
+	// TransactionId Hash of the on-chain transaction
+	TransactionId *string `json:"transaction_id,omitempty"`
+
+	// TransferIdem Idempotency identifier of the transfer at the custodian
+	//
+	// Example: <CUSTODIAN_TRANSFER_ID>
+	TransferIdem *string `json:"transfer_idem,omitempty"`
+
+	// UpdatedTimestamp The timestamp (milliseconds since the Unix epoch)
+	//
+	// Example: 1536569522277
+	UpdatedTimestamp Timestamp `json:"updated_timestamp"`
+
+	// Uuid Unique identifier (UUID7) of the deposit
+	//
+	// Example: <DEPOSIT_ID>
+	Uuid string `json:"uuid"`
+}
+
+// PrivateGetDepositsResponseResultData1ClearanceState Compliance clearance state of the deposit, `success` or `pending`
+type PrivateGetDepositsResponseResultData1ClearanceState string
+
+// PrivateGetDepositsResponseResultData1State State of the deposit
+type PrivateGetDepositsResponseResultData1State string
+
+// PrivateGetDepositsResponse_Result_Data_Item defines model for PrivateGetDepositsResponse.Result.Data.Item.
+type PrivateGetDepositsResponse_Result_Data_Item struct {
+	union json.RawMessage
+}
 
 // PrivateGetEmailLanguageResponse defines model for PrivateGetEmailLanguageResponse.
 type PrivateGetEmailLanguageResponse struct {
@@ -7903,7 +8100,7 @@ type PrivateGetSubaccountsDetailsResponse struct {
 			// Example: SLIB-370
 			TriggerOrderId *string `json:"trigger_order_id,omitempty"`
 
-			// TriggerPrice Trigger price (Only for future trigger orders)
+			// TriggerPrice Trigger price (Only for trigger orders)
 			TriggerPrice *TriggerPrice `json:"trigger_price,omitempty"`
 
 			// TriggerReferencePrice The price of the given trigger at the time when the order was placed (Only for trailing trigger orders)
@@ -8119,13 +8316,20 @@ type PrivateGetWithdrawalsResponse struct {
 		// Count Total number of results available
 		//
 		// Example: 101
-		Count ResultCount  `json:"count"`
-		Data  []Withdrawal `json:"data"`
+		Count ResultCount `json:"count"`
+
+		// Data Withdrawals, newest first within each group. Legacy wallet type accounts receive legacy withdrawal objects. Coinbase wallet type accounts receive Coinbase withdrawal objects first, followed by their historical legacy withdrawal objects.
+		Data []PrivateGetWithdrawalsResponse_Result_Data_Item `json:"data"`
 	} `json:"result"`
 }
 
 // PrivateGetWithdrawalsResponseJsonrpc The JSON-RPC version (2.0)
 type PrivateGetWithdrawalsResponseJsonrpc string
+
+// PrivateGetWithdrawalsResponse_Result_Data_Item defines model for PrivateGetWithdrawalsResponse.Result.Data.Item.
+type PrivateGetWithdrawalsResponse_Result_Data_Item struct {
+	union json.RawMessage
+}
 
 // PrivateListAddressBeneficiariesResponse defines model for PrivateListAddressBeneficiariesResponse.
 type PrivateListAddressBeneficiariesResponse struct {
@@ -8274,6 +8478,21 @@ type PrivateSetAddressRequiresSecurityKeyResponseJsonrpc string
 type PrivateSetAddressRequiresSecurityKeyResponse_Result struct {
 	union json.RawMessage
 }
+
+// PrivateSetBlockRfqAccountQuoteLimitsResponse defines model for PrivateSetBlockRfqAccountQuoteLimitsResponse.
+type PrivateSetBlockRfqAccountQuoteLimitsResponse struct {
+	// Id The id that was sent in the request
+	Id *int `json:"id,omitempty"`
+
+	// Jsonrpc The JSON-RPC version (2.0)
+	Jsonrpc PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpc `json:"jsonrpc"`
+
+	// Result Single-element list containing the saved quote limit entry, or an empty array when the entry was removed (`allowed: true` with `max_amount` and `max_spread` omitted).
+	Result []BlockRfqAccountQuoteLimit `json:"result"`
+}
+
+// PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpc The JSON-RPC version (2.0)
+type PrivateSetBlockRfqAccountQuoteLimitsResponseJsonrpc string
 
 // PrivateSetCoinbaseSubaccountWithdrawalsAllowedResponse defines model for PrivateSetCoinbaseSubaccountWithdrawalsAllowedResponse.
 type PrivateSetCoinbaseSubaccountWithdrawalsAllowedResponse struct {
@@ -9456,30 +9675,11 @@ type PublicListApiKeysResponse struct {
 
 	// Jsonrpc The JSON-RPC version (2.0)
 	Jsonrpc PublicListApiKeysResponseJsonrpc `json:"jsonrpc"`
-	Result  []ApiKey                         `json:"result"`
+	Result  []ListedApiKey                   `json:"result"`
 }
 
 // PublicListApiKeysResponseJsonrpc The JSON-RPC version (2.0)
 type PublicListApiKeysResponseJsonrpc string
-
-// PublicSettlementResponse defines model for PublicSettlementResponse.
-type PublicSettlementResponse struct {
-	// Id The id that was sent in the request
-	Id *int `json:"id,omitempty"`
-
-	// Jsonrpc The JSON-RPC version (2.0)
-	Jsonrpc PublicSettlementResponseJsonrpc `json:"jsonrpc"`
-	Result  struct {
-		// Continuation Continuation token for pagination.
-		//
-		// Example: xY7T6cutS3t2B9YtaDkE6TS379oKnkzTvmEDUnEUP2Msa9xKWNNaT
-		Continuation Continuation       `json:"continuation"`
-		Settlements  []PublicSettlement `json:"settlements"`
-	} `json:"result"`
-}
-
-// PublicSettlementResponseJsonrpc The JSON-RPC version (2.0)
-type PublicSettlementResponseJsonrpc string
 
 // PublicStatusResponse defines model for PublicStatusResponse.
 type PublicStatusResponse struct {
@@ -9620,7 +9820,7 @@ type TickerNotification struct {
 	// EstimatedDeliveryPrice Estimated delivery price for the market. For more details, see Contract Specification > General Documentation > Expiration Price
 	//
 	// Example: 11628.81
-	EstimatedDeliveryPrice EstimatedDeliveryPrice `json:"estimated_delivery_price"`
+	EstimatedDeliveryPrice *EstimatedDeliveryPrice `json:"estimated_delivery_price,omitempty"`
 
 	// Funding8h Funding 8h (perpetual only)
 	Funding8h *Funding8h `json:"funding_8h,omitempty"`
@@ -9700,7 +9900,7 @@ type TickerNotification struct {
 	MinPrice MinPrice `json:"min_price"`
 
 	// OpenInterest The total amount of outstanding contracts in the corresponding amount units. For perpetual and inverse futures the amount is in USD units. For options and linear futures it is the underlying base currency coin. Always reported with an 8-hour delay, i.e. the open interest as of 8 hours ago, regardless of trade type (on-screen, Block Trade or Block RFQ).
-	OpenInterest OpenInterest `json:"open_interest"`
+	OpenInterest *OpenInterest `json:"open_interest,omitempty"`
 
 	// SettlementPrice Optional (not added for spot). The settlement price for the instrument. Only when `state = open`
 	SettlementPrice *SettlementPrice `json:"settlement_price,omitempty"`
@@ -9753,11 +9953,19 @@ type TickerNotificationWithBidsAndAsks struct {
 	BidIv *BidIv `json:"bid_iv,omitempty"`
 	Bids  Bids   `json:"bids"`
 
+	// ChangeId Order-book change identifier.
+	ChangeId int `json:"change_id"`
+
 	// CurrentFunding Current funding (perpetual only)
 	CurrentFunding *CurrentFunding `json:"current_funding,omitempty"`
 
 	// DeliveryPrice The settlement price for the instrument. Only when `state = closed`
 	DeliveryPrice *DeliveryPrice `json:"delivery_price,omitempty"`
+
+	// EstimatedDeliveryPrice Estimated delivery price for the market. For more details, see Contract Specification > General Documentation > Expiration Price
+	//
+	// Example: 11628.81
+	EstimatedDeliveryPrice *EstimatedDeliveryPrice `json:"estimated_delivery_price,omitempty"`
 
 	// Funding8h Funding 8h (perpetual only)
 	Funding8h *Funding8h `json:"funding_8h,omitempty"`
@@ -9831,7 +10039,7 @@ type TickerNotificationWithBidsAndAsks struct {
 	MinPrice MinPrice `json:"min_price"`
 
 	// OpenInterest The total amount of outstanding contracts in the corresponding amount units. For perpetual and inverse futures the amount is in USD units. For options and linear futures it is the underlying base currency coin. Always reported with an 8-hour delay, i.e. the open interest as of 8 hours ago, regardless of trade type (on-screen, Block Trade or Block RFQ).
-	OpenInterest OpenInterest `json:"open_interest"`
+	OpenInterest *OpenInterest `json:"open_interest,omitempty"`
 
 	// SettlementPrice Optional (not added for spot). The settlement price for the instrument. Only when `state = open`
 	SettlementPrice *SettlementPrice `json:"settlement_price,omitempty"`
@@ -10381,6 +10589,32 @@ type BlockRfqRole string
 // BlockRfqState State of the Block RFQ
 type BlockRfqState string
 
+// BlockRfqAccountQuoteLimit defines model for block_rfq_account_quote_limit.
+type BlockRfqAccountQuoteLimit struct {
+	// Allowed Whether Block RFQ quoting is allowed for this `(currency_pair, instrument_kind)`.
+	//
+	// Example: true
+	Allowed bool `json:"allowed"`
+
+	// CurrencyPair Lowercase underscore-separated currency pair (for example, `"btc_usd"`).
+	//
+	// Example: btc_usd
+	CurrencyPair string `json:"currency_pair"`
+
+	// InstrumentKind Instrument kind: `"future"`, `"option"`, `"spot"`, `"future_combo"`, `"option_combo"`
+	InstrumentKind Kind `json:"instrument_kind"`
+
+	// MaxAmount Maximum aggregated open quote amount in the same direction for this `(currency_pair, instrument_kind)`, in leg trade-size units (USD for perpetual and inverse futures; base currency for options and linear futures). `null` when unset.
+	//
+	// Example: 100000
+	MaxAmount *float64 `json:"max_amount"`
+
+	// MaxSpread Maximum allowed deviation from the instrument's mark (reference) price in basis points (`1` bps = `0.01%`), rounded to the instrument's order-book tick size. `null` when unset.
+	//
+	// Example: 50
+	MaxSpread *int `json:"max_spread"`
+}
+
 // BlockRfqCurrency Currency, i.e `"BTC"`, `"ETH"`, `"USDC"`
 type BlockRfqCurrency string
 
@@ -10614,7 +10848,7 @@ type BookSummary struct {
 	// Example: 0.12344
 	CurrentFunding *float64 `json:"current_funding,omitempty"`
 
-	// EstimatedDeliveryPrice Optional (only for derivatives). Estimated delivery price for the market.
+	// EstimatedDeliveryPrice Estimated delivery price for the market, or `null` when not applicable (for example on spot instruments).
 	//
 	// Example: 11628.81
 	EstimatedDeliveryPrice *float64 `json:"estimated_delivery_price,omitempty"`
@@ -11199,19 +11433,10 @@ type CustodyAccount struct {
 	// Name Custody name
 	Name CustodyName `json:"name"`
 
-	// PendingWithdrawalAddres New withdrawal address that will be used after 'withdrawal_address_change'
-	PendingWithdrawalAddres *string `json:"pending_withdrawal_addres,omitempty"`
-
 	// PendingWithdrawalBalance Amount of funds in given currency
 	//
 	// Example: 1
 	PendingWithdrawalBalance CurrencyAmount `json:"pending_withdrawal_balance"`
-
-	// WithdrawalAddress Address that is used for withdrawals
-	WithdrawalAddress *string `json:"withdrawal_address,omitempty"`
-
-	// WithdrawalAddressChange UNIX timestamp after when new withdrawal address will be used for withdrawals
-	WithdrawalAddressChange *float64 `json:"withdrawal_address_change,omitempty"`
 }
 
 // CustodyName Custody name
@@ -11723,6 +11948,58 @@ type LegStructure = []struct {
 // LegStructureDirection Direction: `buy`, or `sell`
 type LegStructureDirection string
 
+// ListedApiKey defines model for listed_api_key.
+type ListedApiKey struct {
+	// ClientId Client identifier used for authentication
+	//
+	// Example: IY2D68DS
+	ClientId ClientId `json:"client_id"`
+
+	// ClientSecret Client secret or MD5 fingerprint of public key used for authentication
+	//
+	// Example: P9Z_c73KaBPwpoTVfsXzehAhjhdJn5kM7Zlz_hhDhE8
+	ClientSecret *ClientSecret `json:"client_secret,omitempty"`
+
+	// Default Informs whether this api key is default (field is deprecated and will be removed in the future)
+	//
+	// Example: false
+	Default ApiKeyDefault `json:"default"`
+
+	// Enabled Informs whether api key is enabled and can be used for authentication
+	//
+	// Example: true
+	Enabled *ApiKeyEnabled `json:"enabled,omitempty"`
+
+	// EnabledFeatures List of enabled advanced on-key features.<br><br><b>Available options:</b><br>- <code>restricted_block_trades</code>: Limit the block_trade read scope of the API key to Block Trades that have been made using this specific API key<br>- <code>block_trade_approval</code>: Block Trades created using this API key require additional user approval. Methods that use <code>block_rfq</code> scope are not affected by Block Trade approval feature
+	EnabledFeatures *ApiKeyFeatures `json:"enabled_features,omitempty"`
+
+	// Id Key identifier
+	//
+	// Example: 1
+	Id KeyId `json:"id"`
+
+	// IpWhitelist List of IP addresses or ranges allowed to use the key.
+	IpWhitelist *[]string `json:"ip_whitelist,omitempty"`
+
+	// MaxScope Maximum access scope of the key, as a space-separated string.
+	MaxScope string `json:"max_scope"`
+
+	// Name Api key name that can be displayed in transaction log
+	//
+	// Example: TestName
+	Name *ApiKeyName `json:"name,omitempty"`
+
+	// PublicKey PEM encoded public key (Ed25519/RSA) used for asymmetric signatures (optional)
+	//
+	// Example: -----BEGIN PUBLIC KEY----- MCowBQYDK2VwAyEApajFN0CSwIaaiIRPiFbiYYvpsLQLSccSLLsKPe984sc= -----END PUBLIC KEY-----
+	PublicKey *PublicKey `json:"public_key,omitempty"`
+
+	// Timestamp The timestamp (milliseconds since the Unix epoch)
+	//
+	// Example: 1536569522277
+	Timestamp Timestamp `json:"timestamp"`
+}
+
 // LockedBalance Portion of the account balance that is locked and excluded from available withdrawal calculations.
 //
 // Example: 0
@@ -12027,7 +12304,7 @@ type Order struct {
 	// Example: SLIB-370
 	TriggerOrderId *string `json:"trigger_order_id,omitempty"`
 
-	// TriggerPrice Trigger price (Only for future trigger orders)
+	// TriggerPrice Trigger price (Only for trigger orders)
 	TriggerPrice *TriggerPrice `json:"trigger_price,omitempty"`
 
 	// TriggerReferencePrice The price of the given trigger at the time when the order was placed (Only for trailing trigger orders)
@@ -12405,77 +12682,6 @@ type ProjectedMaintenanceMargin = float64
 //
 // Example: -----BEGIN PUBLIC KEY----- MCowBQYDK2VwAyEApajFN0CSwIaaiIRPiFbiYYvpsLQLSccSLLsKPe984sc= -----END PUBLIC KEY-----
 type PublicKey = string
-
-// PublicSettlement defines model for public_settlement.
-type PublicSettlement struct {
-	// Funded funded amount (bankruptcy only)
-	//
-	// Example: 0
-	Funded *float64 `json:"funded,omitempty"`
-
-	// Funding funding (in base currency; settlement for perpetual product only)
-	//
-	// Example: -0.000002511
-	Funding float64 `json:"funding"`
-
-	// IndexPrice underlying index price at time of event (in quote currency; settlement and delivery only)
-	//
-	// Example: 11008.37
-	IndexPrice float64 `json:"index_price"`
-
-	// InstrumentName instrument name (settlement and delivery only)
-	//
-	// Example: BTC-30MAR18
-	InstrumentName string `json:"instrument_name"`
-
-	// MarkPrice mark price at the settlement time (in quote currency; settlement and delivery only)
-	//
-	// Example: 11000
-	MarkPrice *float64 `json:"mark_price,omitempty"`
-
-	// Position position size (in quote currency; settlement and delivery only)
-	//
-	// Example: 1000
-	Position float64 `json:"position"`
-
-	// ProfitLoss Platform-wide aggregate realized profit and loss for this settlement event, in base currency. This is the sum of the realized P&L of every position holder at the settlement or delivery price , it is **not** a per-account value. Present for `settlement` and `delivery` types only.
-	//
-	// Example: 0
-	ProfitLoss *float64 `json:"profit_loss,omitempty"`
-
-	// SessionBankruptcy value of session bankruptcy (in base currency; bankruptcy only)
-	//
-	// Example: 0.001160788
-	SessionBankruptcy *float64 `json:"session_bankruptcy,omitempty"`
-
-	// SessionProfitLoss Platform-wide aggregate total session profit and loss for this settlement event, in base currency. This is the sum of each position holder's session P&L (combining realized and unrealized components) across all users who held positions in the instrument , it is **not** a per-account value.
-	//
-	// Example: 0.001160788
-	SessionProfitLoss float64 `json:"session_profit_loss"`
-
-	// SessionTax total amount of paid taxes/fees (in base currency; bankruptcy only)
-	//
-	// Example: -0.001160788
-	SessionTax *float64 `json:"session_tax,omitempty"`
-
-	// SessionTaxRate rate of paid taxes/fees (in base currency; bankruptcy only)
-	//
-	// Example: 0.000103333
-	SessionTaxRate *float64 `json:"session_tax_rate,omitempty"`
-
-	// Socialized the amount of the socialized losses (in base currency; bankruptcy only)
-	//
-	// Example: -0.001160788
-	Socialized *float64 `json:"socialized,omitempty"`
-
-	// Timestamp The timestamp (milliseconds since the Unix epoch)
-	//
-	// Example: 1536569522277
-	Timestamp Timestamp `json:"timestamp"`
-
-	// Type The type of settlement event. `settlement`: daily settlement of futures and perpetual positions at 08:00 UTC, converting unrealized profit and loss into realized profit and loss (option positions do not settle). `delivery`: one-time expiration of a futures or options contract at 08:00 UTC, closing any remaining open position at the delivery price (does not apply to perpetual or spot instruments). `bankruptcy`: historical only; no longer produced.
-	Type SettlementType `json:"type"`
-}
 
 // PublicTrade defines model for public_trade.
 type PublicTrade struct {
@@ -12940,7 +13146,7 @@ type TransactionLog struct {
 	// - entries with no side: `-`
 	Side *string `json:"side,omitempty"`
 
-	// StarbaseMatchId Starbase match id for `trade` entries executed in Starbase. Omitted on spot trades and on Thunder-only trades.
+	// StarbaseMatchId Starbase match ID. In the JSON-RPC API, included on non-spot transaction log entries processed in Starbase when available.
 	StarbaseMatchId *int `json:"starbase_match_id,omitempty"`
 
 	// StarbaseOrderId Raw Starbase order id for `trade` entries associated with orders placed in Starbase. Omitted on spot trades and when the order was not placed in Starbase.
@@ -13147,14 +13353,14 @@ type TriggerOrderHistoryRecord struct {
 	// Example: SLTB-187015
 	TriggerOrderId string `json:"trigger_order_id"`
 
-	// TriggerPrice Trigger price (Only for future trigger orders)
+	// TriggerPrice Trigger price (Only for trigger orders)
 	TriggerPrice TriggerPrice `json:"trigger_price"`
 }
 
 // TriggerOrderHistoryRecordOrderType Requested order type: `"limit"` or `"market"`
 type TriggerOrderHistoryRecordOrderType string
 
-// TriggerPrice Trigger price (Only for future trigger orders)
+// TriggerPrice Trigger price (Only for trigger orders)
 type TriggerPrice = float64
 
 // TriggerReferencePrice The price of the given trigger at the time when the order was placed (Only for trailing trigger orders)
@@ -13663,7 +13869,7 @@ type PrivateAddToAddressBookParams struct {
 	// CounterpartyId Identifier of a Coinbase Transfer Network (CTN) counterparty. **Coinbase wallet type only.** Used instead of `address` and `network`; entries created with `counterparty_id` apply to all currencies, so `currency` is omitted.
 	CounterpartyId *string `form:"counterparty_id,omitempty" json:"counterparty_id,omitempty"`
 
-	// Label Label of the address book entry
+	// Label Label of the address book entry, maximum 50 bytes (longer values are rejected with `-32602`, `too long`)
 	Label AddressLabel `form:"label" json:"label"`
 
 	// BeneficiaryVaspName Name of beneficiary VASP. **Legacy wallet type only.**
@@ -13752,7 +13958,7 @@ type PrivateBuyParams struct {
 
 	// Type The order type, default: `"limit"`
 	//
-	// `stop_limit`, `stop_market`, `take_limit`, `take_market`, and `trailing_stop` (trigger/algo order types) are not supported for `option` and `option_combo` instruments.
+	// `stop_limit`, `stop_market`, `take_limit`, `take_market`, and `trailing_stop` (trigger/algo order types) are not supported for `option_combo` instruments. For `option` instruments, these trigger/algo order types are currently disabled on some environments; where they are, they are rejected for options and any open ones are cancelled (other option order types are not affected). When enabled for `option` instruments, they cannot be combined with the `advanced` parameter or with linked orders (`linked_order_type`).
 	//
 	// For spot trading routed to Coinbase Exchange, only `"market"`, `"limit"` and `"stop_limit"` orders are supported. Other order types will be rejected.
 	Type *PrivateBuyParamsType `form:"type,omitempty" json:"type,omitempty"`
@@ -13786,7 +13992,7 @@ type PrivateBuyParams struct {
 	// TriggerOffset Positive deviation from the price peak at which the order triggers; required for trailing_stop.
 	TriggerOffset *float64 `form:"trigger_offset,omitempty" json:"trigger_offset,omitempty"`
 
-	// Trigger <p>Defines the trigger type. Required for `"Stop-Loss"`, `"Take-Profit"` and `"Trailing"` trigger orders</p> <p>For stop-limit orders routed to Coinbase Exchange, only `"last_price"` is allowed.</p>
+	// Trigger <p>Defines the trigger type. Required for `"Stop-Loss"`, `"Take-Profit"` and `"Trailing"` trigger orders</p> <p>For stop-limit orders routed to Coinbase Exchange, only `"last_price"` is allowed.</p> <p>For options, `"index_price"` is not allowed, and `"last_price"` is only allowed once the instrument has traded.</p>
 	Trigger *Trigger `form:"trigger,omitempty" json:"trigger,omitempty"`
 
 	// Advanced Advanced option order type. (Only for options. Advanced USD orders are not supported for linear options.)
@@ -14095,9 +14301,17 @@ type PrivateCancelWithdrawalParams struct {
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	Currency Currency `form:"currency" json:"currency"`
 
-	// Id The withdrawal id
-	Id float64 `form:"id" json:"id"`
+	// Id The withdrawal id: the integer `id` of a legacy withdrawal (must be positive), or the string (UUID7) `id` of a Coinbase withdrawal for Coinbase wallet type accounts.
+	Id struct {
+		union json.RawMessage
+	} `form:"id" json:"id"`
 }
+
+// PrivateCancelWithdrawalParamsId0 defines parameters for PrivateCancelWithdrawal.
+type PrivateCancelWithdrawalParamsId0 = int
+
+// PrivateCancelWithdrawalParamsId1 defines parameters for PrivateCancelWithdrawal.
+type PrivateCancelWithdrawalParamsId1 = string
 
 // PrivateChangeApiKeyNameParams defines parameters for PrivateChangeApiKeyName.
 type PrivateChangeApiKeyNameParams struct {
@@ -14261,7 +14475,7 @@ type PrivateCreateDepositAddressParams struct {
 	// Network Blockchain network resource name (e.g. networks/ethereum-mainnet), for Coinbase wallet types. Available networks are returned by public/get_currencies in coinbase_networks. Requiredness depends on the operation. When resolving an existing address-book entry, it is optional if the entry resolves uniquely; it disambiguates an address present on multiple networks.
 	Network *string `form:"network,omitempty" json:"network,omitempty"`
 
-	// Label Label of the deposit address. **Coinbase wallet type only.**
+	// Label Label of the deposit address, default `"deposit address"`, maximum 50 bytes (longer values are rejected with `-32602`, `too long`). **Coinbase wallet type only.**
 	Label *AddressLabel `form:"label,omitempty" json:"label,omitempty"`
 }
 
@@ -14546,10 +14760,31 @@ type PrivateGetAddressBeneficiaryParams struct {
 // PrivateGetAddressBookParams defines parameters for PrivateGetAddressBook.
 type PrivateGetAddressBookParams struct {
 	// Currency The currency symbol. Legacy wallet type: wallet currencies only. Coinbase wallet type: any portfolio currency or `"all"`.
-	Currency Currency `form:"currency" json:"currency"`
+	Currency struct {
+		union json.RawMessage
+	} `form:"currency" json:"currency"`
 
 	// Type Address book type. Legacy wallet type: `withdrawal`, `transfer` or `deposit_source`. Coinbase wallet type: `withdrawal`, `transfer` or `deposit`.
 	Type AddressBookTypeWithDeposit `form:"type" json:"type"`
+}
+
+// PrivateGetAddressBookParamsCurrency1 defines parameters for PrivateGetAddressBook.
+type PrivateGetAddressBookParamsCurrency1 string
+
+// PrivateGetBlockRfqAccountQuoteLimitsParams defines parameters for PrivateGetBlockRfqAccountQuoteLimits.
+type PrivateGetBlockRfqAccountQuoteLimitsParams struct {
+	// SubaccountId Id of a subaccount
+	SubaccountId *int `form:"subaccount_id,omitempty" json:"subaccount_id,omitempty"`
+
+	// CurrencyPair Currency pair to filter by (for example, `btc_usd`). Case-insensitive; omit to return limits for all currency pairs. Do not pass `null`.
+	//
+	// Required when `kind` is provided.
+	CurrencyPair *IndexName `form:"currency_pair,omitempty" json:"currency_pair,omitempty"`
+
+	// Kind Instrument kind to filter by. Requires `currency_pair`. Omit to return limits for all kinds configured for that pair. Do not pass `null`.
+	//
+	// Block RFQ leg validation checks individual leg kinds (`future`, `option`, `spot`).
+	Kind *Kind `form:"kind,omitempty" json:"kind,omitempty"`
 }
 
 // PrivateGetBlockRfqQuotesParams defines parameters for PrivateGetBlockRfqQuotes.
@@ -14680,10 +14915,10 @@ type PrivateGetDepositsParams struct {
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	Currency Currency `form:"currency" json:"currency"`
 
-	// Count Number of requested items, default - `10`, maximum - `1000`
+	// Count Number of requested items, default - `10`. Must be a positive integer.
 	Count *int `form:"count,omitempty" json:"count,omitempty"`
 
-	// Offset The offset for pagination, default - `0`
+	// Offset The offset for pagination, default - `0`. Must not be negative.
 	Offset *int `form:"offset,omitempty" json:"offset,omitempty"`
 }
 
@@ -15084,10 +15319,10 @@ type PrivateGetTransfersParams struct {
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	Currency Currency `form:"currency" json:"currency"`
 
-	// Count Number of requested items, default - `10`, maximum - `1000`
+	// Count Number of requested items, default - `10`. Must be a positive integer.
 	Count *int `form:"count,omitempty" json:"count,omitempty"`
 
-	// Offset The offset for pagination, default - `0`
+	// Offset The offset for pagination, default - `0`. Must not be negative.
 	Offset *int `form:"offset,omitempty" json:"offset,omitempty"`
 }
 
@@ -15273,10 +15508,10 @@ type PrivateGetWithdrawalsParams struct {
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	Currency Currency `form:"currency" json:"currency"`
 
-	// Count Number of requested items, default - `10`, maximum - `1000`
+	// Count Number of requested items, default - `10`. Must be a positive integer.
 	Count *int `form:"count,omitempty" json:"count,omitempty"`
 
-	// Offset The offset for pagination, default - `0`
+	// Offset The offset for pagination, default - `0`. Must not be negative.
 	Offset *int `form:"offset,omitempty" json:"offset,omitempty"`
 }
 
@@ -15461,7 +15696,9 @@ type PrivateRemoveApiKeyParams struct {
 // PrivateRemoveFromAddressBookParams defines parameters for PrivateRemoveFromAddressBook.
 type PrivateRemoveFromAddressBookParams struct {
 	// Currency The currency symbol. Legacy wallet type: wallet currencies only. Coinbase wallet type: any portfolio currency or `"all"`.
-	Currency Currency `form:"currency" json:"currency"`
+	Currency struct {
+		union json.RawMessage
+	} `form:"currency" json:"currency"`
 
 	// Type Address book type
 	Type AddressBookTypeWithoutDepositSource `form:"type" json:"type"`
@@ -15478,6 +15715,9 @@ type PrivateRemoveFromAddressBookParams struct {
 	// Id Unique identifier (UUID7) of the address book entry, as returned in the `id` field of `private/get_address_book` results. **Coinbase wallet type only.** Can be used instead of `address` (with `network` and `tag`) to identify the entry.
 	Id *string `form:"id,omitempty" json:"id,omitempty"`
 }
+
+// PrivateRemoveFromAddressBookParamsCurrency1 defines parameters for PrivateRemoveFromAddressBook.
+type PrivateRemoveFromAddressBookParamsCurrency1 string
 
 // PrivateRemoveSubaccountParams defines parameters for PrivateRemoveSubaccount.
 type PrivateRemoveSubaccountParams struct {
@@ -15570,7 +15810,7 @@ type PrivateSellParams struct {
 
 	// Type The order type, default: `"limit"`
 	//
-	// `stop_limit`, `stop_market`, `take_limit`, `take_market`, and `trailing_stop` (trigger/algo order types) are not supported for `option` and `option_combo` instruments.
+	// `stop_limit`, `stop_market`, `take_limit`, `take_market`, and `trailing_stop` (trigger/algo order types) are not supported for `option_combo` instruments. For `option` instruments, these trigger/algo order types are currently disabled on some environments; where they are, they are rejected for options and any open ones are cancelled (other option order types are not affected). When enabled for `option` instruments, they cannot be combined with the `advanced` parameter or with linked orders (`linked_order_type`).
 	//
 	// For spot trading routed to Coinbase Exchange, only `"market"`, `"limit"` and `"stop_limit"` orders are supported. Other order types will be rejected.
 	Type *PrivateSellParamsType `form:"type,omitempty" json:"type,omitempty"`
@@ -15604,7 +15844,7 @@ type PrivateSellParams struct {
 	// TriggerOffset Positive deviation from the price peak at which the order triggers; required for trailing_stop.
 	TriggerOffset *float64 `form:"trigger_offset,omitempty" json:"trigger_offset,omitempty"`
 
-	// Trigger <p>Defines the trigger type. Required for `"Stop-Loss"`, `"Take-Profit"` and `"Trailing"` trigger orders</p> <p>For stop-limit orders routed to Coinbase Exchange, only `"last_price"` is allowed.</p>
+	// Trigger <p>Defines the trigger type. Required for `"Stop-Loss"`, `"Take-Profit"` and `"Trailing"` trigger orders</p> <p>For stop-limit orders routed to Coinbase Exchange, only `"last_price"` is allowed.</p> <p>For options, `"index_price"` is not allowed, and `"last_price"` is only allowed once the instrument has traded.</p>
 	Trigger *Trigger `form:"trigger,omitempty" json:"trigger,omitempty"`
 
 	// Advanced Advanced option order type. (Only for options. Advanced USD orders are not supported for linear options.)
@@ -15714,6 +15954,33 @@ type PrivateSetAddressRequiresSecurityKeyParams struct {
 type PrivateSetAnnouncementAsReadParams struct {
 	// AnnouncementId the ID of the announcement
 	AnnouncementId float64 `form:"announcement_id" json:"announcement_id"`
+}
+
+// PrivateSetBlockRfqAccountQuoteLimitsParams defines parameters for PrivateSetBlockRfqAccountQuoteLimits.
+type PrivateSetBlockRfqAccountQuoteLimitsParams struct {
+	// SubaccountId Id of a subaccount
+	SubaccountId *int `form:"subaccount_id,omitempty" json:"subaccount_id,omitempty"`
+
+	// CurrencyPair Currency pair to configure (for example, `btc_usd`). Case-insensitive; returned lowercase with an underscore.
+	CurrencyPair IndexName `form:"currency_pair" json:"currency_pair"`
+
+	// Kind Instrument kind to configure. Block RFQ leg validation matches individual leg kinds (`future`, `option`, `spot`).
+	//
+	// The request parameter is `kind`; response items return it as `instrument_kind`.
+	Kind Kind `form:"kind" json:"kind"`
+
+	// MaxAmount Maximum aggregated open quote amount in the same direction for this `(currency_pair, kind)` on a Block RFQ, expressed in leg trade-size units (USD for perpetual and inverse futures; base currency for options and linear futures).
+	//
+	// Must be strictly positive and at most `1.0e13`. Omit to leave unset (`null` in the response); passing `null` is rejected.
+	MaxAmount *float64 `form:"max_amount,omitempty" json:"max_amount,omitempty"`
+
+	// MaxSpread Maximum allowed deviation from the instrument's mark (reference) price in basis points (`1` bps = `0.01%`). Price bounds are rounded to the instrument's order-book tick size (`ceil` for the minimum sell price, `floor` for the maximum buy price).
+	//
+	// Must be a non-negative integer at most `1.0e13`. Omit to leave unset (`null` in the response); passing `null` is rejected.
+	MaxSpread *int `form:"max_spread,omitempty" json:"max_spread,omitempty"`
+
+	// Allowed Whether Block RFQ quoting is allowed for this `(currency_pair, kind)`. Set to `false` to block quoting.
+	Allowed bool `form:"allowed" json:"allowed"`
 }
 
 // PrivateSetClearanceOriginatorParams defines parameters for PrivateSetClearanceOriginator.
@@ -15911,13 +16178,13 @@ type PrivateSubmitTransferBetweenSubaccountsParams struct {
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	Currency Currency `form:"currency" json:"currency"`
 
-	// Amount Amount of funds to be transferred
+	// Amount Amount of funds to be transferred. Must be greater than `0`. The amount must not have more decimal places than the currency allows for transfers: excess precision is rejected with `-32602` (`too big precision`), not rounded.
 	Amount float64 `form:"amount" json:"amount"`
 
-	// Destination Id of destination subaccount. Can be found in `My Account >> Subaccounts` tab
+	// Destination Id of the destination account: a subaccount of the same main account, or the main account itself. Can be found in `My Account >> Subaccounts` tab
 	Destination int `form:"destination" json:"destination"`
 
-	// Source Source account id, defaulting to the caller. With main-account authorization, either the main account or one of its subaccounts may be the source; a subaccount caller can transfer only from itself to its main account.
+	// Source Id of the source account: a subaccount of the same main account, or the main account itself. Can be found in `My Account >> Subaccounts` tab. By default, it is the Id of the account which made the request. If a different source is specified, the request must carry the `mainaccount` scope.
 	Source *int `form:"source,omitempty" json:"source,omitempty"`
 
 	// Nonce Optional idempotency nonce. If provided, subsequent requests with the same nonce will return the previously created transaction instead of creating a new one. Must be 8-128 characters. The nonce is persisted on the resulting transaction and returned in the response.
@@ -15931,10 +16198,10 @@ type PrivateSubmitTransferToSubaccountParams struct {
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	Currency Currency `form:"currency" json:"currency"`
 
-	// Amount Amount of funds to be transferred
+	// Amount Amount of funds to be transferred. Must be greater than `0`. The amount must not have more decimal places than the currency allows for transfers: excess precision is rejected with `-32602` (`too big precision`), not rounded.
 	Amount float64 `form:"amount" json:"amount"`
 
-	// Destination Id of destination subaccount. Can be found in `My Account >> Subaccounts` tab
+	// Destination Id of the destination account: a subaccount of the same main account, or the main account itself. Can be found in `My Account >> Subaccounts` tab
 	Destination int `form:"destination" json:"destination"`
 }
 
@@ -15945,10 +16212,10 @@ type PrivateSubmitTransferToUserParams struct {
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	Currency Currency `form:"currency" json:"currency"`
 
-	// Amount Amount of funds to be transferred
+	// Amount Amount of funds to be transferred. Must be greater than `0`. The amount must not have more decimal places than the currency allows for transfers: excess precision is rejected with `-32602` (`too big precision`), not rounded.
 	Amount float64 `form:"amount" json:"amount"`
 
-	// Destination Destination wallet's address taken from address book
+	// Destination Destination wallet's address taken from the address book (type `transfer`)
 	Destination string `form:"destination" json:"destination"`
 }
 
@@ -15991,7 +16258,9 @@ type PrivateUnsubscribeParams struct {
 // PrivateUpdateInAddressBookParams defines parameters for PrivateUpdateInAddressBook.
 type PrivateUpdateInAddressBookParams struct {
 	// Currency The currency symbol. Legacy wallet type: wallet currencies only. Coinbase wallet type: any portfolio currency or `"all"`.
-	Currency Currency `form:"currency" json:"currency"`
+	Currency struct {
+		union json.RawMessage
+	} `form:"currency" json:"currency"`
 
 	// Type Address book type. Legacy wallet type: `withdrawal`, `transfer` or `deposit_source`. Coinbase wallet type: `withdrawal` or `transfer` only.
 	Type AddressBookType `form:"type" json:"type"`
@@ -16063,6 +16332,9 @@ type PrivateUpdateInAddressBookParams struct {
 	IsSelf *bool `form:"is_self,omitempty" json:"is_self,omitempty"`
 }
 
+// PrivateUpdateInAddressBookParamsCurrency1 defines parameters for PrivateUpdateInAddressBook.
+type PrivateUpdateInAddressBookParamsCurrency1 string
+
 // PrivateUpdateInAddressBookParamsEntityType defines parameters for PrivateUpdateInAddressBook.
 type PrivateUpdateInAddressBookParamsEntityType string
 
@@ -16108,7 +16380,7 @@ type PrivateWithdrawParams struct {
 	// Address Address in currency format, it must be in address book. **Required for legacy wallet type.** **Coinbase wallet type:** required when `id` is not provided , the on-chain address (use `network` and `tag` to disambiguate entries sharing the same address) or the CTN counterparty identifier of an existing address book entry.
 	Address *CurrencyAddress `form:"address,omitempty" json:"address,omitempty"`
 
-	// Amount Amount of funds to be withdrawn
+	// Amount Amount of funds to be withdrawn. Must be greater than `0`. The amount must not have more decimal places than the currency allows for withdrawals: excess precision is rejected with `-32602` (`too big precision`), not rounded. For legacy wallet type accounts, an amount below the minimum withdrawal amount of the currency is rejected with `-32602` (`value too small - min <amount>`).
 	Amount float64 `form:"amount" json:"amount"`
 
 	// Network Blockchain network resource name (e.g. networks/ethereum-mainnet), for Coinbase wallet types. Available networks are returned by public/get_currencies in coinbase_networks. Requiredness depends on the operation. When resolving an existing address-book entry, it is optional if the entry resolves uniquely; it disambiguates an address present on multiple networks.
@@ -16120,7 +16392,7 @@ type PrivateWithdrawParams struct {
 	// Id Unique identifier (UUID7) of the address book entry, as returned in the `id` field of `private/get_address_book` results. **Coinbase wallet type only.** Can be used instead of `address` (with `network` and `tag`) to identify the entry.
 	Id *string `form:"id,omitempty" json:"id,omitempty"`
 
-	// Priority Withdrawal priority, default: `high`. Note: fee priority levels are only configured for BTC; other currencies default to standard ratio 1.0.
+	// Priority Withdrawal priority, default: `high`. For currencies without configured priority tiers, all priorities use the standard fee multiplier (`1.0`). **Legacy wallet type only** , ignored for Coinbase wallet type accounts.
 	Priority *PrivateWithdrawParamsPriority `form:"priority,omitempty" json:"priority,omitempty"`
 
 	// Nonce Optional idempotency nonce. If provided, subsequent requests with the same nonce will return the previously created transaction instead of creating a new one. Must be 8-128 characters. The nonce is persisted on the resulting transaction and returned in the response.
@@ -16418,10 +16690,10 @@ type PublicGetInstrumentParams struct {
 
 // PublicGetInstrumentsParams defines parameters for PublicGetInstruments.
 type PublicGetInstrumentsParams struct {
-	// Currency The currency symbol or `"any"` for all.
+	// Currency The currency symbol or `"any"` for all. Optional - when omitted, defaults to `"any"`.
 	//
 	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
-	Currency CurrencyWithAny `form:"currency" json:"currency"`
+	Currency *CurrencyWithAny `form:"currency,omitempty" json:"currency,omitempty"`
 
 	// Kind Instrument kind. Omit the parameter or pass `"any"` for every kind.
 	//
@@ -16435,44 +16707,6 @@ type PublicGetInstrumentsParams struct {
 	Extended *bool `form:"extended,omitempty" json:"extended,omitempty"`
 }
 
-// PublicGetLastSettlementsByCurrencyParams defines parameters for PublicGetLastSettlementsByCurrency.
-type PublicGetLastSettlementsByCurrencyParams struct {
-	// Currency The currency symbol.
-	//
-	// **📖 Related Article:** [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
-	Currency Currency `form:"currency" json:"currency"`
-
-	// Type Settlement type
-	Type *SettlementType `form:"type,omitempty" json:"type,omitempty"`
-
-	// Count Number of requested items, default - `20`, maximum - `1000`
-	Count *int `form:"count,omitempty" json:"count,omitempty"`
-
-	// Continuation Continuation token for pagination
-	Continuation *string `form:"continuation,omitempty" json:"continuation,omitempty"`
-
-	// SearchStartTimestamp The latest timestamp to return result from (milliseconds since the UNIX epoch)
-	SearchStartTimestamp *Timestamp `form:"search_start_timestamp,omitempty" json:"search_start_timestamp,omitempty"`
-}
-
-// PublicGetLastSettlementsByInstrumentParams defines parameters for PublicGetLastSettlementsByInstrument.
-type PublicGetLastSettlementsByInstrumentParams struct {
-	// InstrumentName Instrument name
-	InstrumentName InstrumentName `form:"instrument_name" json:"instrument_name"`
-
-	// Type Settlement type
-	Type *SettlementType `form:"type,omitempty" json:"type,omitempty"`
-
-	// Count Number of requested items, default - `20`, maximum - `1000`
-	Count *int `form:"count,omitempty" json:"count,omitempty"`
-
-	// Continuation Continuation token for pagination
-	Continuation *string `form:"continuation,omitempty" json:"continuation,omitempty"`
-
-	// SearchStartTimestamp The latest timestamp to return result from (milliseconds since the UNIX epoch)
-	SearchStartTimestamp *Timestamp `form:"search_start_timestamp,omitempty" json:"search_start_timestamp,omitempty"`
-}
-
 // PublicGetLastTradesByCurrencyParams defines parameters for PublicGetLastTradesByCurrency.
 type PublicGetLastTradesByCurrencyParams struct {
 	// Currency The currency symbol.
@@ -16483,24 +16717,30 @@ type PublicGetLastTradesByCurrencyParams struct {
 	// Kind Instrument kind, `"combo"` for any combo or `"any"` for all. If not provided instruments of all kinds are considered
 	Kind *KindWithComboAll `form:"kind,omitempty" json:"kind,omitempty"`
 
-	// StartId The ID of the first trade to be returned. Number for BTC trades, or hyphen name in ex. `"ETH-15"` # `"ETH_USDC-16"`
+	// OptionKind Option type filter: `call`, `put` or `any`. Valid only when `kind` is `option`; with any other `kind` the request fails with `-32602`. Omitting it is equivalent to `any`.
+	OptionKind *PublicGetLastTradesByCurrencyParamsOptionKind `form:"option_kind,omitempty" json:"option_kind,omitempty"`
+
+	// StartId The ID of the first trade to be returned. Number for BTC trades, or hyphen name in ex. `"ETH-15"` # `"ETH_USDC-16"`. The currency prefix must match the requested `currency`, otherwise the request fails with `-32602` (`wrong currency`). Cannot be combined with `start_timestamp`.
 	StartId *TradeId `form:"start_id,omitempty" json:"start_id,omitempty"`
 
-	// EndId The ID of the last trade to be returned. Number for BTC trades, or hyphen name in ex. `"ETH-15"` # `"ETH_USDC-16"`
+	// EndId The ID of the last trade to be returned. Number for BTC trades, or hyphen name in ex. `"ETH-15"` # `"ETH_USDC-16"`. The currency prefix must match the requested `currency`, otherwise the request fails with `-32602` (`wrong currency`). Cannot be combined with `end_timestamp`.
 	EndId *TradeId `form:"end_id,omitempty" json:"end_id,omitempty"`
 
-	// StartTimestamp Inclusive earliest timestamp (milliseconds since the Unix epoch); cannot be combined with a start_id or start_seq bound.
+	// StartTimestamp The earliest timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. Cannot be in the future or later than `end_timestamp`. Cannot be combined with `start_id`.
 	StartTimestamp *Timestamp `form:"start_timestamp,omitempty" json:"start_timestamp,omitempty"`
 
-	// EndTimestamp Inclusive latest timestamp (milliseconds since the Unix epoch).
+	// EndTimestamp The most recent timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. If it is older than the recent trade history kept by the server, an empty result is returned (see the method description). Cannot be combined with `end_id`.
 	EndTimestamp *Timestamp `form:"end_timestamp,omitempty" json:"end_timestamp,omitempty"`
 
 	// Count Number of requested items, default - `10`, maximum - `1000`
 	Count *int `form:"count,omitempty" json:"count,omitempty"`
 
-	// Sorting Result ordering: asc, desc, or the method-specific default.
+	// Sorting Direction of results sorting: `asc` (oldest first) or `desc` (newest first). When omitted or `default`, results are ascending if a start bound (`start_id` or `start_timestamp`) is supplied and descending otherwise, so the default is a deterministic order. An explicit `asc` / `desc` is always honoured.
 	Sorting *Sorting `form:"sorting,omitempty" json:"sorting,omitempty"`
 }
+
+// PublicGetLastTradesByCurrencyParamsOptionKind defines parameters for PublicGetLastTradesByCurrency.
+type PublicGetLastTradesByCurrencyParamsOptionKind string
 
 // PublicGetLastTradesByCurrencyAndTimeParams defines parameters for PublicGetLastTradesByCurrencyAndTime.
 type PublicGetLastTradesByCurrencyAndTimeParams struct {
@@ -16512,40 +16752,46 @@ type PublicGetLastTradesByCurrencyAndTimeParams struct {
 	// Kind Instrument kind, `"combo"` for any combo or `"any"` for all. If not provided instruments of all kinds are considered
 	Kind *KindWithComboAll `form:"kind,omitempty" json:"kind,omitempty"`
 
-	// StartTimestamp Inclusive earliest timestamp (milliseconds since the Unix epoch). Time-based methods require at least one of start_timestamp or end_timestamp.
+	// OptionKind Option type filter: `call`, `put` or `any`. Valid only when `kind` is `option`; with any other `kind` the request fails with `-32602`. Omitting it is equivalent to `any`.
+	OptionKind *PublicGetLastTradesByCurrencyAndTimeParamsOptionKind `form:"option_kind,omitempty" json:"option_kind,omitempty"`
+
+	// StartTimestamp The earliest timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. Cannot be in the future or later than `end_timestamp`. At least one of `start_timestamp` and `end_timestamp` must be provided.
 	StartTimestamp *Timestamp `form:"start_timestamp,omitempty" json:"start_timestamp,omitempty"`
 
-	// EndTimestamp Inclusive latest timestamp (milliseconds since the Unix epoch). Time-based methods require at least one of start_timestamp or end_timestamp.
+	// EndTimestamp The most recent timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. If it is older than the recent trade history kept by the server, an empty result is returned (see the method description). At least one of `start_timestamp` and `end_timestamp` must be provided.
 	EndTimestamp *Timestamp `form:"end_timestamp,omitempty" json:"end_timestamp,omitempty"`
 
 	// Count Number of requested items, default - `10`, maximum - `1000`
 	Count *int `form:"count,omitempty" json:"count,omitempty"`
 
-	// Sorting Result ordering: asc, desc, or the method-specific default.
+	// Sorting Direction of results sorting: `asc` (oldest first) or `desc` (newest first). When omitted or `default`, results are ascending if a start bound (`start_timestamp`) is supplied and descending otherwise, so the default is a deterministic order. An explicit `asc` / `desc` is always honoured.
 	Sorting *Sorting `form:"sorting,omitempty" json:"sorting,omitempty"`
 }
+
+// PublicGetLastTradesByCurrencyAndTimeParamsOptionKind defines parameters for PublicGetLastTradesByCurrencyAndTime.
+type PublicGetLastTradesByCurrencyAndTimeParamsOptionKind string
 
 // PublicGetLastTradesByInstrumentParams defines parameters for PublicGetLastTradesByInstrument.
 type PublicGetLastTradesByInstrumentParams struct {
 	// InstrumentName Instrument name
 	InstrumentName InstrumentName `form:"instrument_name" json:"instrument_name"`
 
-	// StartSeq Inclusive sequence number of the first trade to return; cannot be combined with start_timestamp.
+	// StartSeq The sequence number of the first trade to be returned. Non-negative integer. Cannot be combined with `start_timestamp`.
 	StartSeq *int `form:"start_seq,omitempty" json:"start_seq,omitempty"`
 
-	// EndSeq Inclusive sequence number of the last trade to return; cannot be combined with end_timestamp.
+	// EndSeq The sequence number of the last trade to be returned. Non-negative integer. Cannot be combined with `end_timestamp`.
 	EndSeq *int `form:"end_seq,omitempty" json:"end_seq,omitempty"`
 
-	// StartTimestamp Inclusive earliest timestamp (milliseconds since the Unix epoch); cannot be combined with a start_id or start_seq bound.
+	// StartTimestamp The earliest timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. Cannot be in the future or later than `end_timestamp`. Cannot be combined with `start_seq`.
 	StartTimestamp *Timestamp `form:"start_timestamp,omitempty" json:"start_timestamp,omitempty"`
 
-	// EndTimestamp Inclusive latest timestamp (milliseconds since the Unix epoch).
+	// EndTimestamp The most recent timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. If it is older than the recent trade history kept by the server, an empty result is returned (see the method description). Cannot be combined with `end_seq`.
 	EndTimestamp *Timestamp `form:"end_timestamp,omitempty" json:"end_timestamp,omitempty"`
 
 	// Count Number of requested items, default - `10`, maximum - `1000`
 	Count *int `form:"count,omitempty" json:"count,omitempty"`
 
-	// Sorting Result ordering: asc, desc, or the method-specific default.
+	// Sorting Direction of results sorting: `asc` (oldest first) or `desc` (newest first). When omitted or `default`, results are ascending if a start bound (`start_seq` or `start_timestamp`) is supplied and descending otherwise, so the default is a deterministic order. An explicit `asc` / `desc` is always honoured.
 	Sorting *Sorting `form:"sorting,omitempty" json:"sorting,omitempty"`
 }
 
@@ -16554,16 +16800,16 @@ type PublicGetLastTradesByInstrumentAndTimeParams struct {
 	// InstrumentName Instrument name
 	InstrumentName InstrumentName `form:"instrument_name" json:"instrument_name"`
 
-	// StartTimestamp Inclusive earliest timestamp (milliseconds since the Unix epoch). Time-based methods require at least one of start_timestamp or end_timestamp.
+	// StartTimestamp The earliest timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. Cannot be in the future or later than `end_timestamp`. At least one of `start_timestamp` and `end_timestamp` must be provided.
 	StartTimestamp *Timestamp `form:"start_timestamp,omitempty" json:"start_timestamp,omitempty"`
 
-	// EndTimestamp Inclusive latest timestamp (milliseconds since the Unix epoch). Time-based methods require at least one of start_timestamp or end_timestamp.
+	// EndTimestamp The most recent timestamp to return result from (milliseconds since the UNIX epoch). Non-negative integer. If it is older than the recent trade history kept by the server, an empty result is returned (see the method description). At least one of `start_timestamp` and `end_timestamp` must be provided.
 	EndTimestamp *Timestamp `form:"end_timestamp,omitempty" json:"end_timestamp,omitempty"`
 
 	// Count Number of requested items, default - `10`, maximum - `1000`
 	Count *int `form:"count,omitempty" json:"count,omitempty"`
 
-	// Sorting Result ordering: asc, desc, or the method-specific default.
+	// Sorting Direction of results sorting: `asc` (oldest first) or `desc` (newest first). When omitted or `default`, results are ascending if a start bound (`start_timestamp`) is supplied and descending otherwise, so the default is a deterministic order. An explicit `asc` / `desc` is always honoured.
 	Sorting *Sorting `form:"sorting,omitempty" json:"sorting,omitempty"`
 }
 
@@ -16584,24 +16830,18 @@ type PublicGetOrderBookParams struct {
 	// InstrumentName The instrument name for which to retrieve the order book, see [`public/get_instruments`](#public-get_instruments) to obtain instrument names.
 	InstrumentName string `form:"instrument_name" json:"instrument_name"`
 
-	// Depth The number of entries to return for bids and asks, maximum - `10000`.
-	Depth *PublicGetOrderBookParamsDepth `form:"depth,omitempty" json:"depth,omitempty"`
+	// Depth The number of price levels to return for bids and asks. Default - `20`, maximum - `10000`. Any positive integer up to the maximum is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`), for example `2` returns up to `5` levels per side.
+	Depth *int `form:"depth,omitempty" json:"depth,omitempty"`
 }
-
-// PublicGetOrderBookParamsDepth defines parameters for PublicGetOrderBook.
-type PublicGetOrderBookParamsDepth int
 
 // PublicGetOrderBookByInstrumentIdParams defines parameters for PublicGetOrderBookByInstrumentId.
 type PublicGetOrderBookByInstrumentIdParams struct {
 	// InstrumentId The instrument ID for which to retrieve the order book, see [`public/get_instruments`](#public-get_instruments) to obtain instrument IDs.
 	InstrumentId int `form:"instrument_id" json:"instrument_id"`
 
-	// Depth The number of entries to return for bids and asks, maximum - `10000`.
-	Depth *PublicGetOrderBookByInstrumentIdParamsDepth `form:"depth,omitempty" json:"depth,omitempty"`
+	// Depth The number of price levels to return for bids and asks. Default - `20`, maximum - `10000`. Any positive integer up to the maximum is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`), for example `2` returns up to `5` levels per side.
+	Depth *int `form:"depth,omitempty" json:"depth,omitempty"`
 }
-
-// PublicGetOrderBookByInstrumentIdParamsDepth defines parameters for PublicGetOrderBookByInstrumentId.
-type PublicGetOrderBookByInstrumentIdParamsDepth int
 
 // PublicGetSupportedIndexNamesParams defines parameters for PublicGetSupportedIndexNames.
 type PublicGetSupportedIndexNamesParams struct {
@@ -16629,12 +16869,17 @@ type PublicGetTradingviewChartDataParams struct {
 	// EndTimestamp The most recent timestamp to return result from (milliseconds since the UNIX epoch)
 	EndTimestamp Timestamp `form:"end_timestamp" json:"end_timestamp"`
 
-	// Resolution Chart bars resolution in minutes, or `1D` / `D` for daily bars.
-	Resolution PublicGetTradingviewChartDataParamsResolution `form:"resolution" json:"resolution"`
+	// Resolution Chart bars resolution: a number of full minutes (`1`, `3`, `5`, `10`, `15`, `30`, `60`, `120`, `180`, `360`, `720`) or `1D` (also accepted as `D`) for daily candles. Required. A number is accepted as a JSON string or integer.
+	Resolution struct {
+		union json.RawMessage
+	} `form:"resolution" json:"resolution"`
 }
 
-// PublicGetTradingviewChartDataParamsResolution defines parameters for PublicGetTradingviewChartData.
-type PublicGetTradingviewChartDataParamsResolution string
+// PublicGetTradingviewChartDataParamsResolution0 defines parameters for PublicGetTradingviewChartData.
+type PublicGetTradingviewChartDataParamsResolution0 string
+
+// PublicGetTradingviewChartDataParamsResolution1 defines parameters for PublicGetTradingviewChartData.
+type PublicGetTradingviewChartDataParamsResolution1 int
 
 // PublicGetVolatilityIndexDataParams defines parameters for PublicGetVolatilityIndexData.
 type PublicGetVolatilityIndexDataParams struct {
@@ -17215,6 +17460,130 @@ func (t *PrivateDepositAddressResponse_Result) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsDeposit returns the union data inside the PrivateGetDepositsResponse_Result_Data_Item as a Deposit
+func (t PrivateGetDepositsResponse_Result_Data_Item) AsDeposit() (Deposit, error) {
+	var body Deposit
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDeposit overwrites any union data inside the PrivateGetDepositsResponse_Result_Data_Item as the provided Deposit
+func (t *PrivateGetDepositsResponse_Result_Data_Item) FromDeposit(v Deposit) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeDeposit performs a merge with any union data inside the PrivateGetDepositsResponse_Result_Data_Item, using the provided Deposit
+func (t *PrivateGetDepositsResponse_Result_Data_Item) MergeDeposit(v Deposit) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPrivateGetDepositsResponseResultData1 returns the union data inside the PrivateGetDepositsResponse_Result_Data_Item as a PrivateGetDepositsResponseResultData1
+func (t PrivateGetDepositsResponse_Result_Data_Item) AsPrivateGetDepositsResponseResultData1() (PrivateGetDepositsResponseResultData1, error) {
+	var body PrivateGetDepositsResponseResultData1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPrivateGetDepositsResponseResultData1 overwrites any union data inside the PrivateGetDepositsResponse_Result_Data_Item as the provided PrivateGetDepositsResponseResultData1
+func (t *PrivateGetDepositsResponse_Result_Data_Item) FromPrivateGetDepositsResponseResultData1(v PrivateGetDepositsResponseResultData1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePrivateGetDepositsResponseResultData1 performs a merge with any union data inside the PrivateGetDepositsResponse_Result_Data_Item, using the provided PrivateGetDepositsResponseResultData1
+func (t *PrivateGetDepositsResponse_Result_Data_Item) MergePrivateGetDepositsResponseResultData1(v PrivateGetDepositsResponseResultData1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PrivateGetDepositsResponse_Result_Data_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PrivateGetDepositsResponse_Result_Data_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsWithdrawal returns the union data inside the PrivateGetWithdrawalsResponse_Result_Data_Item as a Withdrawal
+func (t PrivateGetWithdrawalsResponse_Result_Data_Item) AsWithdrawal() (Withdrawal, error) {
+	var body Withdrawal
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromWithdrawal overwrites any union data inside the PrivateGetWithdrawalsResponse_Result_Data_Item as the provided Withdrawal
+func (t *PrivateGetWithdrawalsResponse_Result_Data_Item) FromWithdrawal(v Withdrawal) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeWithdrawal performs a merge with any union data inside the PrivateGetWithdrawalsResponse_Result_Data_Item, using the provided Withdrawal
+func (t *PrivateGetWithdrawalsResponse_Result_Data_Item) MergeWithdrawal(v Withdrawal) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCoinbaseWithdrawalResult returns the union data inside the PrivateGetWithdrawalsResponse_Result_Data_Item as a CoinbaseWithdrawalResult
+func (t PrivateGetWithdrawalsResponse_Result_Data_Item) AsCoinbaseWithdrawalResult() (CoinbaseWithdrawalResult, error) {
+	var body CoinbaseWithdrawalResult
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCoinbaseWithdrawalResult overwrites any union data inside the PrivateGetWithdrawalsResponse_Result_Data_Item as the provided CoinbaseWithdrawalResult
+func (t *PrivateGetWithdrawalsResponse_Result_Data_Item) FromCoinbaseWithdrawalResult(v CoinbaseWithdrawalResult) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCoinbaseWithdrawalResult performs a merge with any union data inside the PrivateGetWithdrawalsResponse_Result_Data_Item, using the provided CoinbaseWithdrawalResult
+func (t *PrivateGetWithdrawalsResponse_Result_Data_Item) MergeCoinbaseWithdrawalResult(v CoinbaseWithdrawalResult) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PrivateGetWithdrawalsResponse_Result_Data_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PrivateGetWithdrawalsResponse_Result_Data_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsAddressBookItem returns the union data inside the PrivateSetAddressRequiresSecurityKeyResponse_Result as a AddressBookItem
 func (t PrivateSetAddressRequiresSecurityKeyResponse_Result) AsAddressBookItem() (AddressBookItem, error) {
 	var body AddressBookItem
@@ -17761,6 +18130,14 @@ type ClientInterface interface {
 	//
 	// Adds a new address to the address book. The address book allows you to store addresses for withdrawals, along with beneficiary information for compliance purposes.
 	//
+	// A newly added `withdrawal` or `transfer` address is not usable immediately: it has `status` `waiting` until `waiting_timestamp`, and `private/withdraw` and `private/submit_transfer_to_user` reject it with `-32602` (`address is not usable yet`) in the meantime.
+	//
+	// **Legacy wallet type**
+	//
+	// - `currency`, `type`, `address` and `label` are required. Only the main account can add `withdrawal` and `transfer` addresses; a subaccount can add only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - For XRP, an X-address that does not include a destination tag is rejected with `-32602` (`tag required`).
+	// - Errors: `-32602` (`Address already exists`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, when account verification is required and the account is not verified, or , for `transfer` addresses , when transfers to other users are not enabled for the account.
+	//
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
@@ -17769,6 +18146,8 @@ type ClientInterface interface {
 	//   - `address` together with `currency` and `network` (optional `tag`) , an on-chain address on the selected network, or
 	//   - `counterparty_id` , a CTN counterparty; `currency` is then omitted and the entry applies to all currencies.
 	// - `type` accepts only `withdrawal` and `transfer`.
+	// - If `counterparty_id` is supplied, it takes precedence and `address`, `currency`, `network` and `tag` are ignored. An empty `tag` is treated as no tag.
+	// - An entry that already exists is rejected with `-32602` (`Address already exists`). An on-chain address that fails validation is rejected with `-32602` (`invalid_address`); when validation is temporarily not possible the request fails with `13028` (`temporarily_unavailable`, `reason` `address_validation_unavailable`).
 	// - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 	// - `extra_currencies` is not supported.
 	// - The response contains a Coinbase address book entry object, including the entry `id` which can be used instead of `address` in the other address book methods.
@@ -17981,7 +18360,11 @@ type ClientInterface interface {
 
 	// PrivateCancelTransferById performs a GET /private/cancel_transfer_by_id (the `PrivateCancelTransferById` operationId) request.
 	//
-	// Cancel a pending transfer by its ID. This method allows you to cancel a transfer that has not yet been processed. Once a transfer is processed, it cannot be cancelled.
+	// Cancel a pending transfer by its ID. Only a transfer in state `prepared` (waiting for email confirmation) that was created by the calling account can be cancelled. A transfer in any other state, including one that is already `cancelled` or `confirmed`, cannot be cancelled: the request fails with `13009` (`unauthorized`).
+	//
+	// If no transfer with the given `id` exists for the account, the request fails with `13020` (`not_found`).
+	//
+	// When a wallet security key is enabled on the account, the method validates it: without `authorization_data` the call returns a security key challenge to be signed and repeated.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
@@ -17992,7 +18375,22 @@ type ClientInterface interface {
 
 	// PrivateCancelWithdrawal performs a GET /private/cancel_withdrawal (the `PrivateCancelWithdrawal` operationId) request.
 	//
-	// Cancels a pending withdrawal request. This method allows you to cancel a withdrawal that has not yet been processed. Once a withdrawal is processed, it cannot be cancelled.
+	// Cancels a withdrawal request that has not yet been sent to the network. Once a withdrawal has been processed, it cannot be cancelled.
+	//
+	// **Legacy wallet type**
+	//
+	// - `id` is the positive integer id of the withdrawal.
+	// - A withdrawal can be cancelled in the states `unconfirmed` and `confirmed` (the account owner can also cancel a withdrawal in the state `waiting_for_admin`, i.e. waiting for admin approval); the withdrawn amount is returned to the account balance if it had already been reserved.
+	// - Cancelling an already cancelled withdrawal succeeds and returns the cancelled withdrawal again.
+	// - A withdrawal in any other state (for example `completed`, `rejected` or `interrupted`) cannot be cancelled and the request fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+	//
+	// **Coinbase wallet type**
+	//
+	// - `id` is the string (UUID7) id of the Coinbase withdrawal, as returned by `private/withdraw` or `private/get_withdrawals`; a numeric id is rejected with `-32602`.
+	// - Only withdrawals in the states `prepared` and `awaiting_second_email` (waiting for email confirmation) can be cancelled. Any other state, including `cancelled`, fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+	// - The response is a Coinbase withdrawal object instead of the legacy withdrawal object.
+	//
+	// If no withdrawal with the given `id` exists for the account, the request fails with `13020` (`not_found`).
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
@@ -18098,7 +18496,7 @@ type ClientInterface interface {
 	//
 	// Creates a new API key with the specified scope and permissions. API keys are used for programmatic access to the Deribit API and can be restricted to specific operations and IP addresses.
 	//
-	// The response includes both the API key ID and the secret key. Store the secret securely as it will not be displayed again. You can view the API key details (without the secret) using the `list_api_keys` method.
+	// The response includes the API key ID and `client_secret`. For symmetric keys, store the secret securely. For asymmetric keys, `client_secret` contains a public-key fingerprint rather than a secret. See `private/list_api_keys` for the rules that determine when `client_secret` is included in a list response.
 	//
 	// **Note:** The new API key cannot be granted higher scopes than the API key used for authentication. Attempting to assign a scope that exceeds the authenticating key's permissions will result in an error.
 	//
@@ -18146,6 +18544,11 @@ type ClientInterface interface {
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field; a network that is not configured for the currency is rejected. An optional `label` can be provided, defaulting to `"deposit address"`. This method is available to institutional Coinbase accounts only.
+	//
+	// **Errors**
+	//
+	// - Legacy wallet type: `11093` (`max_addr_count_exceeded`) when no further address can be generated for the currency; `11095` (`disabled_deposit_address_creation`) when address creation is disabled, with `reason` `unverified` when the account is not yet verified; `13904` (`security_key_setup_required`) when mandatory TFA applies to the account and no security key is configured for it.
+	// - Coinbase wallet type: `11050` (`bad_request`, `not_coinbase_insto_user`) for accounts that are not institutional; `-32602` (`network not supported for this currency`) for an unknown `network`; `13028` (`temporarily_unavailable`, `reason` `coinbase_deposit_address_creation_failed`) when the address could not be created.
 	//
 	// **Note:**
 	//
@@ -18435,7 +18838,9 @@ type ClientInterface interface {
 
 	// PrivateGetAddressBook performs a GET /private/get_address_book (the `PrivateGetAddressBook` operationId) request.
 	//
-	// Retrieves the address book entries of the given type. Returns all saved addresses that can be used for withdrawals, along with their labels and beneficiary information if available.
+	// Retrieves the address book entries of the given type. Returns all saved addresses of that type (for example addresses that can be used for withdrawals), along with their labels and beneficiary information if available.
+	//
+	// `status` is `waiting` while a newly added address is still in its security delay and cannot be used yet. `waiting_timestamp` is the time it becomes usable, in milliseconds since the Unix epoch. The field is `null` for Coinbase deposit addresses and omitted for other entries that are not waiting.
 	//
 	// **Coinbase wallet type**
 	//
@@ -18460,6 +18865,31 @@ type ClientInterface interface {
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fget_affiliate_program_info)
 	PrivateGetAffiliateProgramInfo(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PrivateGetBlockRfqAccountQuoteLimits performs a GET /private/get_block_rfq_account_quote_limits (the `PrivateGetBlockRfqAccountQuoteLimits` operationId) request.
+	//
+	// Returns Block RFQ maker quote limits configured for the account (or for a subaccount when `subaccount_id` is provided). Returns an empty array when no matching limits are configured.
+	//
+	// **Requirements**
+	// - Uses the `account:read` scope (not `block_rfq:read`).
+	// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+	//
+	// **Constraints**
+	// - Omit `currency_pair`, `kind`, or `subaccount_id` to leave them unset; passing `null` is rejected.
+	// - `kind` cannot be specified without `currency_pair`.
+	// - Request filtering uses `kind`; response items return the field as `instrument_kind`.
+	//
+	// **Errors**
+	// - `invalid_params` , `kind` is set without `currency_pair`, a parameter is unsupported or `null`, or `subaccount_id` is not allowed.
+	//
+	// To create, update, or remove limits, use [private/set_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-set_block_rfq_account_quote_limits).
+	//
+	// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+	//
+	// **Scope:** `account:read` (plus `mainaccount` when `subaccount_id` is provided)
+	//
+	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fget_block_rfq_account_quote_limits)
+	PrivateGetBlockRfqAccountQuoteLimits(ctx context.Context, params *PrivateGetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PrivateGetBlockRfqMakers performs a GET /private/get_block_rfq_makers (the `PrivateGetBlockRfqMakers` operationId) request.
 	//
@@ -18630,9 +19060,11 @@ type ClientInterface interface {
 	//
 	// Retrieve the current deposit address for the specified currency. Returns the most recently created or used deposit address for receiving funds.
 	//
+	// The result is `null` when the account has no deposit address for the currency yet; create one with `private/create_deposit_address`.
+	//
 	// **Coinbase wallet type**
 	//
-	// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only.
+	// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only; other accounts receive `11050` (`bad_request`, `not_coinbase_insto_user`). An unknown `network` fails with `-32602`.
 	//
 	// **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 	//
@@ -18643,7 +19075,15 @@ type ClientInterface interface {
 
 	// PrivateGetDeposits performs a GET /private/get_deposits (the `PrivateGetDeposits` operationId) request.
 	//
-	// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, confirmations, and other relevant details.
+	// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, and other relevant details, together with the total number of deposits available in `count`.
+	//
+	// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+	//
+	// A deposit rejected during compliance checks and returned to the sender is reported with `state` `refunded` and the `refund_transaction_id` of the refund.
+	//
+	// **Coinbase wallet type**
+	//
+	// The list contains the Coinbase deposits of the account (objects with a `uuid`) first, followed by the historical legacy deposits. `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase deposit objects.
 	//
 	// **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 	//
@@ -19064,7 +19504,9 @@ type ClientInterface interface {
 
 	// PrivateGetTransfers performs a GET /private/get_transfers (the `PrivateGetTransfers` operationId) request.
 	//
-	// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details.
+	// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details, together with the total number of transfers available in `count`.
+	//
+	// `currency` is required and must be a portfolio currency. Items are ordered newest first. For each transfer `direction` is `payment` when the account sent the funds and `income` when it received them.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
@@ -19172,7 +19614,13 @@ type ClientInterface interface {
 
 	// PrivateGetWithdrawals performs a GET /private/get_withdrawals (the `PrivateGetWithdrawals` operationId) request.
 	//
-	// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details.
+	// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details, together with the total number of withdrawals available in `count`.
+	//
+	// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+	//
+	// **Coinbase wallet type**
+	//
+	// The list contains the Coinbase withdrawals of the account (objects with a string `id`, as returned by `private/withdraw`) first, followed by the historical legacy withdrawals (objects with an integer `id`). `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase withdrawal objects.
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
@@ -19205,11 +19653,11 @@ type ClientInterface interface {
 
 	// PrivateListApiKeys performs a GET /private/list_api_keys (the `PrivateListApiKeys` operationId) request.
 	//
-	// Retrieves a list of all API keys associated with the authenticated account. The response includes key details such as ID, name, scope, creation date, last usage, and status (enabled/disabled), but does not include the secret keys for security reasons.
+	// Lists the API keys associated with the authenticated account, including their IDs, names, scopes, creation timestamps, and status.
 	//
-	// Use this method to review and manage your API keys, check their permissions, and monitor their usage.
+	// **Secret visibility:** Access tokens with `account:read` do not receive `client_secret`. If you authenticate with an API key and your access token has `account:read_write`, the response includes `client_secret` only for listed keys whose `max_scope` does not exceed your allowed scope. For asymmetric keys, this field contains a public-key fingerprint, not the private key.
 	//
-	// **[TFA required](https://docs.deribit.com/articles/security-keys)**
+	// **Two-factor authentication (TFA):** For password-token calls with `account:read_write`, this method returns secrets after any required [account security-key check](https://docs.deribit.com/articles/security-keys). The check applies when account TFA is configured. This method does not prompt for TFA when you authenticate with an API key.
 	//
 	// **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 	//
@@ -19353,9 +19801,13 @@ type ClientInterface interface {
 	//
 	// Removes an entry from the address book. This method allows you to delete a saved address that is no longer needed.
 	//
+	// **Legacy wallet type**
+	//
+	// Only the main account can remove addresses; a subaccount receives `12100` (`transfer_not_allowed`). `address` is required.
+	//
 	// **Coinbase wallet type**
 	//
-	// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
+	// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address. If both `id` and `address` are supplied, `id` takes precedence. If no entry matches, the request fails with `13020` (`not_found`).
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
@@ -19403,7 +19855,7 @@ type ClientInterface interface {
 	//
 	// Generates a new secret key for an existing API key while keeping the same key ID and other properties. This is useful if the secret has been compromised or needs to be rotated for security purposes.
 	//
-	// The old secret becomes invalid immediately, and the new secret is returned in the response. Store the new secret securely as it will not be displayed again. All applications using the old secret will need to be updated with the new secret.
+	// The old secret becomes invalid immediately, and the response includes the new secret. Store it securely and update any applications that used the old secret. See `private/list_api_keys` for the rules that determine when the secret is included in a list response.
 	//
 	// **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 	//
@@ -19480,6 +19932,34 @@ type ClientInterface interface {
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fset_announcement_as_read)
 	PrivateSetAnnouncementAsRead(ctx context.Context, params *PrivateSetAnnouncementAsReadParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PrivateSetBlockRfqAccountQuoteLimits performs a GET /private/set_block_rfq_account_quote_limits (the `PrivateSetBlockRfqAccountQuoteLimits` operationId) request.
+	//
+	// Sets, replaces, or removes Block RFQ maker quote limits for a `(currency_pair, kind)` entry on the account (or on a subaccount when `subaccount_id` is provided).
+	//
+	// This call replaces the full entry rather than merging with existing values. To remove an entry, set `allowed` to `true` and omit both `max_amount` and `max_spread`; the response is then an empty array (`[]`). Otherwise, the response is a single-element array containing the stored entry.
+	//
+	// **Requirements**
+	// - Uses the `account:read_write` scope (not `block_rfq:read_write`).
+	// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+	//
+	// **Constraints**
+	// - Omit `max_amount` or `max_spread` to clear that limit; passing `null` is rejected.
+	// - Request configuration uses `kind`; response items return the field as `instrument_kind`.
+	// - For makers, limits are checked on `private/add_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread`), on `private/edit_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread` when legs change), and at trade execution (`allowed` and `max_spread`).
+	//
+	// **Errors**
+	// - `invalid_params` , missing required parameter, unsupported `currency_pair` or `kind`, out-of-range or `null` limit value, or `subaccount_id` not allowed.
+	// - When a maker quote later violates a configured limit, the quote or execution request fails with `account_quote_limit_crossed`.
+	//
+	// To inspect existing limits, use [private/get_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-get_block_rfq_account_quote_limits).
+	//
+	// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+	//
+	// **Scope:** `account:read_write` (plus `mainaccount` when `subaccount_id` is provided)
+	//
+	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fset_block_rfq_account_quote_limits)
+	PrivateSetBlockRfqAccountQuoteLimits(ctx context.Context, params *PrivateSetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PrivateSetClearanceOriginator performs a GET /private/set_clearance_originator (the `PrivateSetClearanceOriginator` operationId) request.
 	//
@@ -19641,20 +20121,56 @@ type ClientInterface interface {
 	//
 	// Transfer funds between two subaccounts or between a subaccount and the main account.
 	//
+	// **Who can transfer where**
+	//
+	// - Without `source`, the funds are taken from the account that made the request.
+	// - With `source` set to another account, the request must carry the `mainaccount` scope, and `source` must belong to the same main account. `source` can be a subaccount or the main account itself.
+	// - Called with main account credentials, `source` can be the main account or any of its subaccounts, and `destination` any other of those accounts.
+	// - Called with subaccount credentials, the only possible transfer is from that subaccount to its main account.
+	//
+	// **Constraints**
+	//
+	// - `source` and `destination` must belong to the same main account, must differ from each other, and must not be disabled subaccounts. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+	// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+	// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+	// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+	// - When `nonce` is supplied and a transfer from the same `source` with that nonce already exists, that transfer is returned instead of creating a new one. The amount, currency and destination of the repeated request are not compared with the original.
+	// - The response contains `source`, the id of the account the funds were taken from.
+	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
-	// **Scope:** `wallets:read_write`
+	// **Scope:** `wallet:read_write`; `mainaccount` when `source` is a different account than the caller
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_between_subaccounts)
 	PrivateSubmitTransferBetweenSubaccounts(ctx context.Context, params *PrivateSubmitTransferBetweenSubaccountsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// PrivateSubmitTransferToSubaccount performs a GET /private/submit_transfer_to_subaccount (the `PrivateSubmitTransferToSubaccount` operationId) request.
 	//
-	// Transfer funds from the main account to a subaccount.
+	// Transfer funds from the account that made the request to another account of the same main account: a subaccount, or the main account itself.
+	//
+	// **Who can transfer where**
+	//
+	// - Called with main account credentials, the source is the main account and `destination` can be any of its subaccounts.
+	// - Called with subaccount credentials, the source is that subaccount and the only possible `destination` is its main account.
+	// - Use `private/submit_transfer_between_subaccounts` to move funds between two subaccounts, or to choose a `source` other than the calling account.
+	//
+	// **Constraints**
+	//
+	// - `destination` must belong to the same main account as the calling account, must not be the calling account itself, and must not be a disabled subaccount. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+	// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+	// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+	// - A `destination` that no longer exists (for example a removed subaccount) fails with `-32602` (`invalid_destination`).
+	// - For accounts connected through the Coinbase retail gateway, only transfers between the main account and an isolated-margin subaccount are allowed; any other transfer fails with `12100` (`transfer_not_allowed`).
+	// - While an isolated-margin subaccount is in a transitional state (setup pending, returning funds, stranded insurance or migrating), transfers to or from it fail with `13008` (`request_failed`, reason `isolated_margin_transitional`).
+	// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+	// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+	// - The response contains `source`, the id of the account the funds were taken from.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
-	// **Scope:** `wallets:read_write`
+	// **Scope:** `wallet:read_write`
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_to_subaccount)
 	PrivateSubmitTransferToSubaccount(ctx context.Context, params *PrivateSubmitTransferToSubaccountParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -19662,6 +20178,22 @@ type ClientInterface interface {
 	// PrivateSubmitTransferToUser performs a GET /private/submit_transfer_to_user (the `PrivateSubmitTransferToUser` operationId) request.
 	//
 	// Transfer funds to another user. This method allows you to send funds from your main account to another Deribit user's account. The transfer is processed internally and does not require blockchain transactions.
+	//
+	// The destination must be an address of type `transfer` in your address book (see `private/add_to_address_book`) whose security delay has passed; any other value fails with `-32602` (`address not from address book` or `address is not usable yet`).
+	//
+	// **Confirmation**
+	//
+	// - If the destination address is trusted, the transfer is created in state `confirmed` (or `waiting_for_admin` when it needs manual approval).
+	// - Otherwise the transfer is created in state `prepared` and a confirmation link is sent by email. It is executed once confirmed and can be cancelled before that with `private/cancel_transfer_by_id`.
+	//
+	// **Constraints**
+	//
+	// - Only the main account can transfer to another user; calling with a subaccount fails with `12100` (`transfer_not_allowed`). The same error is returned when transfers to other users are not enabled for the account or the currency.
+	// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+	// - For a transfer that the backend classifies as a withdrawal, the request fails with `13022` (`withdrawals_disabled`) if withdrawals are disabled for the sending account.
+	// - A `destination` that does not resolve to a valid recipient fails with `-32602` (`invalid_destination`).
+	// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+	// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), `13028` (`temporarily_unavailable`, `reason` `transfer_limit`), and `-32602` for a non-positive amount or an amount with excess precision.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
@@ -19757,13 +20289,20 @@ type ClientInterface interface {
 	//
 	// Updates beneficiary information for an address in the address book. This method allows you to add or modify beneficiary details required for compliance purposes when making withdrawals to certain addresses.
 	//
+	// **Legacy wallet type**
+	//
+	// - `address` and `label` are required in addition to `currency` and `type`; `label` is replaced by the supplied value.
+	// - Only the main account can update `withdrawal` and `transfer` addresses; a subaccount can update only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - Errors: `-32602` (`Address not found`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, or when account verification is required and the account is not verified.
+	//
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the method behaves differently:
 	//
 	// - Required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
 	// - `type` accepts only `withdrawal` and `transfer`.
-	// - `label` is optional.
+	// - `label` is optional and is limited to 50 bytes (longer values are rejected with `-32602`, `too long`). Beneficiary data is changed only when at least one travel rule field is supplied.
+	// - If both `id` and `address` are supplied, `id` takes precedence. `network` and `tag` select among entries that share the same address, as in `private/withdraw`; `network` is required when the address exists on several networks. No match fails with `13020` (`not_found`).
 	// - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 	// - The response contains the updated Coinbase address book entry object instead of `"ok"`.
 	//
@@ -19791,27 +20330,34 @@ type ClientInterface interface {
 	//
 	// Creates a new withdrawal request. This method allows you to withdraw funds from your account to an external address. The withdrawal can be configured with priority settings and must use an address from your address book.
 	//
-	// **Withdrawal Checks & Balance Updates**
+	// **Legacy withdrawal checks**
 	//
 	// Withdrawal funds are checked twice: when a user requests a withdrawal and again when they confirm it via the email link. If available funds decrease between these steps, the withdrawal may be rejected.
 	//
 	// A withdrawal may also be rejected if the on-chain fee increases between the request and confirmation.
 	//
-	// The withdrawal amount is deducted only after all checks pass and the transaction is scheduled. The web-interface Withdrawal tab displays all withdrawals regardless of their status (pending, cancelled, rejected, or completed).
+	// **Preconditions & errors**
+	//
+	// - **Address:** the destination must already be in the address book (`private/add_to_address_book`) and past its security delay. Otherwise the request fails with `-32602` (`address not from address book`, `address is not usable yet`, or , legacy wallet type , `address is awaiting admin confirmation`).
+	// - **Settlement:** while a settlement or delivery of the withdrawn currency is running, the request fails with error `10041` (`settlement_in_progress`). Retry after the settlement has finished.
+	// - **Other errors:** `10009` (`not_enough_funds`), `13022` (`withdrawals_disabled`), and `13028` (`temporarily_unavailable`) with a `reason` such as `withdrawal_limit` (the error data also carries the current `value` and `limit`). Legacy wallet type additionally returns `10052` (`withdrawal_address_risk_is_too_high`), `10053` (`withdrawal_address_info_required`) and `11098` (`account_locked`); Coinbase wallet type reports a locked account as `13028` with `reason` `account_locked`, and an unsupported currency as `-32602`.
+	// - **Legacy wallet type , confirmation:** a withdrawal to an address that is not trusted is created in state `unconfirmed` and must be confirmed through the link sent by email (to both the primary and the secondary security email when a secondary email is configured). A withdrawal to a trusted address needs no email confirmation.
+	// - **Legacy wallet type , idempotency:** when `nonce` is supplied and a withdrawal with the same nonce already exists, that withdrawal is returned instead of creating a new one. The amount, currency and address of the repeated request are not compared with the original.
 	//
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
 	//
-	// - Required parameters are `currency` (any portfolio currency) and `amount`, plus one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`).
-	// - When `address` is an on-chain address, pass `network` (and `tag` when applicable) to identify the address book entry. For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
-	// - `priority` and `nonce` are not supported. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
-	// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`.
+	// - Required parameters are `currency` (a portfolio currency that is currently supported and enabled for Coinbase withdrawals) and `amount`, plus at least one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`). If both are given, `id` takes precedence and `address`, `network` and `tag` are ignored.
+	// - When `address` is an on-chain address, `network` and `tag` are used only to select among address book entries that share the same address: `network` is required when the address exists on more than one network, and `tag` when it exists with more than one tag. If `tag` is omitted, the entry without a tag is preferred, but a single tagged entry is still selected. If no entry matches, the request fails with `13020` (`not_found`); if several still match, with `-32602` (`ambiguous address book entry`). For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
+	// - The address book entry must not be waiting for its security delay (`-32602`, `address is not usable yet`). A CTN withdrawal from an account that is not a legal-entity account fails with `13021` (`forbidden`, `ctn_withdrawal_requires_le_account`).
+	// - `priority` and `nonce` are ignored. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
+	// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`; otherwise the request fails with `13021` (`forbidden`). The `mainaccount` scope is not required.
 	// - The response is a Coinbase withdrawal object instead of the legacy withdrawal object. Its `state` is one of `prepared`, `awaiting_second_email`, `unconfirmed`, `completed` or `cancelled`; withdrawals to an address that is not trusted start as `prepared` and require email confirmation, in which case `transfer_idem` is absent until the withdrawal is submitted to the custodian. Fields that are not set are omitted from the response.
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
-	// **Scope:** `wallet:read_write` and mainaccount
+	// **Scope:** Legacy wallet type: `wallet:read_write` and mainaccount. Coinbase wallet type: `wallet:read_write`
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fwithdraw)
 	PrivateWithdraw(ctx context.Context, params *PrivateWithdrawParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -19955,6 +20501,12 @@ type ClientInterface interface {
 	//
 	// Results can be filtered by instrument kind (future, option, etc.). This method provides a quick overview of market activity across all instruments for a currency.
 	//
+	// **Selection:**
+	// - Without `kind`, the selection is not limited to instruments with a visible order book, and spot instruments whose base or quote currency matches `currency` are included as well.
+	// - With an explicit `kind`, only instruments with a visible order book (`open`, `settlement`, `locked`, `halted`) are returned.
+	// - The result is always an array. Instruments without order book information are skipped, so it can be empty.
+	// - Fields depend on the instrument kind: `open_interest` is returned for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields (`bid_price`, `ask_price`, `mid_price`, `last`, `low`, `high`) and `estimated_delivery_price` (for example on spot instruments) can be `null`.
+	//
 	// **Note:** For real-time updates, Deribit recommends using the WebSocket subscription to `ticker.{instrument_name}.{interval}` instead of polling this endpoint.
 	//
 	// **📖 Related Articles:**
@@ -19970,7 +20522,9 @@ type ClientInterface interface {
 	//
 	// **Note:** `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). `volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late.
 	//
-	// This method provides a quick overview of current market activity and liquidity for a single instrument.
+	// This method provides a quick overview of current market activity and liquidity for a single instrument. The result is an array with a single element (empty if no order book information is available).
+	//
+	// The instrument must have a visible order book (`open`, `settlement`, `locked` or `halted`); otherwise the call fails with `-32602` (`Invalid params`, reason `instrument is not open`). Fields depend on the instrument kind in the same way as in `public/get_book_summary_by_currency`: `open_interest` for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields and `estimated_delivery_price` can be `null`.
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_book_summary_by_instrument)
 	PublicGetBookSummaryByInstrument(ctx context.Context, params *PublicGetBookSummaryByInstrumentParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -20120,7 +20674,11 @@ type ClientInterface interface {
 	//
 	// Retrieves the current index price value for a given index name. Index prices are used as reference prices for mark price calculations and settlement.
 	//
-	// Use `get_index_price_names` or `get_supported_index_names` to retrieve available index names.
+	// `index_name` is required and must be written in lowercase, exactly as returned by `public/get_index_price_names` (for example `btc_usd`, `eth_usdc`). The accepted names are checked against the indexes configured on the server, so use `public/get_index_price_names` as the source of valid names; `public/get_supported_index_names` is built from supported currency pairs and may differ.
+	//
+	// The result contains `index_price` and `estimated_delivery_price`.
+	//
+	// **Errors:** `-32602` (`Invalid params`, reason `invalid index`) when `index_name` is not a currently supported index name, including names written in a different case (for example `BTC_USD`).
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_index_price)
 	PublicGetIndexPrice(ctx context.Context, params *PublicGetIndexPriceParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -20142,7 +20700,7 @@ type ClientInterface interface {
 	//
 	// `is_active` is true while the order book is visible (`open`, `settlement`, `locked`, or `halted`). It is not the same as tradable: only `state` `open` accepts new orders. After delivery the book becomes `delivered` (`is_active` false) and is later archivized.
 	//
-	// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Some USDC spot pairs that support margin loans also include `max_leverage`. Perpetuals still have `expiration_timestamp`.
+	// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Spot instruments include `max_leverage` only on margin-loan (cross) pairs: for USDC-quoted pairs with a borrowable base currency it is derived from the loan margin rate, and for other such pairs it is `1`. On all other spot instruments the field is omitted. Perpetuals still have `expiration_timestamp`.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -20151,9 +20709,9 @@ type ClientInterface interface {
 
 	// PublicGetInstruments performs a GET /public/get_instruments (the `PublicGetInstruments` operationId) request.
 	//
-	// Retrieves trading instruments, filtered by `currency` and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
+	// Retrieves trading instruments, filtered by optional `currency` (default `any`, i.e. every settlement currency) and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
 	//
-	// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second, with a burst of up to 50 requests, counted per client IP address. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
 	//
 	// With `expired=false` (default) the list is not limited to tradable books. It includes visible instruments (`open`, `settlement`, `locked`, `halted`) plus inactive non-combo instruments. Inactive combos are omitted; combo kinds (`future_combo`, `option_combo`) return only visible books. `is_active` can therefore be `false` on this default list. Only `state` `open` accepts new orders.
 	//
@@ -20163,7 +20721,7 @@ type ClientInterface interface {
 	//
 	// Spot matching is different. A spot's settlement field is the pair symbol (for example `BTC_USDC`), not `BTC` or `USDC`. When `expired=false` and `kind` is omitted/`any` for a specific currency, the response unions (1) derivatives with that settlement currency and (2) spots whose base or quote is that currency. `kind=spot` with a specific currency matches spots on either side of the pair. `expired=true` does not apply that extra spot union, so recently delivered spots are not returned under `currency=BTC`.
 	//
-	// Results are sorted with perpetuals first, then by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
+	// Results are sorted with perpetuals and spots first, then dated instruments by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
 	//
 	// **📖 Related Articles:**
 	// - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -20173,45 +20731,24 @@ type ClientInterface interface {
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_instruments)
 	PublicGetInstruments(ctx context.Context, params *PublicGetInstrumentsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// PublicGetLastSettlementsByCurrency performs a GET /public/get_last_settlements_by_currency (the `PublicGetLastSettlementsByCurrency` operationId) request.
-	//
-	// Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
-	//
-	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-	//
-	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-	//
-	// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
-	//
-	// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-	//
-	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_currency)
-	PublicGetLastSettlementsByCurrency(ctx context.Context, params *PublicGetLastSettlementsByCurrencyParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// PublicGetLastSettlementsByInstrument performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
-	//
-	// Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
-	//
-	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-	//
-	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-	//
-	// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This method is useful for tracking settlement history for a specific instrument.
-	//
-	// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-	//
-	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_instrument)
-	PublicGetLastSettlementsByInstrument(ctx context.Context, params *PublicGetLastSettlementsByInstrumentParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
 	// PublicGetLastTradesByCurrency performs a GET /public/get_last_trades_by_currency (the `PublicGetLastTradesByCurrency` operationId) request.
 	//
 	// Retrieves the latest trades that have occurred for instruments in a specific currency. Returns trade details including price, amount, direction, timestamp, and trade ID for all instruments in the currency.
 	//
-	// Results can be filtered by instrument kind and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+	// Results can be filtered by instrument kind (and, for options, by `option_kind`) and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+	//
+	// **Constraints:**
+	// - `start_id` and `start_timestamp` cannot be sent together, and neither can `end_id` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+	// - Trade IDs must belong to the requested `currency` (for example `ETH-15` with `currency=ETH`); otherwise `-32602` (`wrong currency`).
+	// - `option_kind` is accepted only together with `kind=option`.
+	// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 	//
 	// **📖 Related Articles:**
 	// - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -20224,17 +20761,22 @@ type ClientInterface interface {
 	//
 	// Retrieves the latest trades that have occurred for instruments in a specific currency within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 	//
-	// Results can be filtered by instrument kind. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+	// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Results can be filtered by instrument kind (and, for options, by `option_kind`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+	//
+	// **Constraints:**
+	// - `option_kind` is accepted only together with `kind=option`.
+	// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 	//
 	// **📖 Related Articles:**
 	// - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	// - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
-	//
-	// **Scope:** `trade:read`
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_trades_by_currency_and_time)
 	PublicGetLastTradesByCurrencyAndTime(ctx context.Context, params *PublicGetLastTradesByCurrencyAndTimeParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -20243,11 +20785,18 @@ type ClientInterface interface {
 	//
 	// Retrieves the latest trades that have occurred for a specific instrument. Returns trade details including price, amount, direction, timestamp, and trade ID.
 	//
-	// Results can be filtered by sequence number range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+	// Results can be filtered by sequence number range (`start_seq`, `end_seq`) or millisecond timestamp range (`start_timestamp`, `end_timestamp`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. Use `has_more` in the response to detect that more trades are available.
+	//
+	// **Constraints:**
+	// - `start_seq` and `start_timestamp` cannot be sent together, and neither can `end_seq` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+	// - Timestamps and sequence numbers must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -20258,11 +20807,17 @@ type ClientInterface interface {
 	//
 	// Retrieves the latest trades that have occurred for a specific instrument within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 	//
-	// Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID). This method is useful for analyzing trading activity over specific time periods.
+	// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. This method is useful for analyzing trading activity over specific time periods.
+	//
+	// **Constraints:**
+	// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -20282,9 +20837,15 @@ type ClientInterface interface {
 	//
 	// Retrieves the order book (bids and asks) for a given instrument, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 	//
-	// The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000. The response includes price levels sorted by price (bids descending, asks ascending).
+	// The order book depth can be controlled using the `depth` parameter (default `20`). Any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`): `depth=2` returns up to `5` levels per side and `depth=101` up to `1000`. The response includes price levels sorted by price (bids descending, asks ascending).
+	//
+	// If one side of the book is empty, its `bids` / `asks` array is empty and the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+	//
+	// **Server Caching:** Order book snapshots requested via JSON-RPC/REST are cached server-side for up to 1000ms. For real-time updates without caching delay, subscribe to the WebSocket book channel (`book.{instrument_name}.100ms` / `book.{instrument_name}.agg2` / `book.{instrument_name}.raw`, or grouped `book.{instrument_name}.{group}.{depth}.{interval}`, where WebSocket grouped `depth` accepts only `1`, `10`, or `20` , separate from REST `depth`).
 	//
 	// **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	//
+	// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format or the instrument does not exist (`instrument not found`), when `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book)
 	PublicGetOrderBook(ctx context.Context, params *PublicGetOrderBookParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -20293,9 +20854,11 @@ type ClientInterface interface {
 	//
 	// Retrieves the order book (bids and asks) for a given instrument ID, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 	//
-	// This method is similar to `get_order_book` but uses instrument ID instead of instrument name. The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000.
+	// This method is similar to `public/get_order_book` but uses instrument ID instead of instrument name. The `depth` parameter works the same way: default `20`, any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`). The response is cached server-side for up to 1000ms. If one side of the book is empty, its array is empty and the matching `best_*_price` / `best_*_amount` fields are `0` (not `null`).
 	//
 	// **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	//
+	// **Errors:** `13020` (`not_found`, with `data.object` = `instrument_id` and `data.key` = the requested ID) when no instrument has the given ID; `-32602` (`Invalid params`) when `instrument_id` or `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book_by_instrument_id)
 	PublicGetOrderBookByInstrumentId(ctx context.Context, params *PublicGetOrderBookByInstrumentIdParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -20335,11 +20898,18 @@ type ClientInterface interface {
 	//
 	// Retrieves publicly available market data formatted for generating TradingView-compatible candle charts. The data includes open, high, low, close (OHLC) prices and volume for specified time intervals.
 	//
-	// Use the `chart_resolution` parameter to specify the candle interval (e.g., 1m, 5m, 1h, 1d). This method provides the standard format used by TradingView and other charting platforms.
+	// Use the `resolution` parameter to specify the candle interval: a number of minutes (`1`, `3`, `5`, `10`, `15`, `30`, `60`, `120`, `180`, `360`, `720`) or `1D` for daily candles. This method provides the standard format used by TradingView and other charting platforms.
+	//
+	// **Behavior:**
+	// - `instrument_name`, `start_timestamp`, `end_timestamp` and `resolution` are all required. Timestamps must be integers (milliseconds since the UNIX epoch).
+	// - A positive number of minutes that is not in the supported list fails with `-32602` (`unsupported resolution`). A value that does not start with a positive number (for example `abc` or `0`) falls back to `30` minutes. Only the leading number is read, so `1h` or `5m` are treated as `1` and `5` minutes and `1d` as `1` minute; use exactly `1D` (or `D`) for daily candles.
+	// - If the requested range spans more than 5000 candles (the default limit) of the chosen resolution, the start of the range is moved forward so that the latest candles ending at `end_timestamp` are returned. Start and end are also rounded to candle boundaries, so the number of returned candles is not guaranteed to be exactly 5000.
+	// - When there are no candles for the range, the call succeeds with `status` set to `no_data` and empty `ticks`, `volume`, `cost`, `open`, `close`, `high` and `low` arrays.
+	// - Results are cached on the server for about 15 seconds. If the chart search times out, the call fails with `13028` (`temporarily_unavailable`); retry later.
 	//
 	// **Note:** Block Trades and Block RFQ trades are not included in chart prices or volume.
 	//
-	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
+	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. The call fails with `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -20425,9 +20995,13 @@ type ClientInterface interface {
 	//
 	// This is a lightweight method for getting current market data for a single instrument. For real-time updates, consider using WebSocket subscriptions to ticker channels.
 	//
+	// `open_interest` and `estimated_delivery_price` are returned for derivatives only; spot tickers do not include them. If one side of the book is empty, the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+	//
 	// **Note:** `stats.volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late. Trades with delayed publication do not affect `last_price` or the 24-hour `high`, `low` and `price_change`. `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). For spot instruments routed to Coinbase Exchange, `volume_notional`, `volume_usd` and their `_realtime`/`_delayed` breakdowns are omitted from `stats`.
 	//
 	// **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	//
+	// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format, is not found (`instrument not found`), or refers to an archived instrument (`instrument is not active`).
 	//
 	// **📖 Related Articles:**
 	// - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
@@ -20513,6 +21087,14 @@ func (c *Client) PrivateAddBlockRfqQuote(ctx context.Context, params *PrivateAdd
 //
 // Adds a new address to the address book. The address book allows you to store addresses for withdrawals, along with beneficiary information for compliance purposes.
 //
+// A newly added `withdrawal` or `transfer` address is not usable immediately: it has `status` `waiting` until `waiting_timestamp`, and `private/withdraw` and `private/submit_transfer_to_user` reject it with `-32602` (`address is not usable yet`) in the meantime.
+//
+// **Legacy wallet type**
+//
+// - `currency`, `type`, `address` and `label` are required. Only the main account can add `withdrawal` and `transfer` addresses; a subaccount can add only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - For XRP, an X-address that does not include a destination tag is rejected with `-32602` (`tag required`).
+// - Errors: `-32602` (`Address already exists`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, when account verification is required and the account is not verified, or , for `transfer` addresses , when transfers to other users are not enabled for the account.
+//
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
@@ -20522,6 +21104,8 @@ func (c *Client) PrivateAddBlockRfqQuote(ctx context.Context, params *PrivateAdd
 //   - `counterparty_id` , a CTN counterparty; `currency` is then omitted and the entry applies to all currencies.
 //
 // - `type` accepts only `withdrawal` and `transfer`.
+// - If `counterparty_id` is supplied, it takes precedence and `address`, `currency`, `network` and `tag` are ignored. An empty `tag` is treated as no tag.
+// - An entry that already exists is rejected with `-32602` (`Address already exists`). An on-chain address that fails validation is rejected with `-32602` (`invalid_address`); when validation is temporarily not possible the request fails with `13028` (`temporarily_unavailable`, `reason` `address_validation_unavailable`).
 // - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 // - `extra_currencies` is not supported.
 // - The response contains a Coinbase address book entry object, including the entry `id` which can be used instead of `address` in the other address book methods.
@@ -20884,7 +21468,11 @@ func (c *Client) PrivateCancelQuotes(ctx context.Context, params *PrivateCancelQ
 
 // PrivateCancelTransferById performs a GET /private/cancel_transfer_by_id (the `PrivateCancelTransferById` operationId) request.
 //
-// Cancel a pending transfer by its ID. This method allows you to cancel a transfer that has not yet been processed. Once a transfer is processed, it cannot be cancelled.
+// Cancel a pending transfer by its ID. Only a transfer in state `prepared` (waiting for email confirmation) that was created by the calling account can be cancelled. A transfer in any other state, including one that is already `cancelled` or `confirmed`, cannot be cancelled: the request fails with `13009` (`unauthorized`).
+//
+// If no transfer with the given `id` exists for the account, the request fails with `13020` (`not_found`).
+//
+// When a wallet security key is enabled on the account, the method validates it: without `authorization_data` the call returns a security key challenge to be signed and repeated.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
@@ -20905,7 +21493,22 @@ func (c *Client) PrivateCancelTransferById(ctx context.Context, params *PrivateC
 
 // PrivateCancelWithdrawal performs a GET /private/cancel_withdrawal (the `PrivateCancelWithdrawal` operationId) request.
 //
-// Cancels a pending withdrawal request. This method allows you to cancel a withdrawal that has not yet been processed. Once a withdrawal is processed, it cannot be cancelled.
+// Cancels a withdrawal request that has not yet been sent to the network. Once a withdrawal has been processed, it cannot be cancelled.
+//
+// **Legacy wallet type**
+//
+// - `id` is the positive integer id of the withdrawal.
+// - A withdrawal can be cancelled in the states `unconfirmed` and `confirmed` (the account owner can also cancel a withdrawal in the state `waiting_for_admin`, i.e. waiting for admin approval); the withdrawn amount is returned to the account balance if it had already been reserved.
+// - Cancelling an already cancelled withdrawal succeeds and returns the cancelled withdrawal again.
+// - A withdrawal in any other state (for example `completed`, `rejected` or `interrupted`) cannot be cancelled and the request fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+//
+// **Coinbase wallet type**
+//
+// - `id` is the string (UUID7) id of the Coinbase withdrawal, as returned by `private/withdraw` or `private/get_withdrawals`; a numeric id is rejected with `-32602`.
+// - Only withdrawals in the states `prepared` and `awaiting_second_email` (waiting for email confirmation) can be cancelled. Any other state, including `cancelled`, fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+// - The response is a Coinbase withdrawal object instead of the legacy withdrawal object.
+//
+// If no withdrawal with the given `id` exists for the account, the request fails with `13020` (`not_found`).
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
@@ -21081,7 +21684,7 @@ func (c *Client) PrivateCoinbaseEstimateWithdrawalFee(ctx context.Context, param
 //
 // Creates a new API key with the specified scope and permissions. API keys are used for programmatic access to the Deribit API and can be restricted to specific operations and IP addresses.
 //
-// The response includes both the API key ID and the secret key. Store the secret securely as it will not be displayed again. You can view the API key details (without the secret) using the `list_api_keys` method.
+// The response includes the API key ID and `client_secret`. For symmetric keys, store the secret securely. For asymmetric keys, `client_secret` contains a public-key fingerprint rather than a secret. See `private/list_api_keys` for the rules that determine when `client_secret` is included in a list response.
 //
 // **Note:** The new API key cannot be granted higher scopes than the API key used for authentication. Attempting to assign a scope that exceeds the authenticating key's permissions will result in an error.
 //
@@ -21159,6 +21762,11 @@ func (c *Client) PrivateCreateCombo(ctx context.Context, params *PrivateCreateCo
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field; a network that is not configured for the currency is rejected. An optional `label` can be provided, defaulting to `"deposit address"`. This method is available to institutional Coinbase accounts only.
+//
+// **Errors**
+//
+// - Legacy wallet type: `11093` (`max_addr_count_exceeded`) when no further address can be generated for the currency; `11095` (`disabled_deposit_address_creation`) when address creation is disabled, with `reason` `unverified` when the account is not yet verified; `13904` (`security_key_setup_required`) when mandatory TFA applies to the account and no security key is configured for it.
+// - Coinbase wallet type: `11050` (`bad_request`, `not_coinbase_insto_user`) for accounts that are not institutional; `-32602` (`network not supported for this currency`) for an unknown `network`; `13028` (`temporarily_unavailable`, `reason` `coinbase_deposit_address_creation_failed`) when the address could not be created.
 //
 // **Note:**
 //
@@ -21628,7 +22236,9 @@ func (c *Client) PrivateGetAddressBeneficiary(ctx context.Context, params *Priva
 
 // PrivateGetAddressBook performs a GET /private/get_address_book (the `PrivateGetAddressBook` operationId) request.
 //
-// Retrieves the address book entries of the given type. Returns all saved addresses that can be used for withdrawals, along with their labels and beneficiary information if available.
+// Retrieves the address book entries of the given type. Returns all saved addresses of that type (for example addresses that can be used for withdrawals), along with their labels and beneficiary information if available.
+//
+// `status` is `waiting` while a newly added address is still in its security delay and cannot be used yet. `waiting_timestamp` is the time it becomes usable, in milliseconds since the Unix epoch. The field is `null` for Coinbase deposit addresses and omitted for other entries that are not waiting.
 //
 // **Coinbase wallet type**
 //
@@ -21664,6 +22274,41 @@ func (c *Client) PrivateGetAddressBook(ctx context.Context, params *PrivateGetAd
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fget_affiliate_program_info)
 func (c *Client) PrivateGetAffiliateProgramInfo(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPrivateGetAffiliateProgramInfoRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PrivateGetBlockRfqAccountQuoteLimits performs a GET /private/get_block_rfq_account_quote_limits (the `PrivateGetBlockRfqAccountQuoteLimits` operationId) request.
+//
+// Returns Block RFQ maker quote limits configured for the account (or for a subaccount when `subaccount_id` is provided). Returns an empty array when no matching limits are configured.
+//
+// **Requirements**
+// - Uses the `account:read` scope (not `block_rfq:read`).
+// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+//
+// **Constraints**
+// - Omit `currency_pair`, `kind`, or `subaccount_id` to leave them unset; passing `null` is rejected.
+// - `kind` cannot be specified without `currency_pair`.
+// - Request filtering uses `kind`; response items return the field as `instrument_kind`.
+//
+// **Errors**
+// - `invalid_params` , `kind` is set without `currency_pair`, a parameter is unsupported or `null`, or `subaccount_id` is not allowed.
+//
+// To create, update, or remove limits, use [private/set_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-set_block_rfq_account_quote_limits).
+//
+// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+//
+// **Scope:** `account:read` (plus `mainaccount` when `subaccount_id` is provided)
+//
+// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fget_block_rfq_account_quote_limits)
+func (c *Client) PrivateGetBlockRfqAccountQuoteLimits(ctx context.Context, params *PrivateGetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPrivateGetBlockRfqAccountQuoteLimitsRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -21973,9 +22618,11 @@ func (c *Client) PrivateGetCurrencies(ctx context.Context, reqEditors ...Request
 //
 // Retrieve the current deposit address for the specified currency. Returns the most recently created or used deposit address for receiving funds.
 //
+// The result is `null` when the account has no deposit address for the currency yet; create one with `private/create_deposit_address`.
+//
 // **Coinbase wallet type**
 //
-// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only.
+// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only; other accounts receive `11050` (`bad_request`, `not_coinbase_insto_user`). An unknown `network` fails with `-32602`.
 //
 // **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 //
@@ -21996,7 +22643,15 @@ func (c *Client) PrivateGetCurrentDepositAddress(ctx context.Context, params *Pr
 
 // PrivateGetDeposits performs a GET /private/get_deposits (the `PrivateGetDeposits` operationId) request.
 //
-// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, confirmations, and other relevant details.
+// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, and other relevant details, together with the total number of deposits available in `count`.
+//
+// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+//
+// A deposit rejected during compliance checks and returned to the sender is reported with `state` `refunded` and the `refund_transaction_id` of the refund.
+//
+// **Coinbase wallet type**
+//
+// The list contains the Coinbase deposits of the account (objects with a `uuid`) first, followed by the historical legacy deposits. `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase deposit objects.
 //
 // **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 //
@@ -22707,7 +23362,9 @@ func (c *Client) PrivateGetTransactionLog(ctx context.Context, params *PrivateGe
 
 // PrivateGetTransfers performs a GET /private/get_transfers (the `PrivateGetTransfers` operationId) request.
 //
-// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details.
+// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details, together with the total number of transfers available in `count`.
+//
+// `currency` is required and must be a portfolio currency. Items are ordered newest first. For each transfer `direction` is `payment` when the account sent the funds and `income` when it received them.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
@@ -22895,7 +23552,13 @@ func (c *Client) PrivateGetUserTradesByOrder(ctx context.Context, params *Privat
 
 // PrivateGetWithdrawals performs a GET /private/get_withdrawals (the `PrivateGetWithdrawals` operationId) request.
 //
-// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details.
+// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details, together with the total number of withdrawals available in `count`.
+//
+// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+//
+// **Coinbase wallet type**
+//
+// The list contains the Coinbase withdrawals of the account (objects with a string `id`, as returned by `private/withdraw`) first, followed by the historical legacy withdrawals (objects with an integer `id`). `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase withdrawal objects.
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
@@ -22958,11 +23621,11 @@ func (c *Client) PrivateListAddressBeneficiaries(ctx context.Context, params *Pr
 
 // PrivateListApiKeys performs a GET /private/list_api_keys (the `PrivateListApiKeys` operationId) request.
 //
-// Retrieves a list of all API keys associated with the authenticated account. The response includes key details such as ID, name, scope, creation date, last usage, and status (enabled/disabled), but does not include the secret keys for security reasons.
+// Lists the API keys associated with the authenticated account, including their IDs, names, scopes, creation timestamps, and status.
 //
-// Use this method to review and manage your API keys, check their permissions, and monitor their usage.
+// **Secret visibility:** Access tokens with `account:read` do not receive `client_secret`. If you authenticate with an API key and your access token has `account:read_write`, the response includes `client_secret` only for listed keys whose `max_scope` does not exceed your allowed scope. For asymmetric keys, this field contains a public-key fingerprint, not the private key.
 //
-// **[TFA required](https://docs.deribit.com/articles/security-keys)**
+// **Two-factor authentication (TFA):** For password-token calls with `account:read_write`, this method returns secrets after any required [account security-key check](https://docs.deribit.com/articles/security-keys). The check applies when account TFA is configured. This method does not prompt for TFA when you authenticate with an API key.
 //
 // **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 //
@@ -23186,9 +23849,13 @@ func (c *Client) PrivateRemoveApiKey(ctx context.Context, params *PrivateRemoveA
 //
 // Removes an entry from the address book. This method allows you to delete a saved address that is no longer needed.
 //
+// **Legacy wallet type**
+//
+// Only the main account can remove addresses; a subaccount receives `12100` (`transfer_not_allowed`). `address` is required.
+//
 // **Coinbase wallet type**
 //
-// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
+// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address. If both `id` and `address` are supplied, `id` takes precedence. If no entry matches, the request fails with `13020` (`not_found`).
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
@@ -23256,7 +23923,7 @@ func (c *Client) PrivateRemoveSubaccount(ctx context.Context, params *PrivateRem
 //
 // Generates a new secret key for an existing API key while keeping the same key ID and other properties. This is useful if the secret has been compromised or needs to be rotated for security purposes.
 //
-// The old secret becomes invalid immediately, and the new secret is returned in the response. Store the new secret securely as it will not be displayed again. All applications using the old secret will need to be updated with the new secret.
+// The old secret becomes invalid immediately, and the response includes the new secret. Store it securely and update any applications that used the old secret. See `private/list_api_keys` for the rules that determine when the secret is included in a list response.
 //
 // **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 //
@@ -23384,6 +24051,44 @@ func (c *Client) PrivateSetAddressRequiresSecurityKey(ctx context.Context, param
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fset_announcement_as_read)
 func (c *Client) PrivateSetAnnouncementAsRead(ctx context.Context, params *PrivateSetAnnouncementAsReadParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPrivateSetAnnouncementAsReadRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PrivateSetBlockRfqAccountQuoteLimits performs a GET /private/set_block_rfq_account_quote_limits (the `PrivateSetBlockRfqAccountQuoteLimits` operationId) request.
+//
+// Sets, replaces, or removes Block RFQ maker quote limits for a `(currency_pair, kind)` entry on the account (or on a subaccount when `subaccount_id` is provided).
+//
+// This call replaces the full entry rather than merging with existing values. To remove an entry, set `allowed` to `true` and omit both `max_amount` and `max_spread`; the response is then an empty array (`[]`). Otherwise, the response is a single-element array containing the stored entry.
+//
+// **Requirements**
+// - Uses the `account:read_write` scope (not `block_rfq:read_write`).
+// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+//
+// **Constraints**
+// - Omit `max_amount` or `max_spread` to clear that limit; passing `null` is rejected.
+// - Request configuration uses `kind`; response items return the field as `instrument_kind`.
+// - For makers, limits are checked on `private/add_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread`), on `private/edit_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread` when legs change), and at trade execution (`allowed` and `max_spread`).
+//
+// **Errors**
+// - `invalid_params` , missing required parameter, unsupported `currency_pair` or `kind`, out-of-range or `null` limit value, or `subaccount_id` not allowed.
+// - When a maker quote later violates a configured limit, the quote or execution request fails with `account_quote_limit_crossed`.
+//
+// To inspect existing limits, use [private/get_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-get_block_rfq_account_quote_limits).
+//
+// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+//
+// **Scope:** `account:read_write` (plus `mainaccount` when `subaccount_id` is provided)
+//
+// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fset_block_rfq_account_quote_limits)
+func (c *Client) PrivateSetBlockRfqAccountQuoteLimits(ctx context.Context, params *PrivateSetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPrivateSetBlockRfqAccountQuoteLimitsRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -23654,9 +24359,26 @@ func (c *Client) PrivateSimulatePortfolio(ctx context.Context, params *PrivateSi
 //
 // Transfer funds between two subaccounts or between a subaccount and the main account.
 //
+// **Who can transfer where**
+//
+// - Without `source`, the funds are taken from the account that made the request.
+// - With `source` set to another account, the request must carry the `mainaccount` scope, and `source` must belong to the same main account. `source` can be a subaccount or the main account itself.
+// - Called with main account credentials, `source` can be the main account or any of its subaccounts, and `destination` any other of those accounts.
+// - Called with subaccount credentials, the only possible transfer is from that subaccount to its main account.
+//
+// **Constraints**
+//
+// - `source` and `destination` must belong to the same main account, must differ from each other, and must not be disabled subaccounts. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+// - When `nonce` is supplied and a transfer from the same `source` with that nonce already exists, that transfer is returned instead of creating a new one. The amount, currency and destination of the repeated request are not compared with the original.
+// - The response contains `source`, the id of the account the funds were taken from.
+//
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
-// **Scope:** `wallets:read_write`
+// **Scope:** `wallet:read_write`; `mainaccount` when `source` is a different account than the caller
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_between_subaccounts)
 func (c *Client) PrivateSubmitTransferBetweenSubaccounts(ctx context.Context, params *PrivateSubmitTransferBetweenSubaccountsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -23673,11 +24395,30 @@ func (c *Client) PrivateSubmitTransferBetweenSubaccounts(ctx context.Context, pa
 
 // PrivateSubmitTransferToSubaccount performs a GET /private/submit_transfer_to_subaccount (the `PrivateSubmitTransferToSubaccount` operationId) request.
 //
-// Transfer funds from the main account to a subaccount.
+// Transfer funds from the account that made the request to another account of the same main account: a subaccount, or the main account itself.
+//
+// **Who can transfer where**
+//
+// - Called with main account credentials, the source is the main account and `destination` can be any of its subaccounts.
+// - Called with subaccount credentials, the source is that subaccount and the only possible `destination` is its main account.
+// - Use `private/submit_transfer_between_subaccounts` to move funds between two subaccounts, or to choose a `source` other than the calling account.
+//
+// **Constraints**
+//
+// - `destination` must belong to the same main account as the calling account, must not be the calling account itself, and must not be a disabled subaccount. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+// - A `destination` that no longer exists (for example a removed subaccount) fails with `-32602` (`invalid_destination`).
+// - For accounts connected through the Coinbase retail gateway, only transfers between the main account and an isolated-margin subaccount are allowed; any other transfer fails with `12100` (`transfer_not_allowed`).
+// - While an isolated-margin subaccount is in a transitional state (setup pending, returning funds, stranded insurance or migrating), transfers to or from it fail with `13008` (`request_failed`, reason `isolated_margin_transitional`).
+// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+// - The response contains `source`, the id of the account the funds were taken from.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
-// **Scope:** `wallets:read_write`
+// **Scope:** `wallet:read_write`
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_to_subaccount)
 func (c *Client) PrivateSubmitTransferToSubaccount(ctx context.Context, params *PrivateSubmitTransferToSubaccountParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -23695,6 +24436,22 @@ func (c *Client) PrivateSubmitTransferToSubaccount(ctx context.Context, params *
 // PrivateSubmitTransferToUser performs a GET /private/submit_transfer_to_user (the `PrivateSubmitTransferToUser` operationId) request.
 //
 // Transfer funds to another user. This method allows you to send funds from your main account to another Deribit user's account. The transfer is processed internally and does not require blockchain transactions.
+//
+// The destination must be an address of type `transfer` in your address book (see `private/add_to_address_book`) whose security delay has passed; any other value fails with `-32602` (`address not from address book` or `address is not usable yet`).
+//
+// **Confirmation**
+//
+// - If the destination address is trusted, the transfer is created in state `confirmed` (or `waiting_for_admin` when it needs manual approval).
+// - Otherwise the transfer is created in state `prepared` and a confirmation link is sent by email. It is executed once confirmed and can be cancelled before that with `private/cancel_transfer_by_id`.
+//
+// **Constraints**
+//
+// - Only the main account can transfer to another user; calling with a subaccount fails with `12100` (`transfer_not_allowed`). The same error is returned when transfers to other users are not enabled for the account or the currency.
+// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+// - For a transfer that the backend classifies as a withdrawal, the request fails with `13022` (`withdrawals_disabled`) if withdrawals are disabled for the sending account.
+// - A `destination` that does not resolve to a valid recipient fails with `-32602` (`invalid_destination`).
+// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), `13028` (`temporarily_unavailable`, `reason` `transfer_limit`), and `-32602` for a non-positive amount or an amount with excess precision.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
@@ -23850,13 +24607,20 @@ func (c *Client) PrivateUnsubscribeAll(ctx context.Context, reqEditors ...Reques
 //
 // Updates beneficiary information for an address in the address book. This method allows you to add or modify beneficiary details required for compliance purposes when making withdrawals to certain addresses.
 //
+// **Legacy wallet type**
+//
+// - `address` and `label` are required in addition to `currency` and `type`; `label` is replaced by the supplied value.
+// - Only the main account can update `withdrawal` and `transfer` addresses; a subaccount can update only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - Errors: `-32602` (`Address not found`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, or when account verification is required and the account is not verified.
+//
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the method behaves differently:
 //
 // - Required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
 // - `type` accepts only `withdrawal` and `transfer`.
-// - `label` is optional.
+// - `label` is optional and is limited to 50 bytes (longer values are rejected with `-32602`, `too long`). Beneficiary data is changed only when at least one travel rule field is supplied.
+// - If both `id` and `address` are supplied, `id` takes precedence. `network` and `tag` select among entries that share the same address, as in `private/withdraw`; `network` is required when the address exists on several networks. No match fails with `13020` (`not_found`).
 // - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 // - The response contains the updated Coinbase address book entry object instead of `"ok"`.
 //
@@ -23904,27 +24668,34 @@ func (c *Client) PrivateVerifyBlockTrade(ctx context.Context, params *PrivateVer
 //
 // Creates a new withdrawal request. This method allows you to withdraw funds from your account to an external address. The withdrawal can be configured with priority settings and must use an address from your address book.
 //
-// **Withdrawal Checks & Balance Updates**
+// **Legacy withdrawal checks**
 //
 // Withdrawal funds are checked twice: when a user requests a withdrawal and again when they confirm it via the email link. If available funds decrease between these steps, the withdrawal may be rejected.
 //
 // A withdrawal may also be rejected if the on-chain fee increases between the request and confirmation.
 //
-// The withdrawal amount is deducted only after all checks pass and the transaction is scheduled. The web-interface Withdrawal tab displays all withdrawals regardless of their status (pending, cancelled, rejected, or completed).
+// **Preconditions & errors**
+//
+// - **Address:** the destination must already be in the address book (`private/add_to_address_book`) and past its security delay. Otherwise the request fails with `-32602` (`address not from address book`, `address is not usable yet`, or , legacy wallet type , `address is awaiting admin confirmation`).
+// - **Settlement:** while a settlement or delivery of the withdrawn currency is running, the request fails with error `10041` (`settlement_in_progress`). Retry after the settlement has finished.
+// - **Other errors:** `10009` (`not_enough_funds`), `13022` (`withdrawals_disabled`), and `13028` (`temporarily_unavailable`) with a `reason` such as `withdrawal_limit` (the error data also carries the current `value` and `limit`). Legacy wallet type additionally returns `10052` (`withdrawal_address_risk_is_too_high`), `10053` (`withdrawal_address_info_required`) and `11098` (`account_locked`); Coinbase wallet type reports a locked account as `13028` with `reason` `account_locked`, and an unsupported currency as `-32602`.
+// - **Legacy wallet type , confirmation:** a withdrawal to an address that is not trusted is created in state `unconfirmed` and must be confirmed through the link sent by email (to both the primary and the secondary security email when a secondary email is configured). A withdrawal to a trusted address needs no email confirmation.
+// - **Legacy wallet type , idempotency:** when `nonce` is supplied and a withdrawal with the same nonce already exists, that withdrawal is returned instead of creating a new one. The amount, currency and address of the repeated request are not compared with the original.
 //
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
 //
-// - Required parameters are `currency` (any portfolio currency) and `amount`, plus one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`).
-// - When `address` is an on-chain address, pass `network` (and `tag` when applicable) to identify the address book entry. For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
-// - `priority` and `nonce` are not supported. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
-// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`.
+// - Required parameters are `currency` (a portfolio currency that is currently supported and enabled for Coinbase withdrawals) and `amount`, plus at least one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`). If both are given, `id` takes precedence and `address`, `network` and `tag` are ignored.
+// - When `address` is an on-chain address, `network` and `tag` are used only to select among address book entries that share the same address: `network` is required when the address exists on more than one network, and `tag` when it exists with more than one tag. If `tag` is omitted, the entry without a tag is preferred, but a single tagged entry is still selected. If no entry matches, the request fails with `13020` (`not_found`); if several still match, with `-32602` (`ambiguous address book entry`). For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
+// - The address book entry must not be waiting for its security delay (`-32602`, `address is not usable yet`). A CTN withdrawal from an account that is not a legal-entity account fails with `13021` (`forbidden`, `ctn_withdrawal_requires_le_account`).
+// - `priority` and `nonce` are ignored. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
+// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`; otherwise the request fails with `13021` (`forbidden`). The `mainaccount` scope is not required.
 // - The response is a Coinbase withdrawal object instead of the legacy withdrawal object. Its `state` is one of `prepared`, `awaiting_second_email`, `unconfirmed`, `completed` or `cancelled`; withdrawals to an address that is not trusted start as `prepared` and require email confirmation, in which case `transfer_idem` is absent until the withdrawal is submitted to the custodian. Fields that are not set are omitted from the response.
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
-// **Scope:** `wallet:read_write` and mainaccount
+// **Scope:** Legacy wallet type: `wallet:read_write` and mainaccount. Coinbase wallet type: `wallet:read_write`
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fwithdraw)
 func (c *Client) PrivateWithdraw(ctx context.Context, params *PrivateWithdrawParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -24158,6 +24929,12 @@ func (c *Client) PublicGetBlockRfqTrades(ctx context.Context, params *PublicGetB
 //
 // Results can be filtered by instrument kind (future, option, etc.). This method provides a quick overview of market activity across all instruments for a currency.
 //
+// **Selection:**
+// - Without `kind`, the selection is not limited to instruments with a visible order book, and spot instruments whose base or quote currency matches `currency` are included as well.
+// - With an explicit `kind`, only instruments with a visible order book (`open`, `settlement`, `locked`, `halted`) are returned.
+// - The result is always an array. Instruments without order book information are skipped, so it can be empty.
+// - Fields depend on the instrument kind: `open_interest` is returned for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields (`bid_price`, `ask_price`, `mid_price`, `last`, `low`, `high`) and `estimated_delivery_price` (for example on spot instruments) can be `null`.
+//
 // **Note:** For real-time updates, Deribit recommends using the WebSocket subscription to `ticker.{instrument_name}.{interval}` instead of polling this endpoint.
 //
 // **📖 Related Articles:**
@@ -24183,7 +24960,9 @@ func (c *Client) PublicGetBookSummaryByCurrency(ctx context.Context, params *Pub
 //
 // **Note:** `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). `volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late.
 //
-// This method provides a quick overview of current market activity and liquidity for a single instrument.
+// This method provides a quick overview of current market activity and liquidity for a single instrument. The result is an array with a single element (empty if no order book information is available).
+//
+// The instrument must have a visible order book (`open`, `settlement`, `locked` or `halted`); otherwise the call fails with `-32602` (`Invalid params`, reason `instrument is not open`). Fields depend on the instrument kind in the same way as in `public/get_book_summary_by_currency`: `open_interest` for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields and `estimated_delivery_price` can be `null`.
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_book_summary_by_instrument)
 func (c *Client) PublicGetBookSummaryByInstrument(ctx context.Context, params *PublicGetBookSummaryByInstrumentParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -24463,7 +25242,11 @@ func (c *Client) PublicGetIndexChartData(ctx context.Context, params *PublicGetI
 //
 // Retrieves the current index price value for a given index name. Index prices are used as reference prices for mark price calculations and settlement.
 //
-// Use `get_index_price_names` or `get_supported_index_names` to retrieve available index names.
+// `index_name` is required and must be written in lowercase, exactly as returned by `public/get_index_price_names` (for example `btc_usd`, `eth_usdc`). The accepted names are checked against the indexes configured on the server, so use `public/get_index_price_names` as the source of valid names; `public/get_supported_index_names` is built from supported currency pairs and may differ.
+//
+// The result contains `index_price` and `estimated_delivery_price`.
+//
+// **Errors:** `-32602` (`Invalid params`, reason `invalid index`) when `index_name` is not a currently supported index name, including names written in a different case (for example `BTC_USD`).
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_index_price)
 func (c *Client) PublicGetIndexPrice(ctx context.Context, params *PublicGetIndexPriceParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -24505,7 +25288,7 @@ func (c *Client) PublicGetIndexPriceNames(ctx context.Context, params *PublicGet
 //
 // `is_active` is true while the order book is visible (`open`, `settlement`, `locked`, or `halted`). It is not the same as tradable: only `state` `open` accepts new orders. After delivery the book becomes `delivered` (`is_active` false) and is later archivized.
 //
-// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Some USDC spot pairs that support margin loans also include `max_leverage`. Perpetuals still have `expiration_timestamp`.
+// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Spot instruments include `max_leverage` only on margin-loan (cross) pairs: for USDC-quoted pairs with a borrowable base currency it is derived from the loan margin rate, and for other such pairs it is `1`. On all other spot instruments the field is omitted. Perpetuals still have `expiration_timestamp`.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -24524,9 +25307,9 @@ func (c *Client) PublicGetInstrument(ctx context.Context, params *PublicGetInstr
 
 // PublicGetInstruments performs a GET /public/get_instruments (the `PublicGetInstruments` operationId) request.
 //
-// Retrieves trading instruments, filtered by `currency` and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
+// Retrieves trading instruments, filtered by optional `currency` (default `any`, i.e. every settlement currency) and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
 //
-// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second, with a burst of up to 50 requests, counted per client IP address. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
 //
 // With `expired=false` (default) the list is not limited to tradable books. It includes visible instruments (`open`, `settlement`, `locked`, `halted`) plus inactive non-combo instruments. Inactive combos are omitted; combo kinds (`future_combo`, `option_combo`) return only visible books. `is_active` can therefore be `false` on this default list. Only `state` `open` accepts new orders.
 //
@@ -24536,7 +25319,7 @@ func (c *Client) PublicGetInstrument(ctx context.Context, params *PublicGetInstr
 //
 // Spot matching is different. A spot's settlement field is the pair symbol (for example `BTC_USDC`), not `BTC` or `USDC`. When `expired=false` and `kind` is omitted/`any` for a specific currency, the response unions (1) derivatives with that settlement currency and (2) spots whose base or quote is that currency. `kind=spot` with a specific currency matches spots on either side of the pair. `expired=true` does not apply that extra spot union, so recently delivered spots are not returned under `currency=BTC`.
 //
-// Results are sorted with perpetuals first, then by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
+// Results are sorted with perpetuals and spots first, then dated instruments by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
 //
 // **📖 Related Articles:**
 // - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -24556,65 +25339,24 @@ func (c *Client) PublicGetInstruments(ctx context.Context, params *PublicGetInst
 	return c.Client.Do(req)
 }
 
-// PublicGetLastSettlementsByCurrency performs a GET /public/get_last_settlements_by_currency (the `PublicGetLastSettlementsByCurrency` operationId) request.
-//
-// Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
-//
-// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-//
-// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-//
-// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
-//
-// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-//
-// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_currency)
-func (c *Client) PublicGetLastSettlementsByCurrency(ctx context.Context, params *PublicGetLastSettlementsByCurrencyParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewPublicGetLastSettlementsByCurrencyRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// PublicGetLastSettlementsByInstrument performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
-//
-// Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
-//
-// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-//
-// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-//
-// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This method is useful for tracking settlement history for a specific instrument.
-//
-// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-//
-// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_instrument)
-func (c *Client) PublicGetLastSettlementsByInstrument(ctx context.Context, params *PublicGetLastSettlementsByInstrumentParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewPublicGetLastSettlementsByInstrumentRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
 // PublicGetLastTradesByCurrency performs a GET /public/get_last_trades_by_currency (the `PublicGetLastTradesByCurrency` operationId) request.
 //
 // Retrieves the latest trades that have occurred for instruments in a specific currency. Returns trade details including price, amount, direction, timestamp, and trade ID for all instruments in the currency.
 //
-// Results can be filtered by instrument kind and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+// Results can be filtered by instrument kind (and, for options, by `option_kind`) and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+//
+// **Constraints:**
+// - `start_id` and `start_timestamp` cannot be sent together, and neither can `end_id` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+// - Trade IDs must belong to the requested `currency` (for example `ETH-15` with `currency=ETH`); otherwise `-32602` (`wrong currency`).
+// - `option_kind` is accepted only together with `kind=option`.
+// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 //
 // **📖 Related Articles:**
 // - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -24637,17 +25379,22 @@ func (c *Client) PublicGetLastTradesByCurrency(ctx context.Context, params *Publ
 //
 // Retrieves the latest trades that have occurred for instruments in a specific currency within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 //
-// Results can be filtered by instrument kind. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Results can be filtered by instrument kind (and, for options, by `option_kind`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+//
+// **Constraints:**
+// - `option_kind` is accepted only together with `kind=option`.
+// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 //
 // **📖 Related Articles:**
 // - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 // - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
-//
-// **Scope:** `trade:read`
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_trades_by_currency_and_time)
 func (c *Client) PublicGetLastTradesByCurrencyAndTime(ctx context.Context, params *PublicGetLastTradesByCurrencyAndTimeParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -24666,11 +25413,18 @@ func (c *Client) PublicGetLastTradesByCurrencyAndTime(ctx context.Context, param
 //
 // Retrieves the latest trades that have occurred for a specific instrument. Returns trade details including price, amount, direction, timestamp, and trade ID.
 //
-// Results can be filtered by sequence number range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+// Results can be filtered by sequence number range (`start_seq`, `end_seq`) or millisecond timestamp range (`start_timestamp`, `end_timestamp`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. Use `has_more` in the response to detect that more trades are available.
+//
+// **Constraints:**
+// - `start_seq` and `start_timestamp` cannot be sent together, and neither can `end_seq` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+// - Timestamps and sequence numbers must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -24691,11 +25445,17 @@ func (c *Client) PublicGetLastTradesByInstrument(ctx context.Context, params *Pu
 //
 // Retrieves the latest trades that have occurred for a specific instrument within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 //
-// Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID). This method is useful for analyzing trading activity over specific time periods.
+// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. This method is useful for analyzing trading activity over specific time periods.
+//
+// **Constraints:**
+// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -24735,9 +25495,15 @@ func (c *Client) PublicGetMarkPriceHistory(ctx context.Context, params *PublicGe
 //
 // Retrieves the order book (bids and asks) for a given instrument, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 //
-// The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000. The response includes price levels sorted by price (bids descending, asks ascending).
+// The order book depth can be controlled using the `depth` parameter (default `20`). Any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`): `depth=2` returns up to `5` levels per side and `depth=101` up to `1000`. The response includes price levels sorted by price (bids descending, asks ascending).
+//
+// If one side of the book is empty, its `bids` / `asks` array is empty and the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+//
+// **Server Caching:** Order book snapshots requested via JSON-RPC/REST are cached server-side for up to 1000ms. For real-time updates without caching delay, subscribe to the WebSocket book channel (`book.{instrument_name}.100ms` / `book.{instrument_name}.agg2` / `book.{instrument_name}.raw`, or grouped `book.{instrument_name}.{group}.{depth}.{interval}`, where WebSocket grouped `depth` accepts only `1`, `10`, or `20` , separate from REST `depth`).
 //
 // **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+//
+// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format or the instrument does not exist (`instrument not found`), when `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book)
 func (c *Client) PublicGetOrderBook(ctx context.Context, params *PublicGetOrderBookParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -24756,9 +25522,11 @@ func (c *Client) PublicGetOrderBook(ctx context.Context, params *PublicGetOrderB
 //
 // Retrieves the order book (bids and asks) for a given instrument ID, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 //
-// This method is similar to `get_order_book` but uses instrument ID instead of instrument name. The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000.
+// This method is similar to `public/get_order_book` but uses instrument ID instead of instrument name. The `depth` parameter works the same way: default `20`, any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`). The response is cached server-side for up to 1000ms. If one side of the book is empty, its array is empty and the matching `best_*_price` / `best_*_amount` fields are `0` (not `null`).
 //
 // **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+//
+// **Errors:** `13020` (`not_found`, with `data.object` = `instrument_id` and `data.key` = the requested ID) when no instrument has the given ID; `-32602` (`Invalid params`) when `instrument_id` or `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book_by_instrument_id)
 func (c *Client) PublicGetOrderBookByInstrumentId(ctx context.Context, params *PublicGetOrderBookByInstrumentIdParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -24838,11 +25606,18 @@ func (c *Client) PublicGetTradeVolumes(ctx context.Context, params *PublicGetTra
 //
 // Retrieves publicly available market data formatted for generating TradingView-compatible candle charts. The data includes open, high, low, close (OHLC) prices and volume for specified time intervals.
 //
-// Use the `chart_resolution` parameter to specify the candle interval (e.g., 1m, 5m, 1h, 1d). This method provides the standard format used by TradingView and other charting platforms.
+// Use the `resolution` parameter to specify the candle interval: a number of minutes (`1`, `3`, `5`, `10`, `15`, `30`, `60`, `120`, `180`, `360`, `720`) or `1D` for daily candles. This method provides the standard format used by TradingView and other charting platforms.
+//
+// **Behavior:**
+// - `instrument_name`, `start_timestamp`, `end_timestamp` and `resolution` are all required. Timestamps must be integers (milliseconds since the UNIX epoch).
+// - A positive number of minutes that is not in the supported list fails with `-32602` (`unsupported resolution`). A value that does not start with a positive number (for example `abc` or `0`) falls back to `30` minutes. Only the leading number is read, so `1h` or `5m` are treated as `1` and `5` minutes and `1d` as `1` minute; use exactly `1D` (or `D`) for daily candles.
+// - If the requested range spans more than 5000 candles (the default limit) of the chosen resolution, the start of the range is moved forward so that the latest candles ending at `end_timestamp` are returned. Start and end are also rounded to candle boundaries, so the number of returned candles is not guaranteed to be exactly 5000.
+// - When there are no candles for the range, the call succeeds with `status` set to `no_data` and empty `ticks`, `volume`, `cost`, `open`, `close`, `high` and `low` arrays.
+// - Results are cached on the server for about 15 seconds. If the chart search times out, the call fails with `13028` (`temporarily_unavailable`); retry later.
 //
 // **Note:** Block Trades and Block RFQ trades are not included in chart prices or volume.
 //
-// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
+// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. The call fails with `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -24998,9 +25773,13 @@ func (c *Client) PublicTest(ctx context.Context, params *PublicTestParams, reqEd
 //
 // This is a lightweight method for getting current market data for a single instrument. For real-time updates, consider using WebSocket subscriptions to ticker channels.
 //
+// `open_interest` and `estimated_delivery_price` are returned for derivatives only; spot tickers do not include them. If one side of the book is empty, the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+//
 // **Note:** `stats.volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late. Trades with delayed publication do not affect `last_price` or the 24-hour `high`, `low` and `price_change`. `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). For spot instruments routed to Coinbase Exchange, `volume_notional`, `volume_usd` and their `_realtime`/`_delayed` breakdowns are omitted from `stats`.
 //
 // **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+//
+// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format, is not found (`instrument not found`), or refers to an archived instrument (`instrument is not active`).
 //
 // **📖 Related Articles:**
 // - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
@@ -27061,7 +27840,7 @@ func NewPrivateCancelWithdrawalRequest(server string, params *PrivateCancelWithd
 			}
 		}
 
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "id", params.Id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "number", Format: ""}); err != nil {
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "id", params.Id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 			return nil, err
 		} else {
 			for _, qp := range strings.Split(queryFrag, "&") {
@@ -29187,7 +29966,7 @@ func NewPrivateGetAddressBookRequest(server string, params *PrivateGetAddressBoo
 		// per the OpenAPI spec (e.g. "color=blue,black,brown").
 		var rawQueryFragments []string
 
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 			return nil, err
 		} else {
 			for _, qp := range strings.Split(queryFrag, "&") {
@@ -29234,6 +30013,84 @@ func NewPrivateGetAffiliateProgramInfoRequest(server string) (*http.Request, err
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPrivateGetBlockRfqAccountQuoteLimitsRequest constructs an http.Request for the PrivateGetBlockRfqAccountQuoteLimits method
+func NewPrivateGetBlockRfqAccountQuoteLimitsRequest(server string, params *PrivateGetBlockRfqAccountQuoteLimitsParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/private/get_block_rfq_account_quote_limits")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.SubaccountId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "subaccount_id", *params.SubaccountId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CurrencyPair != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency_pair", *params.CurrencyPair, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Kind != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "kind", *params.Kind, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
 	}
 
 	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
@@ -33661,7 +34518,7 @@ func NewPrivateRemoveFromAddressBookRequest(server string, params *PrivateRemove
 		// per the OpenAPI spec (e.g. "color=blue,black,brown").
 		var rawQueryFragments []string
 
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 			return nil, err
 		} else {
 			for _, qp := range strings.Split(queryFrag, "&") {
@@ -34500,6 +35357,108 @@ func NewPrivateSetAnnouncementAsReadRequest(server string, params *PrivateSetAnn
 		var rawQueryFragments []string
 
 		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "announcement_id", params.AnnouncementId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "number", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewPrivateSetBlockRfqAccountQuoteLimitsRequest constructs an http.Request for the PrivateSetBlockRfqAccountQuoteLimits method
+func NewPrivateSetBlockRfqAccountQuoteLimitsRequest(server string, params *PrivateSetBlockRfqAccountQuoteLimitsParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/private/set_block_rfq_account_quote_limits")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.SubaccountId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "subaccount_id", *params.SubaccountId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency_pair", params.CurrencyPair, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "kind", params.Kind, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+			return nil, err
+		} else {
+			for _, qp := range strings.Split(queryFrag, "&") {
+				rawQueryFragments = append(rawQueryFragments, qp)
+			}
+		}
+
+		if params.MaxAmount != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "max_amount", *params.MaxAmount, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "number", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.MaxSpread != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "max_spread", *params.MaxSpread, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "allowed", params.Allowed, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
 			return nil, err
 		} else {
 			for _, qp := range strings.Split(queryFrag, "&") {
@@ -35754,7 +36713,7 @@ func NewPrivateUpdateInAddressBookRequest(server string, params *PrivateUpdateIn
 		// per the OpenAPI spec (e.g. "color=blue,black,brown").
 		var rawQueryFragments []string
 
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 			return nil, err
 		} else {
 			for _, qp := range strings.Split(queryFrag, "&") {
@@ -37840,12 +38799,16 @@ func NewPublicGetInstrumentsRequest(server string, params *PublicGetInstrumentsP
 		// per the OpenAPI spec (e.g. "color=blue,black,brown").
 		var rawQueryFragments []string
 
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
+		if params.Currency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", *params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
 			}
+
 		}
 
 		if params.Kind != nil {
@@ -37875,202 +38838,6 @@ func NewPublicGetInstrumentsRequest(server string, params *PublicGetInstrumentsP
 		if params.Extended != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "extended", *params.Extended, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewPublicGetLastSettlementsByCurrencyRequest constructs an http.Request for the PublicGetLastSettlementsByCurrency method
-func NewPublicGetLastSettlementsByCurrencyRequest(server string, params *PublicGetLastSettlementsByCurrencyParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/public/get_last_settlements_by_currency")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "currency", params.Currency, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if params.Type != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "type", *params.Type, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Count != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "count", *params.Count, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Continuation != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "continuation", *params.Continuation, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SearchStartTimestamp != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "search_start_timestamp", *params.SearchStartTimestamp, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewPublicGetLastSettlementsByInstrumentRequest constructs an http.Request for the PublicGetLastSettlementsByInstrument method
-func NewPublicGetLastSettlementsByInstrumentRequest(server string, params *PublicGetLastSettlementsByInstrumentParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/public/get_last_settlements_by_instrument")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "instrument_name", params.InstrumentName, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if params.Type != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "type", *params.Type, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Count != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "count", *params.Count, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Continuation != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "continuation", *params.Continuation, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SearchStartTimestamp != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "search_start_timestamp", *params.SearchStartTimestamp, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -38133,6 +38900,18 @@ func NewPublicGetLastTradesByCurrencyRequest(server string, params *PublicGetLas
 		if params.Kind != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "kind", *params.Kind, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.OptionKind != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "option_kind", *params.OptionKind, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -38267,6 +39046,18 @@ func NewPublicGetLastTradesByCurrencyAndTimeRequest(server string, params *Publi
 		if params.Kind != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "kind", *params.Kind, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.OptionKind != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "option_kind", *params.OptionKind, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -38935,7 +39726,7 @@ func NewPublicGetTradingviewChartDataRequest(server string, params *PublicGetTra
 			}
 		}
 
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "resolution", params.Resolution, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "resolution", params.Resolution, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 			return nil, err
 		} else {
 			for _, qp := range strings.Split(queryFrag, "&") {
@@ -39491,6 +40282,14 @@ type ClientWithResponsesInterface interface {
 	//
 	// Adds a new address to the address book. The address book allows you to store addresses for withdrawals, along with beneficiary information for compliance purposes.
 	//
+	// A newly added `withdrawal` or `transfer` address is not usable immediately: it has `status` `waiting` until `waiting_timestamp`, and `private/withdraw` and `private/submit_transfer_to_user` reject it with `-32602` (`address is not usable yet`) in the meantime.
+	//
+	// **Legacy wallet type**
+	//
+	// - `currency`, `type`, `address` and `label` are required. Only the main account can add `withdrawal` and `transfer` addresses; a subaccount can add only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - For XRP, an X-address that does not include a destination tag is rejected with `-32602` (`tag required`).
+	// - Errors: `-32602` (`Address already exists`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, when account verification is required and the account is not verified, or , for `transfer` addresses , when transfers to other users are not enabled for the account.
+	//
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
@@ -39499,6 +40298,8 @@ type ClientWithResponsesInterface interface {
 	//   - `address` together with `currency` and `network` (optional `tag`) , an on-chain address on the selected network, or
 	//   - `counterparty_id` , a CTN counterparty; `currency` is then omitted and the entry applies to all currencies.
 	// - `type` accepts only `withdrawal` and `transfer`.
+	// - If `counterparty_id` is supplied, it takes precedence and `address`, `currency`, `network` and `tag` are ignored. An empty `tag` is treated as no tag.
+	// - An entry that already exists is rejected with `-32602` (`Address already exists`). An on-chain address that fails validation is rejected with `-32602` (`invalid_address`); when validation is temporarily not possible the request fails with `13028` (`temporarily_unavailable`, `reason` `address_validation_unavailable`).
 	// - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 	// - `extra_currencies` is not supported.
 	// - The response contains a Coinbase address book entry object, including the entry `id` which can be used instead of `address` in the other address book methods.
@@ -39741,7 +40542,11 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateCancelTransferByIdWithResponse performs a GET /private/cancel_transfer_by_id (the `PrivateCancelTransferById` operationId) request.
 	//
-	// Cancel a pending transfer by its ID. This method allows you to cancel a transfer that has not yet been processed. Once a transfer is processed, it cannot be cancelled.
+	// Cancel a pending transfer by its ID. Only a transfer in state `prepared` (waiting for email confirmation) that was created by the calling account can be cancelled. A transfer in any other state, including one that is already `cancelled` or `confirmed`, cannot be cancelled: the request fails with `13009` (`unauthorized`).
+	//
+	// If no transfer with the given `id` exists for the account, the request fails with `13020` (`not_found`).
+	//
+	// When a wallet security key is enabled on the account, the method validates it: without `authorization_data` the call returns a security key challenge to be signed and repeated.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
@@ -39754,7 +40559,22 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateCancelWithdrawalWithResponse performs a GET /private/cancel_withdrawal (the `PrivateCancelWithdrawal` operationId) request.
 	//
-	// Cancels a pending withdrawal request. This method allows you to cancel a withdrawal that has not yet been processed. Once a withdrawal is processed, it cannot be cancelled.
+	// Cancels a withdrawal request that has not yet been sent to the network. Once a withdrawal has been processed, it cannot be cancelled.
+	//
+	// **Legacy wallet type**
+	//
+	// - `id` is the positive integer id of the withdrawal.
+	// - A withdrawal can be cancelled in the states `unconfirmed` and `confirmed` (the account owner can also cancel a withdrawal in the state `waiting_for_admin`, i.e. waiting for admin approval); the withdrawn amount is returned to the account balance if it had already been reserved.
+	// - Cancelling an already cancelled withdrawal succeeds and returns the cancelled withdrawal again.
+	// - A withdrawal in any other state (for example `completed`, `rejected` or `interrupted`) cannot be cancelled and the request fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+	//
+	// **Coinbase wallet type**
+	//
+	// - `id` is the string (UUID7) id of the Coinbase withdrawal, as returned by `private/withdraw` or `private/get_withdrawals`; a numeric id is rejected with `-32602`.
+	// - Only withdrawals in the states `prepared` and `awaiting_second_email` (waiting for email confirmation) can be cancelled. Any other state, including `cancelled`, fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+	// - The response is a Coinbase withdrawal object instead of the legacy withdrawal object.
+	//
+	// If no withdrawal with the given `id` exists for the account, the request fails with `13020` (`not_found`).
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
@@ -39874,7 +40694,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// Creates a new API key with the specified scope and permissions. API keys are used for programmatic access to the Deribit API and can be restricted to specific operations and IP addresses.
 	//
-	// The response includes both the API key ID and the secret key. Store the secret securely as it will not be displayed again. You can view the API key details (without the secret) using the `list_api_keys` method.
+	// The response includes the API key ID and `client_secret`. For symmetric keys, store the secret securely. For asymmetric keys, `client_secret` contains a public-key fingerprint rather than a secret. See `private/list_api_keys` for the rules that determine when `client_secret` is included in a list response.
 	//
 	// **Note:** The new API key cannot be granted higher scopes than the API key used for authentication. Attempting to assign a scope that exceeds the authenticating key's permissions will result in an error.
 	//
@@ -39928,6 +40748,11 @@ type ClientWithResponsesInterface interface {
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field; a network that is not configured for the currency is rejected. An optional `label` can be provided, defaulting to `"deposit address"`. This method is available to institutional Coinbase accounts only.
+	//
+	// **Errors**
+	//
+	// - Legacy wallet type: `11093` (`max_addr_count_exceeded`) when no further address can be generated for the currency; `11095` (`disabled_deposit_address_creation`) when address creation is disabled, with `reason` `unverified` when the account is not yet verified; `13904` (`security_key_setup_required`) when mandatory TFA applies to the account and no security key is configured for it.
+	// - Coinbase wallet type: `11050` (`bad_request`, `not_coinbase_insto_user`) for accounts that are not institutional; `-32602` (`network not supported for this currency`) for an unknown `network`; `13028` (`temporarily_unavailable`, `reason` `coinbase_deposit_address_creation_failed`) when the address could not be created.
 	//
 	// **Note:**
 	//
@@ -40253,7 +41078,9 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateGetAddressBookWithResponse performs a GET /private/get_address_book (the `PrivateGetAddressBook` operationId) request.
 	//
-	// Retrieves the address book entries of the given type. Returns all saved addresses that can be used for withdrawals, along with their labels and beneficiary information if available.
+	// Retrieves the address book entries of the given type. Returns all saved addresses of that type (for example addresses that can be used for withdrawals), along with their labels and beneficiary information if available.
+	//
+	// `status` is `waiting` while a newly added address is still in its security delay and cannot be used yet. `waiting_timestamp` is the time it becomes usable, in milliseconds since the Unix epoch. The field is `null` for Coinbase deposit addresses and omitted for other entries that are not waiting.
 	//
 	// **Coinbase wallet type**
 	//
@@ -40282,6 +41109,33 @@ type ClientWithResponsesInterface interface {
 	//
 	// Returns a wrapper object for the known response body format(s).
 	PrivateGetAffiliateProgramInfoWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*PrivateGetAffiliateProgramInfoResponse2, error)
+
+	// PrivateGetBlockRfqAccountQuoteLimitsWithResponse performs a GET /private/get_block_rfq_account_quote_limits (the `PrivateGetBlockRfqAccountQuoteLimits` operationId) request.
+	//
+	// Returns Block RFQ maker quote limits configured for the account (or for a subaccount when `subaccount_id` is provided). Returns an empty array when no matching limits are configured.
+	//
+	// **Requirements**
+	// - Uses the `account:read` scope (not `block_rfq:read`).
+	// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+	//
+	// **Constraints**
+	// - Omit `currency_pair`, `kind`, or `subaccount_id` to leave them unset; passing `null` is rejected.
+	// - `kind` cannot be specified without `currency_pair`.
+	// - Request filtering uses `kind`; response items return the field as `instrument_kind`.
+	//
+	// **Errors**
+	// - `invalid_params` , `kind` is set without `currency_pair`, a parameter is unsupported or `null`, or `subaccount_id` is not allowed.
+	//
+	// To create, update, or remove limits, use [private/set_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-set_block_rfq_account_quote_limits).
+	//
+	// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+	//
+	// **Scope:** `account:read` (plus `mainaccount` when `subaccount_id` is provided)
+	//
+	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fget_block_rfq_account_quote_limits)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	PrivateGetBlockRfqAccountQuoteLimitsWithResponse(ctx context.Context, params *PrivateGetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*PrivateGetBlockRfqAccountQuoteLimitsResponse2, error)
 
 	// PrivateGetBlockRfqMakersWithResponse performs a GET /private/get_block_rfq_makers (the `PrivateGetBlockRfqMakers` operationId) request.
 	//
@@ -40478,9 +41332,11 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieve the current deposit address for the specified currency. Returns the most recently created or used deposit address for receiving funds.
 	//
+	// The result is `null` when the account has no deposit address for the currency yet; create one with `private/create_deposit_address`.
+	//
 	// **Coinbase wallet type**
 	//
-	// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only.
+	// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only; other accounts receive `11050` (`bad_request`, `not_coinbase_insto_user`). An unknown `network` fails with `-32602`.
 	//
 	// **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 	//
@@ -40493,7 +41349,15 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateGetDepositsWithResponse performs a GET /private/get_deposits (the `PrivateGetDeposits` operationId) request.
 	//
-	// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, confirmations, and other relevant details.
+	// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, and other relevant details, together with the total number of deposits available in `count`.
+	//
+	// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+	//
+	// A deposit rejected during compliance checks and returned to the sender is reported with `state` `refunded` and the `refund_transaction_id` of the refund.
+	//
+	// **Coinbase wallet type**
+	//
+	// The list contains the Coinbase deposits of the account (objects with a `uuid`) first, followed by the historical legacy deposits. `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase deposit objects.
 	//
 	// **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 	//
@@ -40972,7 +41836,9 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateGetTransfersWithResponse performs a GET /private/get_transfers (the `PrivateGetTransfers` operationId) request.
 	//
-	// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details.
+	// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details, together with the total number of transfers available in `count`.
+	//
+	// `currency` is required and must be a portfolio currency. Items are ordered newest first. For each transfer `direction` is `payment` when the account sent the funds and `income` when it received them.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
@@ -41096,7 +41962,13 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateGetWithdrawalsWithResponse performs a GET /private/get_withdrawals (the `PrivateGetWithdrawals` operationId) request.
 	//
-	// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details.
+	// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details, together with the total number of withdrawals available in `count`.
+	//
+	// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+	//
+	// **Coinbase wallet type**
+	//
+	// The list contains the Coinbase withdrawals of the account (objects with a string `id`, as returned by `private/withdraw`) first, followed by the historical legacy withdrawals (objects with an integer `id`). `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase withdrawal objects.
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
@@ -41135,11 +42007,11 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateListApiKeysWithResponse performs a GET /private/list_api_keys (the `PrivateListApiKeys` operationId) request.
 	//
-	// Retrieves a list of all API keys associated with the authenticated account. The response includes key details such as ID, name, scope, creation date, last usage, and status (enabled/disabled), but does not include the secret keys for security reasons.
+	// Lists the API keys associated with the authenticated account, including their IDs, names, scopes, creation timestamps, and status.
 	//
-	// Use this method to review and manage your API keys, check their permissions, and monitor their usage.
+	// **Secret visibility:** Access tokens with `account:read` do not receive `client_secret`. If you authenticate with an API key and your access token has `account:read_write`, the response includes `client_secret` only for listed keys whose `max_scope` does not exceed your allowed scope. For asymmetric keys, this field contains a public-key fingerprint, not the private key.
 	//
-	// **[TFA required](https://docs.deribit.com/articles/security-keys)**
+	// **Two-factor authentication (TFA):** For password-token calls with `account:read_write`, this method returns secrets after any required [account security-key check](https://docs.deribit.com/articles/security-keys). The check applies when account TFA is configured. This method does not prompt for TFA when you authenticate with an API key.
 	//
 	// **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 	//
@@ -41299,9 +42171,13 @@ type ClientWithResponsesInterface interface {
 	//
 	// Removes an entry from the address book. This method allows you to delete a saved address that is no longer needed.
 	//
+	// **Legacy wallet type**
+	//
+	// Only the main account can remove addresses; a subaccount receives `12100` (`transfer_not_allowed`). `address` is required.
+	//
 	// **Coinbase wallet type**
 	//
-	// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
+	// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address. If both `id` and `address` are supplied, `id` takes precedence. If no entry matches, the request fails with `13020` (`not_found`).
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
@@ -41353,7 +42229,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// Generates a new secret key for an existing API key while keeping the same key ID and other properties. This is useful if the secret has been compromised or needs to be rotated for security purposes.
 	//
-	// The old secret becomes invalid immediately, and the new secret is returned in the response. Store the new secret securely as it will not be displayed again. All applications using the old secret will need to be updated with the new secret.
+	// The old secret becomes invalid immediately, and the response includes the new secret. Store it securely and update any applications that used the old secret. See `private/list_api_keys` for the rules that determine when the secret is included in a list response.
 	//
 	// **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 	//
@@ -41442,6 +42318,36 @@ type ClientWithResponsesInterface interface {
 	//
 	// Returns a wrapper object for the known response body format(s).
 	PrivateSetAnnouncementAsReadWithResponse(ctx context.Context, params *PrivateSetAnnouncementAsReadParams, reqEditors ...RequestEditorFn) (*PrivateSetAnnouncementAsReadResponse, error)
+
+	// PrivateSetBlockRfqAccountQuoteLimitsWithResponse performs a GET /private/set_block_rfq_account_quote_limits (the `PrivateSetBlockRfqAccountQuoteLimits` operationId) request.
+	//
+	// Sets, replaces, or removes Block RFQ maker quote limits for a `(currency_pair, kind)` entry on the account (or on a subaccount when `subaccount_id` is provided).
+	//
+	// This call replaces the full entry rather than merging with existing values. To remove an entry, set `allowed` to `true` and omit both `max_amount` and `max_spread`; the response is then an empty array (`[]`). Otherwise, the response is a single-element array containing the stored entry.
+	//
+	// **Requirements**
+	// - Uses the `account:read_write` scope (not `block_rfq:read_write`).
+	// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+	//
+	// **Constraints**
+	// - Omit `max_amount` or `max_spread` to clear that limit; passing `null` is rejected.
+	// - Request configuration uses `kind`; response items return the field as `instrument_kind`.
+	// - For makers, limits are checked on `private/add_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread`), on `private/edit_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread` when legs change), and at trade execution (`allowed` and `max_spread`).
+	//
+	// **Errors**
+	// - `invalid_params` , missing required parameter, unsupported `currency_pair` or `kind`, out-of-range or `null` limit value, or `subaccount_id` not allowed.
+	// - When a maker quote later violates a configured limit, the quote or execution request fails with `account_quote_limit_crossed`.
+	//
+	// To inspect existing limits, use [private/get_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-get_block_rfq_account_quote_limits).
+	//
+	// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+	//
+	// **Scope:** `account:read_write` (plus `mainaccount` when `subaccount_id` is provided)
+	//
+	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fset_block_rfq_account_quote_limits)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	PrivateSetBlockRfqAccountQuoteLimitsWithResponse(ctx context.Context, params *PrivateSetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*PrivateSetBlockRfqAccountQuoteLimitsResponse2, error)
 
 	// PrivateSetClearanceOriginatorWithResponse performs a GET /private/set_clearance_originator (the `PrivateSetClearanceOriginator` operationId) request.
 	//
@@ -41623,9 +42529,26 @@ type ClientWithResponsesInterface interface {
 	//
 	// Transfer funds between two subaccounts or between a subaccount and the main account.
 	//
+	// **Who can transfer where**
+	//
+	// - Without `source`, the funds are taken from the account that made the request.
+	// - With `source` set to another account, the request must carry the `mainaccount` scope, and `source` must belong to the same main account. `source` can be a subaccount or the main account itself.
+	// - Called with main account credentials, `source` can be the main account or any of its subaccounts, and `destination` any other of those accounts.
+	// - Called with subaccount credentials, the only possible transfer is from that subaccount to its main account.
+	//
+	// **Constraints**
+	//
+	// - `source` and `destination` must belong to the same main account, must differ from each other, and must not be disabled subaccounts. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+	// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+	// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+	// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+	// - When `nonce` is supplied and a transfer from the same `source` with that nonce already exists, that transfer is returned instead of creating a new one. The amount, currency and destination of the repeated request are not compared with the original.
+	// - The response contains `source`, the id of the account the funds were taken from.
+	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
-	// **Scope:** `wallets:read_write`
+	// **Scope:** `wallet:read_write`; `mainaccount` when `source` is a different account than the caller
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_between_subaccounts)
 	//
@@ -41634,11 +42557,30 @@ type ClientWithResponsesInterface interface {
 
 	// PrivateSubmitTransferToSubaccountWithResponse performs a GET /private/submit_transfer_to_subaccount (the `PrivateSubmitTransferToSubaccount` operationId) request.
 	//
-	// Transfer funds from the main account to a subaccount.
+	// Transfer funds from the account that made the request to another account of the same main account: a subaccount, or the main account itself.
+	//
+	// **Who can transfer where**
+	//
+	// - Called with main account credentials, the source is the main account and `destination` can be any of its subaccounts.
+	// - Called with subaccount credentials, the source is that subaccount and the only possible `destination` is its main account.
+	// - Use `private/submit_transfer_between_subaccounts` to move funds between two subaccounts, or to choose a `source` other than the calling account.
+	//
+	// **Constraints**
+	//
+	// - `destination` must belong to the same main account as the calling account, must not be the calling account itself, and must not be a disabled subaccount. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+	// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+	// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+	// - A `destination` that no longer exists (for example a removed subaccount) fails with `-32602` (`invalid_destination`).
+	// - For accounts connected through the Coinbase retail gateway, only transfers between the main account and an isolated-margin subaccount are allowed; any other transfer fails with `12100` (`transfer_not_allowed`).
+	// - While an isolated-margin subaccount is in a transitional state (setup pending, returning funds, stranded insurance or migrating), transfers to or from it fail with `13008` (`request_failed`, reason `isolated_margin_transitional`).
+	// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+	// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+	// - The response contains `source`, the id of the account the funds were taken from.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
-	// **Scope:** `wallets:read_write`
+	// **Scope:** `wallet:read_write`
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_to_subaccount)
 	//
@@ -41648,6 +42590,22 @@ type ClientWithResponsesInterface interface {
 	// PrivateSubmitTransferToUserWithResponse performs a GET /private/submit_transfer_to_user (the `PrivateSubmitTransferToUser` operationId) request.
 	//
 	// Transfer funds to another user. This method allows you to send funds from your main account to another Deribit user's account. The transfer is processed internally and does not require blockchain transactions.
+	//
+	// The destination must be an address of type `transfer` in your address book (see `private/add_to_address_book`) whose security delay has passed; any other value fails with `-32602` (`address not from address book` or `address is not usable yet`).
+	//
+	// **Confirmation**
+	//
+	// - If the destination address is trusted, the transfer is created in state `confirmed` (or `waiting_for_admin` when it needs manual approval).
+	// - Otherwise the transfer is created in state `prepared` and a confirmation link is sent by email. It is executed once confirmed and can be cancelled before that with `private/cancel_transfer_by_id`.
+	//
+	// **Constraints**
+	//
+	// - Only the main account can transfer to another user; calling with a subaccount fails with `12100` (`transfer_not_allowed`). The same error is returned when transfers to other users are not enabled for the account or the currency.
+	// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+	// - For a transfer that the backend classifies as a withdrawal, the request fails with `13022` (`withdrawals_disabled`) if withdrawals are disabled for the sending account.
+	// - A `destination` that does not resolve to a valid recipient fails with `-32602` (`invalid_destination`).
+	// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+	// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), `13028` (`temporarily_unavailable`, `reason` `transfer_limit`), and `-32602` for a non-positive amount or an amount with excess precision.
 	//
 	// **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 	//
@@ -41755,13 +42713,20 @@ type ClientWithResponsesInterface interface {
 	//
 	// Updates beneficiary information for an address in the address book. This method allows you to add or modify beneficiary details required for compliance purposes when making withdrawals to certain addresses.
 	//
+	// **Legacy wallet type**
+	//
+	// - `address` and `label` are required in addition to `currency` and `type`; `label` is replaced by the supplied value.
+	// - Only the main account can update `withdrawal` and `transfer` addresses; a subaccount can update only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+	// - Errors: `-32602` (`Address not found`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, or when account verification is required and the account is not verified.
+	//
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the method behaves differently:
 	//
 	// - Required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
 	// - `type` accepts only `withdrawal` and `transfer`.
-	// - `label` is optional.
+	// - `label` is optional and is limited to 50 bytes (longer values are rejected with `-32602`, `too long`). Beneficiary data is changed only when at least one travel rule field is supplied.
+	// - If both `id` and `address` are supplied, `id` takes precedence. `network` and `tag` select among entries that share the same address, as in `private/withdraw`; `network` is required when the address exists on several networks. No match fails with `13020` (`not_found`).
 	// - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 	// - The response contains the updated Coinbase address book entry object instead of `"ok"`.
 	//
@@ -41793,27 +42758,34 @@ type ClientWithResponsesInterface interface {
 	//
 	// Creates a new withdrawal request. This method allows you to withdraw funds from your account to an external address. The withdrawal can be configured with priority settings and must use an address from your address book.
 	//
-	// **Withdrawal Checks & Balance Updates**
+	// **Legacy withdrawal checks**
 	//
 	// Withdrawal funds are checked twice: when a user requests a withdrawal and again when they confirm it via the email link. If available funds decrease between these steps, the withdrawal may be rejected.
 	//
 	// A withdrawal may also be rejected if the on-chain fee increases between the request and confirmation.
 	//
-	// The withdrawal amount is deducted only after all checks pass and the transaction is scheduled. The web-interface Withdrawal tab displays all withdrawals regardless of their status (pending, cancelled, rejected, or completed).
+	// **Preconditions & errors**
+	//
+	// - **Address:** the destination must already be in the address book (`private/add_to_address_book`) and past its security delay. Otherwise the request fails with `-32602` (`address not from address book`, `address is not usable yet`, or , legacy wallet type , `address is awaiting admin confirmation`).
+	// - **Settlement:** while a settlement or delivery of the withdrawn currency is running, the request fails with error `10041` (`settlement_in_progress`). Retry after the settlement has finished.
+	// - **Other errors:** `10009` (`not_enough_funds`), `13022` (`withdrawals_disabled`), and `13028` (`temporarily_unavailable`) with a `reason` such as `withdrawal_limit` (the error data also carries the current `value` and `limit`). Legacy wallet type additionally returns `10052` (`withdrawal_address_risk_is_too_high`), `10053` (`withdrawal_address_info_required`) and `11098` (`account_locked`); Coinbase wallet type reports a locked account as `13028` with `reason` `account_locked`, and an unsupported currency as `-32602`.
+	// - **Legacy wallet type , confirmation:** a withdrawal to an address that is not trusted is created in state `unconfirmed` and must be confirmed through the link sent by email (to both the primary and the secondary security email when a secondary email is configured). A withdrawal to a trusted address needs no email confirmation.
+	// - **Legacy wallet type , idempotency:** when `nonce` is supplied and a withdrawal with the same nonce already exists, that withdrawal is returned instead of creating a new one. The amount, currency and address of the repeated request are not compared with the original.
 	//
 	// **Coinbase wallet type**
 	//
 	// For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
 	//
-	// - Required parameters are `currency` (any portfolio currency) and `amount`, plus one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`).
-	// - When `address` is an on-chain address, pass `network` (and `tag` when applicable) to identify the address book entry. For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
-	// - `priority` and `nonce` are not supported. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
-	// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`.
+	// - Required parameters are `currency` (a portfolio currency that is currently supported and enabled for Coinbase withdrawals) and `amount`, plus at least one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`). If both are given, `id` takes precedence and `address`, `network` and `tag` are ignored.
+	// - When `address` is an on-chain address, `network` and `tag` are used only to select among address book entries that share the same address: `network` is required when the address exists on more than one network, and `tag` when it exists with more than one tag. If `tag` is omitted, the entry without a tag is preferred, but a single tagged entry is still selected. If no entry matches, the request fails with `13020` (`not_found`); if several still match, with `-32602` (`ambiguous address book entry`). For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
+	// - The address book entry must not be waiting for its security delay (`-32602`, `address is not usable yet`). A CTN withdrawal from an account that is not a legal-entity account fails with `13021` (`forbidden`, `ctn_withdrawal_requires_le_account`).
+	// - `priority` and `nonce` are ignored. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
+	// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`; otherwise the request fails with `13021` (`forbidden`). The `mainaccount` scope is not required.
 	// - The response is a Coinbase withdrawal object instead of the legacy withdrawal object. Its `state` is one of `prepared`, `awaiting_second_email`, `unconfirmed`, `completed` or `cancelled`; withdrawals to an address that is not trusted start as `prepared` and require email confirmation, in which case `transfer_idem` is absent until the withdrawal is submitted to the custodian. Fields that are not set are omitted from the response.
 	//
 	// **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 	//
-	// **Scope:** `wallet:read_write` and mainaccount
+	// **Scope:** Legacy wallet type: `wallet:read_write` and mainaccount. Coinbase wallet type: `wallet:read_write`
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fwithdraw)
 	//
@@ -41975,6 +42947,12 @@ type ClientWithResponsesInterface interface {
 	//
 	// Results can be filtered by instrument kind (future, option, etc.). This method provides a quick overview of market activity across all instruments for a currency.
 	//
+	// **Selection:**
+	// - Without `kind`, the selection is not limited to instruments with a visible order book, and spot instruments whose base or quote currency matches `currency` are included as well.
+	// - With an explicit `kind`, only instruments with a visible order book (`open`, `settlement`, `locked`, `halted`) are returned.
+	// - The result is always an array. Instruments without order book information are skipped, so it can be empty.
+	// - Fields depend on the instrument kind: `open_interest` is returned for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields (`bid_price`, `ask_price`, `mid_price`, `last`, `low`, `high`) and `estimated_delivery_price` (for example on spot instruments) can be `null`.
+	//
 	// **Note:** For real-time updates, Deribit recommends using the WebSocket subscription to `ticker.{instrument_name}.{interval}` instead of polling this endpoint.
 	//
 	// **📖 Related Articles:**
@@ -41992,7 +42970,9 @@ type ClientWithResponsesInterface interface {
 	//
 	// **Note:** `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). `volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late.
 	//
-	// This method provides a quick overview of current market activity and liquidity for a single instrument.
+	// This method provides a quick overview of current market activity and liquidity for a single instrument. The result is an array with a single element (empty if no order book information is available).
+	//
+	// The instrument must have a visible order book (`open`, `settlement`, `locked` or `halted`); otherwise the call fails with `-32602` (`Invalid params`, reason `instrument is not open`). Fields depend on the instrument kind in the same way as in `public/get_book_summary_by_currency`: `open_interest` for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields and `estimated_delivery_price` can be `null`.
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_book_summary_by_instrument)
 	//
@@ -42168,7 +43148,11 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves the current index price value for a given index name. Index prices are used as reference prices for mark price calculations and settlement.
 	//
-	// Use `get_index_price_names` or `get_supported_index_names` to retrieve available index names.
+	// `index_name` is required and must be written in lowercase, exactly as returned by `public/get_index_price_names` (for example `btc_usd`, `eth_usdc`). The accepted names are checked against the indexes configured on the server, so use `public/get_index_price_names` as the source of valid names; `public/get_supported_index_names` is built from supported currency pairs and may differ.
+	//
+	// The result contains `index_price` and `estimated_delivery_price`.
+	//
+	// **Errors:** `-32602` (`Invalid params`, reason `invalid index`) when `index_name` is not a currently supported index name, including names written in a different case (for example `BTC_USD`).
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_index_price)
 	//
@@ -42194,7 +43178,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// `is_active` is true while the order book is visible (`open`, `settlement`, `locked`, or `halted`). It is not the same as tradable: only `state` `open` accepts new orders. After delivery the book becomes `delivered` (`is_active` false) and is later archivized.
 	//
-	// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Some USDC spot pairs that support margin loans also include `max_leverage`. Perpetuals still have `expiration_timestamp`.
+	// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Spot instruments include `max_leverage` only on margin-loan (cross) pairs: for USDC-quoted pairs with a borrowable base currency it is derived from the loan margin rate, and for other such pairs it is `1`. On all other spot instruments the field is omitted. Perpetuals still have `expiration_timestamp`.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -42205,9 +43189,9 @@ type ClientWithResponsesInterface interface {
 
 	// PublicGetInstrumentsWithResponse performs a GET /public/get_instruments (the `PublicGetInstruments` operationId) request.
 	//
-	// Retrieves trading instruments, filtered by `currency` and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
+	// Retrieves trading instruments, filtered by optional `currency` (default `any`, i.e. every settlement currency) and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
 	//
-	// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second, with a burst of up to 50 requests, counted per client IP address. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
 	//
 	// With `expired=false` (default) the list is not limited to tradable books. It includes visible instruments (`open`, `settlement`, `locked`, `halted`) plus inactive non-combo instruments. Inactive combos are omitted; combo kinds (`future_combo`, `option_combo`) return only visible books. `is_active` can therefore be `false` on this default list. Only `state` `open` accepts new orders.
 	//
@@ -42217,7 +43201,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// Spot matching is different. A spot's settlement field is the pair symbol (for example `BTC_USDC`), not `BTC` or `USDC`. When `expired=false` and `kind` is omitted/`any` for a specific currency, the response unions (1) derivatives with that settlement currency and (2) spots whose base or quote is that currency. `kind=spot` with a specific currency matches spots on either side of the pair. `expired=true` does not apply that extra spot union, so recently delivered spots are not returned under `currency=BTC`.
 	//
-	// Results are sorted with perpetuals first, then by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
+	// Results are sorted with perpetuals and spots first, then dated instruments by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
 	//
 	// **📖 Related Articles:**
 	// - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -42229,49 +43213,24 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	PublicGetInstrumentsWithResponse(ctx context.Context, params *PublicGetInstrumentsParams, reqEditors ...RequestEditorFn) (*PublicGetInstrumentsResponse2, error)
 
-	// PublicGetLastSettlementsByCurrencyWithResponse performs a GET /public/get_last_settlements_by_currency (the `PublicGetLastSettlementsByCurrency` operationId) request.
-	//
-	// Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
-	//
-	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-	//
-	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-	//
-	// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
-	//
-	// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-	//
-	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_currency)
-	//
-	// Returns a wrapper object for the known response body format(s).
-	PublicGetLastSettlementsByCurrencyWithResponse(ctx context.Context, params *PublicGetLastSettlementsByCurrencyParams, reqEditors ...RequestEditorFn) (*PublicGetLastSettlementsByCurrencyResponse, error)
-
-	// PublicGetLastSettlementsByInstrumentWithResponse performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
-	//
-	// Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
-	//
-	// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-	//
-	// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-	//
-	// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This method is useful for tracking settlement history for a specific instrument.
-	//
-	// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-	//
-	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_instrument)
-	//
-	// Returns a wrapper object for the known response body format(s).
-	PublicGetLastSettlementsByInstrumentWithResponse(ctx context.Context, params *PublicGetLastSettlementsByInstrumentParams, reqEditors ...RequestEditorFn) (*PublicGetLastSettlementsByInstrumentResponse, error)
-
 	// PublicGetLastTradesByCurrencyWithResponse performs a GET /public/get_last_trades_by_currency (the `PublicGetLastTradesByCurrency` operationId) request.
 	//
 	// Retrieves the latest trades that have occurred for instruments in a specific currency. Returns trade details including price, amount, direction, timestamp, and trade ID for all instruments in the currency.
 	//
-	// Results can be filtered by instrument kind and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+	// Results can be filtered by instrument kind (and, for options, by `option_kind`) and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+	//
+	// **Constraints:**
+	// - `start_id` and `start_timestamp` cannot be sent together, and neither can `end_id` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+	// - Trade IDs must belong to the requested `currency` (for example `ETH-15` with `currency=ETH`); otherwise `-32602` (`wrong currency`).
+	// - `option_kind` is accepted only together with `kind=option`.
+	// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 	//
 	// **📖 Related Articles:**
 	// - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -42286,17 +43245,22 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves the latest trades that have occurred for instruments in a specific currency within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 	//
-	// Results can be filtered by instrument kind. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+	// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Results can be filtered by instrument kind (and, for options, by `option_kind`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+	//
+	// **Constraints:**
+	// - `option_kind` is accepted only together with `kind=option`.
+	// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+	// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 	//
 	// **📖 Related Articles:**
 	// - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 	// - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
-	//
-	// **Scope:** `trade:read`
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_trades_by_currency_and_time)
 	//
@@ -42307,11 +43271,18 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves the latest trades that have occurred for a specific instrument. Returns trade details including price, amount, direction, timestamp, and trade ID.
 	//
-	// Results can be filtered by sequence number range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+	// Results can be filtered by sequence number range (`start_seq`, `end_seq`) or millisecond timestamp range (`start_timestamp`, `end_timestamp`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. Use `has_more` in the response to detect that more trades are available.
+	//
+	// **Constraints:**
+	// - `start_seq` and `start_timestamp` cannot be sent together, and neither can `end_seq` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+	// - Timestamps and sequence numbers must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -42324,11 +43295,17 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves the latest trades that have occurred for a specific instrument within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 	//
-	// Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID). This method is useful for analyzing trading activity over specific time periods.
+	// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. This method is useful for analyzing trading activity over specific time periods.
+	//
+	// **Constraints:**
+	// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+	// - `count` above `1000` returns `-32602` (`value is too high`).
+	// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+	// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 	//
 	// **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 	//
-	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -42352,9 +43329,15 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves the order book (bids and asks) for a given instrument, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 	//
-	// The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000. The response includes price levels sorted by price (bids descending, asks ascending).
+	// The order book depth can be controlled using the `depth` parameter (default `20`). Any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`): `depth=2` returns up to `5` levels per side and `depth=101` up to `1000`. The response includes price levels sorted by price (bids descending, asks ascending).
+	//
+	// If one side of the book is empty, its `bids` / `asks` array is empty and the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+	//
+	// **Server Caching:** Order book snapshots requested via JSON-RPC/REST are cached server-side for up to 1000ms. For real-time updates without caching delay, subscribe to the WebSocket book channel (`book.{instrument_name}.100ms` / `book.{instrument_name}.agg2` / `book.{instrument_name}.raw`, or grouped `book.{instrument_name}.{group}.{depth}.{interval}`, where WebSocket grouped `depth` accepts only `1`, `10`, or `20` , separate from REST `depth`).
 	//
 	// **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	//
+	// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format or the instrument does not exist (`instrument not found`), when `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book)
 	//
@@ -42365,9 +43348,11 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves the order book (bids and asks) for a given instrument ID, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 	//
-	// This method is similar to `get_order_book` but uses instrument ID instead of instrument name. The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000.
+	// This method is similar to `public/get_order_book` but uses instrument ID instead of instrument name. The `depth` parameter works the same way: default `20`, any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`). The response is cached server-side for up to 1000ms. If one side of the book is empty, its array is empty and the matching `best_*_price` / `best_*_amount` fields are `0` (not `null`).
 	//
 	// **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	//
+	// **Errors:** `13020` (`not_found`, with `data.object` = `instrument_id` and `data.key` = the requested ID) when no instrument has the given ID; `-32602` (`Invalid params`) when `instrument_id` or `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 	//
 	// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book_by_instrument_id)
 	//
@@ -42415,11 +43400,18 @@ type ClientWithResponsesInterface interface {
 	//
 	// Retrieves publicly available market data formatted for generating TradingView-compatible candle charts. The data includes open, high, low, close (OHLC) prices and volume for specified time intervals.
 	//
-	// Use the `chart_resolution` parameter to specify the candle interval (e.g., 1m, 5m, 1h, 1d). This method provides the standard format used by TradingView and other charting platforms.
+	// Use the `resolution` parameter to specify the candle interval: a number of minutes (`1`, `3`, `5`, `10`, `15`, `30`, `60`, `120`, `180`, `360`, `720`) or `1D` for daily candles. This method provides the standard format used by TradingView and other charting platforms.
+	//
+	// **Behavior:**
+	// - `instrument_name`, `start_timestamp`, `end_timestamp` and `resolution` are all required. Timestamps must be integers (milliseconds since the UNIX epoch).
+	// - A positive number of minutes that is not in the supported list fails with `-32602` (`unsupported resolution`). A value that does not start with a positive number (for example `abc` or `0`) falls back to `30` minutes. Only the leading number is read, so `1h` or `5m` are treated as `1` and `5` minutes and `1d` as `1` minute; use exactly `1D` (or `D`) for daily candles.
+	// - If the requested range spans more than 5000 candles (the default limit) of the chosen resolution, the start of the range is moved forward so that the latest candles ending at `end_timestamp` are returned. Start and end are also rounded to candle boundaries, so the number of returned candles is not guaranteed to be exactly 5000.
+	// - When there are no candles for the range, the call succeeds with `status` set to `no_data` and empty `ticks`, `volume`, `cost`, `open`, `close`, `high` and `low` arrays.
+	// - Results are cached on the server for about 15 seconds. If the chart search times out, the call fails with `13028` (`temporarily_unavailable`); retry later.
 	//
 	// **Note:** Block Trades and Block RFQ trades are not included in chart prices or volume.
 	//
-	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
+	// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. The call fails with `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
 	//
 	// **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 	//
@@ -42519,9 +43511,13 @@ type ClientWithResponsesInterface interface {
 	//
 	// This is a lightweight method for getting current market data for a single instrument. For real-time updates, consider using WebSocket subscriptions to ticker channels.
 	//
+	// `open_interest` and `estimated_delivery_price` are returned for derivatives only; spot tickers do not include them. If one side of the book is empty, the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+	//
 	// **Note:** `stats.volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late. Trades with delayed publication do not affect `last_price` or the 24-hour `high`, `low` and `price_change`. `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). For spot instruments routed to Coinbase Exchange, `volume_notional`, `volume_usd` and their `_realtime`/`_delayed` breakdowns are omitted from `stats`.
 	//
 	// **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+	//
+	// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format, is not found (`instrument not found`), or refers to an archived instrument (`instrument is not active`).
 	//
 	// **📖 Related Articles:**
 	// - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
@@ -44517,6 +45513,47 @@ func (r PrivateGetAffiliateProgramInfoResponse2) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r PrivateGetAffiliateProgramInfoResponse2) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PrivateGetBlockRfqAccountQuoteLimitsResponse2 struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *PrivateGetBlockRfqAccountQuoteLimitsResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PrivateGetBlockRfqAccountQuoteLimitsResponse2) GetJSON200() *PrivateGetBlockRfqAccountQuoteLimitsResponse {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r PrivateGetBlockRfqAccountQuoteLimitsResponse2) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PrivateGetBlockRfqAccountQuoteLimitsResponse2) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PrivateGetBlockRfqAccountQuoteLimitsResponse2) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PrivateGetBlockRfqAccountQuoteLimitsResponse2) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -47456,6 +48493,47 @@ func (r PrivateSetAnnouncementAsReadResponse) ContentType() string {
 	return ""
 }
 
+type PrivateSetBlockRfqAccountQuoteLimitsResponse2 struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *PrivateSetBlockRfqAccountQuoteLimitsResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PrivateSetBlockRfqAccountQuoteLimitsResponse2) GetJSON200() *PrivateSetBlockRfqAccountQuoteLimitsResponse {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r PrivateSetBlockRfqAccountQuoteLimitsResponse2) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PrivateSetBlockRfqAccountQuoteLimitsResponse2) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PrivateSetBlockRfqAccountQuoteLimitsResponse2) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PrivateSetBlockRfqAccountQuoteLimitsResponse2) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type PrivateSetClearanceOriginatorResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -49397,88 +50475,6 @@ func (r PublicGetInstrumentsResponse2) ContentType() string {
 	return ""
 }
 
-type PublicGetLastSettlementsByCurrencyResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *PublicSettlementResponse
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r PublicGetLastSettlementsByCurrencyResponse) GetJSON200() *PublicSettlementResponse {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r PublicGetLastSettlementsByCurrencyResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r PublicGetLastSettlementsByCurrencyResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r PublicGetLastSettlementsByCurrencyResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r PublicGetLastSettlementsByCurrencyResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-type PublicGetLastSettlementsByInstrumentResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *PublicSettlementResponse
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r PublicGetLastSettlementsByInstrumentResponse) GetJSON200() *PublicSettlementResponse {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r PublicGetLastSettlementsByInstrumentResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r PublicGetLastSettlementsByInstrumentResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r PublicGetLastSettlementsByInstrumentResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r PublicGetLastSettlementsByInstrumentResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
 type PublicGetLastTradesByCurrencyResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -50367,6 +51363,14 @@ func (c *ClientWithResponses) PrivateAddBlockRfqQuoteWithResponse(ctx context.Co
 //
 // Adds a new address to the address book. The address book allows you to store addresses for withdrawals, along with beneficiary information for compliance purposes.
 //
+// A newly added `withdrawal` or `transfer` address is not usable immediately: it has `status` `waiting` until `waiting_timestamp`, and `private/withdraw` and `private/submit_transfer_to_user` reject it with `-32602` (`address is not usable yet`) in the meantime.
+//
+// **Legacy wallet type**
+//
+// - `currency`, `type`, `address` and `label` are required. Only the main account can add `withdrawal` and `transfer` addresses; a subaccount can add only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - For XRP, an X-address that does not include a destination tag is rejected with `-32602` (`tag required`).
+// - Errors: `-32602` (`Address already exists`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, when account verification is required and the account is not verified, or , for `transfer` addresses , when transfers to other users are not enabled for the account.
+//
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
@@ -50376,6 +51380,8 @@ func (c *ClientWithResponses) PrivateAddBlockRfqQuoteWithResponse(ctx context.Co
 //   - `counterparty_id` , a CTN counterparty; `currency` is then omitted and the entry applies to all currencies.
 //
 // - `type` accepts only `withdrawal` and `transfer`.
+// - If `counterparty_id` is supplied, it takes precedence and `address`, `currency`, `network` and `tag` are ignored. An empty `tag` is treated as no tag.
+// - An entry that already exists is rejected with `-32602` (`Address already exists`). An on-chain address that fails validation is rejected with `-32602` (`invalid_address`); when validation is temporarily not possible the request fails with `13028` (`temporarily_unavailable`, `reason` `address_validation_unavailable`).
 // - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 // - `extra_currencies` is not supported.
 // - The response contains a Coinbase address book entry object, including the entry `id` which can be used instead of `address` in the other address book methods.
@@ -50708,7 +51714,11 @@ func (c *ClientWithResponses) PrivateCancelQuotesWithResponse(ctx context.Contex
 
 // PrivateCancelTransferByIdWithResponse performs a GET /private/cancel_transfer_by_id (the `PrivateCancelTransferById` operationId) request.
 //
-// Cancel a pending transfer by its ID. This method allows you to cancel a transfer that has not yet been processed. Once a transfer is processed, it cannot be cancelled.
+// Cancel a pending transfer by its ID. Only a transfer in state `prepared` (waiting for email confirmation) that was created by the calling account can be cancelled. A transfer in any other state, including one that is already `cancelled` or `confirmed`, cannot be cancelled: the request fails with `13009` (`unauthorized`).
+//
+// If no transfer with the given `id` exists for the account, the request fails with `13020` (`not_found`).
+//
+// When a wallet security key is enabled on the account, the method validates it: without `authorization_data` the call returns a security key challenge to be signed and repeated.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
@@ -50727,7 +51737,22 @@ func (c *ClientWithResponses) PrivateCancelTransferByIdWithResponse(ctx context.
 
 // PrivateCancelWithdrawalWithResponse performs a GET /private/cancel_withdrawal (the `PrivateCancelWithdrawal` operationId) request.
 //
-// Cancels a pending withdrawal request. This method allows you to cancel a withdrawal that has not yet been processed. Once a withdrawal is processed, it cannot be cancelled.
+// Cancels a withdrawal request that has not yet been sent to the network. Once a withdrawal has been processed, it cannot be cancelled.
+//
+// **Legacy wallet type**
+//
+// - `id` is the positive integer id of the withdrawal.
+// - A withdrawal can be cancelled in the states `unconfirmed` and `confirmed` (the account owner can also cancel a withdrawal in the state `waiting_for_admin`, i.e. waiting for admin approval); the withdrawn amount is returned to the account balance if it had already been reserved.
+// - Cancelling an already cancelled withdrawal succeeds and returns the cancelled withdrawal again.
+// - A withdrawal in any other state (for example `completed`, `rejected` or `interrupted`) cannot be cancelled and the request fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+//
+// **Coinbase wallet type**
+//
+// - `id` is the string (UUID7) id of the Coinbase withdrawal, as returned by `private/withdraw` or `private/get_withdrawals`; a numeric id is rejected with `-32602`.
+// - Only withdrawals in the states `prepared` and `awaiting_second_email` (waiting for email confirmation) can be cancelled. Any other state, including `cancelled`, fails with `11050` (`bad_request`, `Invalid state for withdrawal cancellation`).
+// - The response is a Coinbase withdrawal object instead of the legacy withdrawal object.
+//
+// If no withdrawal with the given `id` exists for the account, the request fails with `13020` (`not_found`).
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
@@ -50889,7 +51914,7 @@ func (c *ClientWithResponses) PrivateCoinbaseEstimateWithdrawalFeeWithResponse(c
 //
 // Creates a new API key with the specified scope and permissions. API keys are used for programmatic access to the Deribit API and can be restricted to specific operations and IP addresses.
 //
-// The response includes both the API key ID and the secret key. Store the secret securely as it will not be displayed again. You can view the API key details (without the secret) using the `list_api_keys` method.
+// The response includes the API key ID and `client_secret`. For symmetric keys, store the secret securely. For asymmetric keys, `client_secret` contains a public-key fingerprint rather than a secret. See `private/list_api_keys` for the rules that determine when `client_secret` is included in a list response.
 //
 // **Note:** The new API key cannot be granted higher scopes than the API key used for authentication. Attempting to assign a scope that exceeds the authenticating key's permissions will result in an error.
 //
@@ -50961,6 +51986,11 @@ func (c *ClientWithResponses) PrivateCreateComboWithResponse(ctx context.Context
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field; a network that is not configured for the currency is rejected. An optional `label` can be provided, defaulting to `"deposit address"`. This method is available to institutional Coinbase accounts only.
+//
+// **Errors**
+//
+// - Legacy wallet type: `11093` (`max_addr_count_exceeded`) when no further address can be generated for the currency; `11095` (`disabled_deposit_address_creation`) when address creation is disabled, with `reason` `unverified` when the account is not yet verified; `13904` (`security_key_setup_required`) when mandatory TFA applies to the account and no security key is configured for it.
+// - Coinbase wallet type: `11050` (`bad_request`, `not_coinbase_insto_user`) for accounts that are not institutional; `-32602` (`network not supported for this currency`) for an unknown `network`; `13028` (`temporarily_unavailable`, `reason` `coinbase_deposit_address_creation_failed`) when the address could not be created.
 //
 // **Note:**
 //
@@ -51394,7 +52424,9 @@ func (c *ClientWithResponses) PrivateGetAddressBeneficiaryWithResponse(ctx conte
 
 // PrivateGetAddressBookWithResponse performs a GET /private/get_address_book (the `PrivateGetAddressBook` operationId) request.
 //
-// Retrieves the address book entries of the given type. Returns all saved addresses that can be used for withdrawals, along with their labels and beneficiary information if available.
+// Retrieves the address book entries of the given type. Returns all saved addresses of that type (for example addresses that can be used for withdrawals), along with their labels and beneficiary information if available.
+//
+// `status` is `waiting` while a newly added address is still in its security delay and cannot be used yet. `waiting_timestamp` is the time it becomes usable, in milliseconds since the Unix epoch. The field is `null` for Coinbase deposit addresses and omitted for other entries that are not waiting.
 //
 // **Coinbase wallet type**
 //
@@ -51434,6 +52466,39 @@ func (c *ClientWithResponses) PrivateGetAffiliateProgramInfoWithResponse(ctx con
 		return nil, err
 	}
 	return ParsePrivateGetAffiliateProgramInfoResponse2(rsp)
+}
+
+// PrivateGetBlockRfqAccountQuoteLimitsWithResponse performs a GET /private/get_block_rfq_account_quote_limits (the `PrivateGetBlockRfqAccountQuoteLimits` operationId) request.
+//
+// Returns Block RFQ maker quote limits configured for the account (or for a subaccount when `subaccount_id` is provided). Returns an empty array when no matching limits are configured.
+//
+// **Requirements**
+// - Uses the `account:read` scope (not `block_rfq:read`).
+// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+//
+// **Constraints**
+// - Omit `currency_pair`, `kind`, or `subaccount_id` to leave them unset; passing `null` is rejected.
+// - `kind` cannot be specified without `currency_pair`.
+// - Request filtering uses `kind`; response items return the field as `instrument_kind`.
+//
+// **Errors**
+// - `invalid_params` , `kind` is set without `currency_pair`, a parameter is unsupported or `null`, or `subaccount_id` is not allowed.
+//
+// To create, update, or remove limits, use [private/set_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-set_block_rfq_account_quote_limits).
+//
+// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+//
+// **Scope:** `account:read` (plus `mainaccount` when `subaccount_id` is provided)
+//
+// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fget_block_rfq_account_quote_limits)
+//
+// Returns a wrapper object for the known response body format(s).
+func (c *ClientWithResponses) PrivateGetBlockRfqAccountQuoteLimitsWithResponse(ctx context.Context, params *PrivateGetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*PrivateGetBlockRfqAccountQuoteLimitsResponse2, error) {
+	rsp, err := c.PrivateGetBlockRfqAccountQuoteLimits(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePrivateGetBlockRfqAccountQuoteLimitsResponse2(rsp)
 }
 
 // PrivateGetBlockRfqMakersWithResponse performs a GET /private/get_block_rfq_makers (the `PrivateGetBlockRfqMakers` operationId) request.
@@ -51709,9 +52774,11 @@ func (c *ClientWithResponses) PrivateGetCurrenciesWithResponse(ctx context.Conte
 //
 // Retrieve the current deposit address for the specified currency. Returns the most recently created or used deposit address for receiving funds.
 //
+// The result is `null` when the account has no deposit address for the currency yet; create one with `private/create_deposit_address`.
+//
 // **Coinbase wallet type**
 //
-// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only.
+// For Coinbase wallet type accounts the `network` parameter is required and selects the blockchain network of the deposit address. The networks available for each currency are returned by `public/get_currencies` in the `coinbase_networks` field. Returns `null` when no deposit address exists for the given currency and network. This method is available to institutional Coinbase accounts only; other accounts receive `11050` (`bad_request`, `not_coinbase_insto_user`). An unknown `network` fails with `-32602`.
 //
 // **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 //
@@ -51730,7 +52797,15 @@ func (c *ClientWithResponses) PrivateGetCurrentDepositAddressWithResponse(ctx co
 
 // PrivateGetDepositsWithResponse performs a GET /private/get_deposits (the `PrivateGetDeposits` operationId) request.
 //
-// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, confirmations, and other relevant details.
+// Retrieve the latest user deposits. Returns a list of deposit transactions with their status, amounts, addresses, and other relevant details, together with the total number of deposits available in `count`.
+//
+// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+//
+// A deposit rejected during compliance checks and returned to the sender is reported with `state` `refunded` and the `refund_transaction_id` of the refund.
+//
+// **Coinbase wallet type**
+//
+// The list contains the Coinbase deposits of the account (objects with a `uuid`) first, followed by the historical legacy deposits. `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase deposit objects.
 //
 // **📖 Related Article:** [Managing Deposits](https://docs.deribit.com/articles/managing-deposits-api)
 //
@@ -52383,7 +53458,9 @@ func (c *ClientWithResponses) PrivateGetTransactionLogWithResponse(ctx context.C
 
 // PrivateGetTransfersWithResponse performs a GET /private/get_transfers (the `PrivateGetTransfers` operationId) request.
 //
-// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details.
+// Retrieve the user's transfers list. Returns a list of internal transfers between accounts, subaccounts, or to other users, including their status, amounts, and other relevant details, together with the total number of transfers available in `count`.
+//
+// `currency` is required and must be a portfolio currency. Items are ordered newest first. For each transfer `direction` is `payment` when the account sent the funds and `income` when it received them.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
@@ -52555,7 +53632,13 @@ func (c *ClientWithResponses) PrivateGetUserTradesByOrderWithResponse(ctx contex
 
 // PrivateGetWithdrawalsWithResponse performs a GET /private/get_withdrawals (the `PrivateGetWithdrawals` operationId) request.
 //
-// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details.
+// Retrieve the latest user withdrawals. Returns a list of withdrawal requests with their status, amounts, addresses, and other relevant details, together with the total number of withdrawals available in `count`.
+//
+// `currency` is required. Legacy wallet type accounts can request wallet currencies only; Coinbase wallet type accounts can request any portfolio currency.
+//
+// **Coinbase wallet type**
+//
+// The list contains the Coinbase withdrawals of the account (objects with a string `id`, as returned by `private/withdraw`) first, followed by the historical legacy withdrawals (objects with an integer `id`). `count` is the total of both groups, and `offset` and `count` apply to this combined sequence. Items are ordered newest first within each group, but the two groups are not merged by timestamp. Fields that are not set are omitted from Coinbase withdrawal objects.
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
@@ -52612,11 +53695,11 @@ func (c *ClientWithResponses) PrivateListAddressBeneficiariesWithResponse(ctx co
 
 // PrivateListApiKeysWithResponse performs a GET /private/list_api_keys (the `PrivateListApiKeys` operationId) request.
 //
-// Retrieves a list of all API keys associated with the authenticated account. The response includes key details such as ID, name, scope, creation date, last usage, and status (enabled/disabled), but does not include the secret keys for security reasons.
+// Lists the API keys associated with the authenticated account, including their IDs, names, scopes, creation timestamps, and status.
 //
-// Use this method to review and manage your API keys, check their permissions, and monitor their usage.
+// **Secret visibility:** Access tokens with `account:read` do not receive `client_secret`. If you authenticate with an API key and your access token has `account:read_write`, the response includes `client_secret` only for listed keys whose `max_scope` does not exceed your allowed scope. For asymmetric keys, this field contains a public-key fingerprint, not the private key.
 //
-// **[TFA required](https://docs.deribit.com/articles/security-keys)**
+// **Two-factor authentication (TFA):** For password-token calls with `account:read_write`, this method returns secrets after any required [account security-key check](https://docs.deribit.com/articles/security-keys). The check applies when account TFA is configured. This method does not prompt for TFA when you authenticate with an API key.
 //
 // **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 //
@@ -52824,9 +53907,13 @@ func (c *ClientWithResponses) PrivateRemoveApiKeyWithResponse(ctx context.Contex
 //
 // Removes an entry from the address book. This method allows you to delete a saved address that is no longer needed.
 //
+// **Legacy wallet type**
+//
+// Only the main account can remove addresses; a subaccount receives `12100` (`transfer_not_allowed`). `address` is required.
+//
 // **Coinbase wallet type**
 //
-// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
+// For Coinbase wallet type accounts the required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address. If both `id` and `address` are supplied, `id` takes precedence. If no entry matches, the request fails with `13020` (`not_found`).
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
@@ -52890,7 +53977,7 @@ func (c *ClientWithResponses) PrivateRemoveSubaccountWithResponse(ctx context.Co
 //
 // Generates a new secret key for an existing API key while keeping the same key ID and other properties. This is useful if the secret has been compromised or needs to be rotated for security purposes.
 //
-// The old secret becomes invalid immediately, and the new secret is returned in the response. Store the new secret securely as it will not be displayed again. All applications using the old secret will need to be updated with the new secret.
+// The old secret becomes invalid immediately, and the response includes the new secret. Store it securely and update any applications that used the old secret. See `private/list_api_keys` for the rules that determine when the secret is included in a list response.
 //
 // **📖 Related Article:** [Creating new API key on Deribit](https://docs.deribit.com/articles/creating-api-key)
 //
@@ -53014,6 +54101,42 @@ func (c *ClientWithResponses) PrivateSetAnnouncementAsReadWithResponse(ctx conte
 		return nil, err
 	}
 	return ParsePrivateSetAnnouncementAsReadResponse(rsp)
+}
+
+// PrivateSetBlockRfqAccountQuoteLimitsWithResponse performs a GET /private/set_block_rfq_account_quote_limits (the `PrivateSetBlockRfqAccountQuoteLimits` operationId) request.
+//
+// Sets, replaces, or removes Block RFQ maker quote limits for a `(currency_pair, kind)` entry on the account (or on a subaccount when `subaccount_id` is provided).
+//
+// This call replaces the full entry rather than merging with existing values. To remove an entry, set `allowed` to `true` and omit both `max_amount` and `max_spread`; the response is then an empty array (`[]`). Otherwise, the response is a single-element array containing the stored entry.
+//
+// **Requirements**
+// - Uses the `account:read_write` scope (not `block_rfq:read_write`).
+// - Passing `subaccount_id` requires the `mainaccount` scope and a non-removed, non-vault subaccount belonging to the same main account.
+//
+// **Constraints**
+// - Omit `max_amount` or `max_spread` to clear that limit; passing `null` is rejected.
+// - Request configuration uses `kind`; response items return the field as `instrument_kind`.
+// - For makers, limits are checked on `private/add_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread`), on `private/edit_block_rfq_quote` (`allowed`, `max_amount` including aggregated open quote amount in the same direction, and `max_spread` when legs change), and at trade execution (`allowed` and `max_spread`).
+//
+// **Errors**
+// - `invalid_params` , missing required parameter, unsupported `currency_pair` or `kind`, out-of-range or `null` limit value, or `subaccount_id` not allowed.
+// - When a maker quote later violates a configured limit, the quote or execution request fails with `account_quote_limit_crossed`.
+//
+// To inspect existing limits, use [private/get_block_rfq_account_quote_limits](https://docs.deribit.com/api-reference/block-rfq/private-get_block_rfq_account_quote_limits).
+//
+// **📖 Related Article:** [Deribit Block RFQ API walkthrough](https://docs.deribit.com/articles/block-rfq-api-walkthrough)
+//
+// **Scope:** `account:read_write` (plus `mainaccount` when `subaccount_id` is provided)
+//
+// [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fset_block_rfq_account_quote_limits)
+//
+// Returns a wrapper object for the known response body format(s).
+func (c *ClientWithResponses) PrivateSetBlockRfqAccountQuoteLimitsWithResponse(ctx context.Context, params *PrivateSetBlockRfqAccountQuoteLimitsParams, reqEditors ...RequestEditorFn) (*PrivateSetBlockRfqAccountQuoteLimitsResponse2, error) {
+	rsp, err := c.PrivateSetBlockRfqAccountQuoteLimits(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePrivateSetBlockRfqAccountQuoteLimitsResponse2(rsp)
 }
 
 // PrivateSetClearanceOriginatorWithResponse performs a GET /private/set_clearance_originator (the `PrivateSetClearanceOriginator` operationId) request.
@@ -53256,9 +54379,26 @@ func (c *ClientWithResponses) PrivateSimulatePortfolioWithResponse(ctx context.C
 //
 // Transfer funds between two subaccounts or between a subaccount and the main account.
 //
+// **Who can transfer where**
+//
+// - Without `source`, the funds are taken from the account that made the request.
+// - With `source` set to another account, the request must carry the `mainaccount` scope, and `source` must belong to the same main account. `source` can be a subaccount or the main account itself.
+// - Called with main account credentials, `source` can be the main account or any of its subaccounts, and `destination` any other of those accounts.
+// - Called with subaccount credentials, the only possible transfer is from that subaccount to its main account.
+//
+// **Constraints**
+//
+// - `source` and `destination` must belong to the same main account, must differ from each other, and must not be disabled subaccounts. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+// - When `nonce` is supplied and a transfer from the same `source` with that nonce already exists, that transfer is returned instead of creating a new one. The amount, currency and destination of the repeated request are not compared with the original.
+// - The response contains `source`, the id of the account the funds were taken from.
+//
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
-// **Scope:** `wallets:read_write`
+// **Scope:** `wallet:read_write`; `mainaccount` when `source` is a different account than the caller
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_between_subaccounts)
 //
@@ -53273,11 +54413,30 @@ func (c *ClientWithResponses) PrivateSubmitTransferBetweenSubaccountsWithRespons
 
 // PrivateSubmitTransferToSubaccountWithResponse performs a GET /private/submit_transfer_to_subaccount (the `PrivateSubmitTransferToSubaccount` operationId) request.
 //
-// Transfer funds from the main account to a subaccount.
+// Transfer funds from the account that made the request to another account of the same main account: a subaccount, or the main account itself.
+//
+// **Who can transfer where**
+//
+// - Called with main account credentials, the source is the main account and `destination` can be any of its subaccounts.
+// - Called with subaccount credentials, the source is that subaccount and the only possible `destination` is its main account.
+// - Use `private/submit_transfer_between_subaccounts` to move funds between two subaccounts, or to choose a `source` other than the calling account.
+//
+// **Constraints**
+//
+// - `destination` must belong to the same main account as the calling account, must not be the calling account itself, and must not be a disabled subaccount. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - Vault subaccounts can neither send nor receive transfers: the request fails with `14049` (`vault_subaccount_not_allowed`).
+// - If subaccount transfers are disabled for the account, the request fails with `13021` (`forbidden`).
+// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+// - A `destination` that no longer exists (for example a removed subaccount) fails with `-32602` (`invalid_destination`).
+// - For accounts connected through the Coinbase retail gateway, only transfers between the main account and an isolated-margin subaccount are allowed; any other transfer fails with `12100` (`transfer_not_allowed`).
+// - While an isolated-margin subaccount is in a transitional state (setup pending, returning funds, stranded insurance or migrating), transfers to or from it fail with `13008` (`request_failed`, reason `isolated_margin_transitional`).
+// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), and `-32602` for a non-positive amount or an amount with excess precision.
+// - The response contains `source`, the id of the account the funds were taken from.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
-// **Scope:** `wallets:read_write`
+// **Scope:** `wallet:read_write`
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fsubmit_transfer_to_subaccount)
 //
@@ -53293,6 +54452,22 @@ func (c *ClientWithResponses) PrivateSubmitTransferToSubaccountWithResponse(ctx 
 // PrivateSubmitTransferToUserWithResponse performs a GET /private/submit_transfer_to_user (the `PrivateSubmitTransferToUser` operationId) request.
 //
 // Transfer funds to another user. This method allows you to send funds from your main account to another Deribit user's account. The transfer is processed internally and does not require blockchain transactions.
+//
+// The destination must be an address of type `transfer` in your address book (see `private/add_to_address_book`) whose security delay has passed; any other value fails with `-32602` (`address not from address book` or `address is not usable yet`).
+//
+// **Confirmation**
+//
+// - If the destination address is trusted, the transfer is created in state `confirmed` (or `waiting_for_admin` when it needs manual approval).
+// - Otherwise the transfer is created in state `prepared` and a confirmation link is sent by email. It is executed once confirmed and can be cancelled before that with `private/cancel_transfer_by_id`.
+//
+// **Constraints**
+//
+// - Only the main account can transfer to another user; calling with a subaccount fails with `12100` (`transfer_not_allowed`). The same error is returned when transfers to other users are not enabled for the account or the currency.
+// - While a settlement of the transferred currency is running, the request fails with `10041` (`settlement_in_progress`).
+// - For a transfer that the backend classifies as a withdrawal, the request fails with `13022` (`withdrawals_disabled`) if withdrawals are disabled for the sending account.
+// - A `destination` that does not resolve to a valid recipient fails with `-32602` (`invalid_destination`).
+// - Under heavy load the request can fail with `10047` (`matching_engine_queue_full`) or `10050` (`lock_time_exceeded`); retry later.
+// - Other errors: `10009` (`not_enough_funds`), `11098` (`account_locked`), `13028` (`temporarily_unavailable`, `reason` `transfer_limit`), and `-32602` for a non-positive amount or an amount with excess precision.
 //
 // **📖 Related Article:** [Managing Transfers](https://docs.deribit.com/articles/managing-transfers-api)
 //
@@ -53436,13 +54611,20 @@ func (c *ClientWithResponses) PrivateUnsubscribeAllWithResponse(ctx context.Cont
 //
 // Updates beneficiary information for an address in the address book. This method allows you to add or modify beneficiary details required for compliance purposes when making withdrawals to certain addresses.
 //
+// **Legacy wallet type**
+//
+// - `address` and `label` are required in addition to `currency` and `type`; `label` is replaced by the supplied value.
+// - Only the main account can update `withdrawal` and `transfer` addresses; a subaccount can update only `deposit_source` entries. Otherwise the request fails with `12100` (`transfer_not_allowed`).
+// - Errors: `-32602` (`Address not found`, or invalid beneficiary information) and `13021` (`forbidden`) when the platform requires consent to share the data with 3rd parties and `agreed` is not `true`, or when account verification is required and the account is not verified.
+//
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the method behaves differently:
 //
 // - Required parameters are `currency` (portfolio currencies or `"all"`) and `type`, plus one of `address` or `id` (the entry identifier returned by `private/get_address_book`). Use `network` and `tag` together with `address` to disambiguate entries sharing the same address.
 // - `type` accepts only `withdrawal` and `transfer`.
-// - `label` is optional.
+// - `label` is optional and is limited to 50 bytes (longer values are rejected with `-32602`, `too long`). Beneficiary data is changed only when at least one travel rule field is supplied.
+// - If both `id` and `address` are supplied, `id` takes precedence. `network` and `tag` select among entries that share the same address, as in `private/withdraw`; `network` is required when the address exists on several networks. No match fails with `13020` (`not_found`).
 // - Travel rule data is provided with the fields `name`, `country`, `address`, `financial_institution`, `account`, `account_location`, `entity_type` (`organization` or `individual`), `wallet_type` (`exchange` or `self_hosted`) and `is_self` instead of the legacy `beneficiary_*`, `agreed` and `personal` fields.
 // - The response contains the updated Coinbase address book entry object instead of `"ok"`.
 //
@@ -53486,27 +54668,34 @@ func (c *ClientWithResponses) PrivateVerifyBlockTradeWithResponse(ctx context.Co
 //
 // Creates a new withdrawal request. This method allows you to withdraw funds from your account to an external address. The withdrawal can be configured with priority settings and must use an address from your address book.
 //
-// **Withdrawal Checks & Balance Updates**
+// **Legacy withdrawal checks**
 //
 // Withdrawal funds are checked twice: when a user requests a withdrawal and again when they confirm it via the email link. If available funds decrease between these steps, the withdrawal may be rejected.
 //
 // A withdrawal may also be rejected if the on-chain fee increases between the request and confirmation.
 //
-// The withdrawal amount is deducted only after all checks pass and the transaction is scheduled. The web-interface Withdrawal tab displays all withdrawals regardless of their status (pending, cancelled, rejected, or completed).
+// **Preconditions & errors**
+//
+// - **Address:** the destination must already be in the address book (`private/add_to_address_book`) and past its security delay. Otherwise the request fails with `-32602` (`address not from address book`, `address is not usable yet`, or , legacy wallet type , `address is awaiting admin confirmation`).
+// - **Settlement:** while a settlement or delivery of the withdrawn currency is running, the request fails with error `10041` (`settlement_in_progress`). Retry after the settlement has finished.
+// - **Other errors:** `10009` (`not_enough_funds`), `13022` (`withdrawals_disabled`), and `13028` (`temporarily_unavailable`) with a `reason` such as `withdrawal_limit` (the error data also carries the current `value` and `limit`). Legacy wallet type additionally returns `10052` (`withdrawal_address_risk_is_too_high`), `10053` (`withdrawal_address_info_required`) and `11098` (`account_locked`); Coinbase wallet type reports a locked account as `13028` with `reason` `account_locked`, and an unsupported currency as `-32602`.
+// - **Legacy wallet type , confirmation:** a withdrawal to an address that is not trusted is created in state `unconfirmed` and must be confirmed through the link sent by email (to both the primary and the secondary security email when a secondary email is configured). A withdrawal to a trusted address needs no email confirmation.
+// - **Legacy wallet type , idempotency:** when `nonce` is supplied and a withdrawal with the same nonce already exists, that withdrawal is returned instead of creating a new one. The amount, currency and address of the repeated request are not compared with the original.
 //
 // **Coinbase wallet type**
 //
 // For Coinbase wallet type accounts the method supports network selection and CTN (Coinbase Transfer Network) counterparties, and behaves differently:
 //
-// - Required parameters are `currency` (any portfolio currency) and `amount`, plus one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`).
-// - When `address` is an on-chain address, pass `network` (and `tag` when applicable) to identify the address book entry. For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
-// - `priority` and `nonce` are not supported. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
-// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`.
+// - Required parameters are `currency` (a portfolio currency that is currently supported and enabled for Coinbase withdrawals) and `amount`, plus at least one of `address` or `id` (the address book entry identifier returned by `private/get_address_book`). If both are given, `id` takes precedence and `address`, `network` and `tag` are ignored.
+// - When `address` is an on-chain address, `network` and `tag` are used only to select among address book entries that share the same address: `network` is required when the address exists on more than one network, and `tag` when it exists with more than one tag. If `tag` is omitted, the entry without a tag is preferred, but a single tagged entry is still selected. If no entry matches, the request fails with `13020` (`not_found`); if several still match, with `-32602` (`ambiguous address book entry`). For a CTN withdrawal, pass the CTN counterparty identifier of the entry as `address`.
+// - The address book entry must not be waiting for its security delay (`-32602`, `address is not usable yet`). A CTN withdrawal from an account that is not a legal-entity account fails with `13021` (`forbidden`, `ctn_withdrawal_requires_le_account`).
+// - `priority` and `nonce` are ignored. Use `private/coinbase/estimate_withdrawal_fee` to estimate the network fee.
+// - Subaccounts can withdraw only when enabled by the main account via `private/set_coinbase_subaccount_withdrawals_allowed`; otherwise the request fails with `13021` (`forbidden`). The `mainaccount` scope is not required.
 // - The response is a Coinbase withdrawal object instead of the legacy withdrawal object. Its `state` is one of `prepared`, `awaiting_second_email`, `unconfirmed`, `completed` or `cancelled`; withdrawals to an address that is not trusted start as `prepared` and require email confirmation, in which case `transfer_idem` is absent until the withdrawal is submitted to the custodian. Fields that are not set are omitted from the response.
 //
 // **📖 Related Article:** [Managing Withdrawals](https://docs.deribit.com/articles/managing-withdrawals-api)
 //
-// **Scope:** `wallet:read_write` and mainaccount
+// **Scope:** Legacy wallet type: `wallet:read_write` and mainaccount. Coinbase wallet type: `wallet:read_write`
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fprivate%2Fwithdraw)
 //
@@ -53722,6 +54911,12 @@ func (c *ClientWithResponses) PublicGetBlockRfqTradesWithResponse(ctx context.Co
 //
 // Results can be filtered by instrument kind (future, option, etc.). This method provides a quick overview of market activity across all instruments for a currency.
 //
+// **Selection:**
+// - Without `kind`, the selection is not limited to instruments with a visible order book, and spot instruments whose base or quote currency matches `currency` are included as well.
+// - With an explicit `kind`, only instruments with a visible order book (`open`, `settlement`, `locked`, `halted`) are returned.
+// - The result is always an array. Instruments without order book information are skipped, so it can be empty.
+// - Fields depend on the instrument kind: `open_interest` is returned for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields (`bid_price`, `ask_price`, `mid_price`, `last`, `low`, `high`) and `estimated_delivery_price` (for example on spot instruments) can be `null`.
+//
 // **Note:** For real-time updates, Deribit recommends using the WebSocket subscription to `ticker.{instrument_name}.{interval}` instead of polling this endpoint.
 //
 // **📖 Related Articles:**
@@ -53745,7 +54940,9 @@ func (c *ClientWithResponses) PublicGetBookSummaryByCurrencyWithResponse(ctx con
 //
 // **Note:** `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). `volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late.
 //
-// This method provides a quick overview of current market activity and liquidity for a single instrument.
+// This method provides a quick overview of current market activity and liquidity for a single instrument. The result is an array with a single element (empty if no order book information is available).
+//
+// The instrument must have a visible order book (`open`, `settlement`, `locked` or `halted`); otherwise the call fails with `-32602` (`Invalid params`, reason `instrument is not open`). Fields depend on the instrument kind in the same way as in `public/get_book_summary_by_currency`: `open_interest` for derivatives only, `current_funding` / `funding_8h` for perpetuals only, and `mark_iv`, `underlying_index`, `underlying_price`, `interest_rate` for options only. Price fields and `estimated_delivery_price` can be `null`.
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_book_summary_by_instrument)
 //
@@ -53999,7 +55196,11 @@ func (c *ClientWithResponses) PublicGetIndexChartDataWithResponse(ctx context.Co
 //
 // Retrieves the current index price value for a given index name. Index prices are used as reference prices for mark price calculations and settlement.
 //
-// Use `get_index_price_names` or `get_supported_index_names` to retrieve available index names.
+// `index_name` is required and must be written in lowercase, exactly as returned by `public/get_index_price_names` (for example `btc_usd`, `eth_usdc`). The accepted names are checked against the indexes configured on the server, so use `public/get_index_price_names` as the source of valid names; `public/get_supported_index_names` is built from supported currency pairs and may differ.
+//
+// The result contains `index_price` and `estimated_delivery_price`.
+//
+// **Errors:** `-32602` (`Invalid params`, reason `invalid index`) when `index_name` is not a currently supported index name, including names written in a different case (for example `BTC_USD`).
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_index_price)
 //
@@ -54037,7 +55238,7 @@ func (c *ClientWithResponses) PublicGetIndexPriceNamesWithResponse(ctx context.C
 //
 // `is_active` is true while the order book is visible (`open`, `settlement`, `locked`, or `halted`). It is not the same as tradable: only `state` `open` accepts new orders. After delivery the book becomes `delivered` (`is_active` false) and is later archivized.
 //
-// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Some USDC spot pairs that support margin loans also include `max_leverage`. Perpetuals still have `expiration_timestamp`.
+// Spot instruments omit `settlement_currency` and `settlement_period`. Spot routed to Coinbase Exchange also omit block-trade fields and include `is_cbe_routed` / `is_csr` (present only when `true`). Futures include `max_leverage` and `max_non_default_leverage`. Spot instruments include `max_leverage` only on margin-loan (cross) pairs: for USDC-quoted pairs with a borrowable base currency it is derived from the loan margin rate, and for other such pairs it is `1`. On all other spot instruments the field is omitted. Perpetuals still have `expiration_timestamp`.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -54054,9 +55255,9 @@ func (c *ClientWithResponses) PublicGetInstrumentWithResponse(ctx context.Contex
 
 // PublicGetInstrumentsWithResponse performs a GET /public/get_instruments (the `PublicGetInstruments` operationId) request.
 //
-// Retrieves trading instruments, filtered by `currency` and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
+// Retrieves trading instruments, filtered by optional `currency` (default `any`, i.e. every settlement currency) and optional `kind`. Responses are cached for about 1 minute and can be stale relative to live book state.
 //
-// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+// **Note - This method has distinct API rate limiting requirements:** Sustained rate: 1 request/second, with a burst of up to 50 requests, counted per client IP address. To avoid rate limits, Deribit recommends using either the REST requests for server-cached data or the WebSocket subscription to [instrument_state.{kind}.{currency}](https://docs.deribit.com/subscriptions/market-data/instrumentstatekindcurrency) for real-time updates. For more information, see [Rate Limits](https://docs.deribit.com/articles/rate-limits).
 //
 // With `expired=false` (default) the list is not limited to tradable books. It includes visible instruments (`open`, `settlement`, `locked`, `halted`) plus inactive non-combo instruments. Inactive combos are omitted; combo kinds (`future_combo`, `option_combo`) return only visible books. `is_active` can therefore be `false` on this default list. Only `state` `open` accepts new orders.
 //
@@ -54066,7 +55267,7 @@ func (c *ClientWithResponses) PublicGetInstrumentWithResponse(ctx context.Contex
 //
 // Spot matching is different. A spot's settlement field is the pair symbol (for example `BTC_USDC`), not `BTC` or `USDC`. When `expired=false` and `kind` is omitted/`any` for a specific currency, the response unions (1) derivatives with that settlement currency and (2) spots whose base or quote is that currency. `kind=spot` with a specific currency matches spots on either side of the pair. `expired=true` does not apply that extra spot union, so recently delivered spots are not returned under `currency=BTC`.
 //
-// Results are sorted with perpetuals first, then by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
+// Results are sorted with perpetuals and spots first, then dated instruments by expiration. Each instrument includes `underlying_type`. Spot routed to Coinbase Exchange includes `is_cbe_routed` / `is_csr`. Set `extended=true` for extra commission and (on futures) trading bandwidth/perpetual fields that `public/get_instrument` does not return.
 //
 // **📖 Related Articles:**
 // - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -54084,61 +55285,24 @@ func (c *ClientWithResponses) PublicGetInstrumentsWithResponse(ctx context.Conte
 	return ParsePublicGetInstrumentsResponse2(rsp)
 }
 
-// PublicGetLastSettlementsByCurrencyWithResponse performs a GET /public/get_last_settlements_by_currency (the `PublicGetLastSettlementsByCurrency` operationId) request.
-//
-// Retrieves historical settlement, delivery, and bankruptcy events from all instruments within a given currency.
-//
-// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-//
-// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-//
-// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This data is useful for analyzing historical contract settlements and understanding market events.
-//
-// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-//
-// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_currency)
-//
-// Returns a wrapper object for the known response body format(s).
-func (c *ClientWithResponses) PublicGetLastSettlementsByCurrencyWithResponse(ctx context.Context, params *PublicGetLastSettlementsByCurrencyParams, reqEditors ...RequestEditorFn) (*PublicGetLastSettlementsByCurrencyResponse, error) {
-	rsp, err := c.PublicGetLastSettlementsByCurrency(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParsePublicGetLastSettlementsByCurrencyResponse(rsp)
-}
-
-// PublicGetLastSettlementsByInstrumentWithResponse performs a GET /public/get_last_settlements_by_instrument (the `PublicGetLastSettlementsByInstrument` operationId) request.
-//
-// Retrieves historical settlement, delivery, and bankruptcy events for a specific instrument.
-//
-// **Temporarily disabled:** As a precautionary measure, this method is switched off for all connections, authenticated and unauthenticated. Requests over REST and WebSocket are rejected with the `method_switched_off_by_admin` error (code `13025`). To retrieve settlement, delivery and bankruptcy events that have affected your account, use [`private/get_settlement_history_by_instrument`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_instrument) or [`private/get_settlement_history_by_currency`](https://docs.deribit.com/api-reference/trading/private-get_settlement_history_by_currency) instead (scope `trade:read`).
-//
-// **Settlement vs. delivery:** Settlement is a daily event (at 08:00 UTC) for futures and perpetual positions that converts unrealized profit and loss into realized profit and loss. Option positions do not settle. Delivery is a one-time event that occurs when a futures or options contract expires , any remaining open position is closed at the delivery price. Delivery does not apply to perpetual or spot instruments. Both events take place at 08:00 UTC, which is why they are sometimes conflated.
-//
-// Results can be filtered by settlement type and timestamp. Use pagination parameters (`count` and `continuation`) to retrieve large settlement histories. This method is useful for tracking settlement history for a specific instrument.
-//
-// **Note on `profit_loss` and `session_profit_loss`:** Because this is a public endpoint, these fields are **platform-wide aggregates**, not per-account values. `profit_loss` is the sum of realized P&L of all position holders at the settlement price. `session_profit_loss` is the sum of each holder's total session P&L (realized + unrealized) across all participants.
-//
-// [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_settlements_by_instrument)
-//
-// Returns a wrapper object for the known response body format(s).
-func (c *ClientWithResponses) PublicGetLastSettlementsByInstrumentWithResponse(ctx context.Context, params *PublicGetLastSettlementsByInstrumentParams, reqEditors ...RequestEditorFn) (*PublicGetLastSettlementsByInstrumentResponse, error) {
-	rsp, err := c.PublicGetLastSettlementsByInstrument(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParsePublicGetLastSettlementsByInstrumentResponse(rsp)
-}
-
 // PublicGetLastTradesByCurrencyWithResponse performs a GET /public/get_last_trades_by_currency (the `PublicGetLastTradesByCurrency` operationId) request.
 //
 // Retrieves the latest trades that have occurred for instruments in a specific currency. Returns trade details including price, amount, direction, timestamp, and trade ID for all instruments in the currency.
 //
-// Results can be filtered by instrument kind and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+// Results can be filtered by instrument kind (and, for options, by `option_kind`) and trade ID range or timestamp range. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+//
+// **Constraints:**
+// - `start_id` and `start_timestamp` cannot be sent together, and neither can `end_id` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+// - Trade IDs must belong to the requested `currency` (for example `ETH-15` with `currency=ETH`); otherwise `-32602` (`wrong currency`).
+// - `option_kind` is accepted only together with `kind=option`.
+// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 //
 // **📖 Related Articles:**
 // - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
@@ -54159,17 +55323,22 @@ func (c *ClientWithResponses) PublicGetLastTradesByCurrencyWithResponse(ctx cont
 //
 // Retrieves the latest trades that have occurred for instruments in a specific currency within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 //
-// Results can be filtered by instrument kind. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Results can be filtered by instrument kind (and, for options, by `option_kind`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order.
+//
+// **Constraints:**
+// - `option_kind` is accepted only together with `kind=option`.
+// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` , and `any` is the default when `kind` is omitted. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
+// **Note:** For currencies with spot instruments routed to Coinbase Exchange, this call is not supported when `kind` is `spot` or `any` (error `11060`, `not_supported_for_coinbase_routed_spot`) , and `any` is the default when `kind` is omitted, so pass a derivative `kind` (for example `future` or `option`) to avoid it. A currency counts as routed when it is the base or the quote of a routed pair. Other kinds are unaffected. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history by instrument.
 //
 // **📖 Related Articles:**
 // - [Using the currency Parameter](https://docs.deribit.com/articles/currency-parameter)
 // - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
-//
-// **Scope:** `trade:read`
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_last_trades_by_currency_and_time)
 //
@@ -54186,11 +55355,18 @@ func (c *ClientWithResponses) PublicGetLastTradesByCurrencyAndTimeWithResponse(c
 //
 // Retrieves the latest trades that have occurred for a specific instrument. Returns trade details including price, amount, direction, timestamp, and trade ID.
 //
-// Results can be filtered by sequence number range or timestamp range. Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID).
+// Results can be filtered by sequence number range (`start_seq`, `end_seq`) or millisecond timestamp range (`start_timestamp`, `end_timestamp`). Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. Use `has_more` in the response to detect that more trades are available.
+//
+// **Constraints:**
+// - `start_seq` and `start_timestamp` cannot be sent together, and neither can `end_seq` and `end_timestamp` (`-32602`, reasons `start_bound_already_defined` / `end_bound_already_defined`). Only the same side of the range is checked.
+// - Timestamps and sequence numbers must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -54209,11 +55385,17 @@ func (c *ClientWithResponses) PublicGetLastTradesByInstrumentWithResponse(ctx co
 //
 // Retrieves the latest trades that have occurred for a specific instrument within a specified time range. Returns trade details including price, amount, direction, timestamp, and trade ID.
 //
-// Use the `count` parameter to limit the number of trades returned, and `sorting` to control the order (ascending or descending by trade ID). This method is useful for analyzing trading activity over specific time periods.
+// At least one of `start_timestamp` and `end_timestamp` is required; both can be sent together. Use the `count` parameter to limit the number of trades returned (default `10`, maximum `1000`), and `sorting` to control the order. This method is useful for analyzing trading activity over specific time periods.
+//
+// **Constraints:**
+// - Timestamps must be non-negative integers. `start_timestamp` cannot be in the future or later than `end_timestamp` (`-32602`, with the reason in `data.reason`).
+// - `count` above `1000` returns `-32602` (`value is too high`).
+// - If `end_timestamp` is older than the recent trade history kept by the server, the call succeeds with `trades: []` and `has_more: false`. An empty result therefore does not prove that no trades ever existed in that period.
+// - When `sorting` is omitted, results are ascending if a start bound is supplied and descending otherwise.
 //
 // **Note:** Block RFQ trades with delayed publication are returned only after their publication time (`block_delayed`). They keep their original `timestamp` and `trade_seq`, so results for a past time or sequence range can gain trades after publication.
 //
-// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
+// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported and fails with error `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product trades](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-trades) directly for full trade history.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -54249,9 +55431,15 @@ func (c *ClientWithResponses) PublicGetMarkPriceHistoryWithResponse(ctx context.
 //
 // Retrieves the order book (bids and asks) for a given instrument, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 //
-// The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000. The response includes price levels sorted by price (bids descending, asks ascending).
+// The order book depth can be controlled using the `depth` parameter (default `20`). Any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`): `depth=2` returns up to `5` levels per side and `depth=101` up to `1000`. The response includes price levels sorted by price (bids descending, asks ascending).
+//
+// If one side of the book is empty, its `bids` / `asks` array is empty and the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+//
+// **Server Caching:** Order book snapshots requested via JSON-RPC/REST are cached server-side for up to 1000ms. For real-time updates without caching delay, subscribe to the WebSocket book channel (`book.{instrument_name}.100ms` / `book.{instrument_name}.agg2` / `book.{instrument_name}.raw`, or grouped `book.{instrument_name}.{group}.{depth}.{interval}`, where WebSocket grouped `depth` accepts only `1`, `10`, or `20` , separate from REST `depth`).
 //
 // **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+//
+// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format or the instrument does not exist (`instrument not found`), when `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book)
 //
@@ -54268,9 +55456,11 @@ func (c *ClientWithResponses) PublicGetOrderBookWithResponse(ctx context.Context
 //
 // Retrieves the order book (bids and asks) for a given instrument ID, along with other market values such as best bid/ask prices, last trade price, mark price, and index price.
 //
-// This method is similar to `get_order_book` but uses instrument ID instead of instrument name. The order book depth can be controlled using the `depth` parameter, which accepts values from 1 to 10000.
+// This method is similar to `public/get_order_book` but uses instrument ID instead of instrument name. The `depth` parameter works the same way: default `20`, any positive integer up to `10000` is accepted and rounded **up** to the nearest supported level (`1`, `5`, `10`, `20`, `50`, `100`, `1000`, `10000`). The response is cached server-side for up to 1000ms. If one side of the book is empty, its array is empty and the matching `best_*_price` / `best_*_amount` fields are `0` (not `null`).
 //
 // **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+//
+// **Errors:** `13020` (`not_found`, with `data.object` = `instrument_id` and `data.key` = the requested ID) when no instrument has the given ID; `-32602` (`Invalid params`) when `instrument_id` or `depth` is not a positive integer, or when `depth` is above `10000` (`value is too high`).
 //
 // [Try in API console](https://test.deribit.com/api_console?method=%2Fpublic%2Fget_order_book_by_instrument_id)
 //
@@ -54342,11 +55532,18 @@ func (c *ClientWithResponses) PublicGetTradeVolumesWithResponse(ctx context.Cont
 //
 // Retrieves publicly available market data formatted for generating TradingView-compatible candle charts. The data includes open, high, low, close (OHLC) prices and volume for specified time intervals.
 //
-// Use the `chart_resolution` parameter to specify the candle interval (e.g., 1m, 5m, 1h, 1d). This method provides the standard format used by TradingView and other charting platforms.
+// Use the `resolution` parameter to specify the candle interval: a number of minutes (`1`, `3`, `5`, `10`, `15`, `30`, `60`, `120`, `180`, `360`, `720`) or `1D` for daily candles. This method provides the standard format used by TradingView and other charting platforms.
+//
+// **Behavior:**
+// - `instrument_name`, `start_timestamp`, `end_timestamp` and `resolution` are all required. Timestamps must be integers (milliseconds since the UNIX epoch).
+// - A positive number of minutes that is not in the supported list fails with `-32602` (`unsupported resolution`). A value that does not start with a positive number (for example `abc` or `0`) falls back to `30` minutes. Only the leading number is read, so `1h` or `5m` are treated as `1` and `5` minutes and `1d` as `1` minute; use exactly `1D` (or `D`) for daily candles.
+// - If the requested range spans more than 5000 candles (the default limit) of the chosen resolution, the start of the range is moved forward so that the latest candles ending at `end_timestamp` are returned. Start and end are also rounded to candle boundaries, so the number of returned candles is not guaranteed to be exactly 5000.
+// - When there are no candles for the range, the call succeeds with `status` set to `no_data` and empty `ticks`, `volume`, `cost`, `open`, `close`, `high` and `low` arrays.
+// - Results are cached on the server for about 15 seconds. If the chart search times out, the call fails with `13028` (`temporarily_unavailable`); retry later.
 //
 // **Note:** Block Trades and Block RFQ trades are not included in chart prices or volume.
 //
-// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
+// **Note:** For spot instruments routed to Coinbase Exchange, this call is not supported. The call fails with `11060` (`not_supported_for_coinbase_routed_spot`). Use [Get product candles](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) instead.
 //
 // **📖 Related Article:** [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
 //
@@ -54488,9 +55685,13 @@ func (c *ClientWithResponses) PublicTestWithResponse(ctx context.Context, params
 //
 // This is a lightweight method for getting current market data for a single instrument. For real-time updates, consider using WebSocket subscriptions to ticker channels.
 //
+// `open_interest` and `estimated_delivery_price` are returned for derivatives only; spot tickers do not include them. If one side of the book is empty, the matching `best_*_price` and `best_*_amount` fields are `0` (not `null`).
+//
 // **Note:** `stats.volume` equals `volume_realtime` plus `volume_delayed`; `volume_delayed` covers Block RFQ trades with delayed publication and is reported 8 hours late. Trades with delayed publication do not affect `last_price` or the 24-hour `high`, `low` and `price_change`. `open_interest` is always reported with an 8-hour delay, regardless of trade type (on-screen, Block Trade or Block RFQ). For spot instruments routed to Coinbase Exchange, `volume_notional`, `volume_usd` and their `_realtime`/`_delayed` breakdowns are omitted from `stats`.
 //
 // **Rate limit:** `public/ticker`, `public/get_order_book` and `public/get_order_book_by_instrument_id` share one rate limit of 1 request per second, with a burst of 5 requests, across all three methods combined. Authenticated requests are counted per sub-account, and non-authenticated requests per IP address. This limit applies in addition to the default non-matching engine limit. Requests over the limit fail with `too_many_requests` (code `10028`). For real-time data, subscribe to `ticker.{instrument_name}.{interval}` or `book.{instrument_name}.{interval}` instead of polling. See [Rate Limits](https://docs.deribit.com/articles/rate-limits).
+//
+// **Errors:** `-32602` (`Invalid params`) when `instrument_name` has a wrong format, is not found (`instrument not found`), or refers to an archived instrument (`instrument is not active`).
 //
 // **📖 Related Articles:**
 // - [Spot Trading: Deribit and Coinbase-Routed Instruments](https://docs.deribit.com/articles/spot-trading-venues)
@@ -55779,6 +56980,32 @@ func ParsePrivateGetAffiliateProgramInfoResponse2(rsp *http.Response) (*PrivateG
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest PrivateGetAffiliateProgramInfoResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePrivateGetBlockRfqAccountQuoteLimitsResponse2 parses an HTTP response from a PrivateGetBlockRfqAccountQuoteLimitsWithResponse call
+func ParsePrivateGetBlockRfqAccountQuoteLimitsResponse2(rsp *http.Response) (*PrivateGetBlockRfqAccountQuoteLimitsResponse2, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PrivateGetBlockRfqAccountQuoteLimitsResponse2{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PrivateGetBlockRfqAccountQuoteLimitsResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -57669,6 +58896,32 @@ func ParsePrivateSetAnnouncementAsReadResponse(rsp *http.Response) (*PrivateSetA
 	return response, nil
 }
 
+// ParsePrivateSetBlockRfqAccountQuoteLimitsResponse2 parses an HTTP response from a PrivateSetBlockRfqAccountQuoteLimitsWithResponse call
+func ParsePrivateSetBlockRfqAccountQuoteLimitsResponse2(rsp *http.Response) (*PrivateSetBlockRfqAccountQuoteLimitsResponse2, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PrivateSetBlockRfqAccountQuoteLimitsResponse2{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PrivateSetBlockRfqAccountQuoteLimitsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParsePrivateSetClearanceOriginatorResponse parses an HTTP response from a PrivateSetClearanceOriginatorWithResponse call
 func ParsePrivateSetClearanceOriginatorResponse(rsp *http.Response) (*PrivateSetClearanceOriginatorResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -58895,58 +60148,6 @@ func ParsePublicGetInstrumentsResponse2(rsp *http.Response) (*PublicGetInstrumen
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest PublicGetInstrumentsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParsePublicGetLastSettlementsByCurrencyResponse parses an HTTP response from a PublicGetLastSettlementsByCurrencyWithResponse call
-func ParsePublicGetLastSettlementsByCurrencyResponse(rsp *http.Response) (*PublicGetLastSettlementsByCurrencyResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &PublicGetLastSettlementsByCurrencyResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest PublicSettlementResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParsePublicGetLastSettlementsByInstrumentResponse parses an HTTP response from a PublicGetLastSettlementsByInstrumentWithResponse call
-func ParsePublicGetLastSettlementsByInstrumentResponse(rsp *http.Response) (*PublicGetLastSettlementsByInstrumentResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &PublicGetLastSettlementsByInstrumentResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest PublicSettlementResponse
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}

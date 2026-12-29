@@ -2375,7 +2375,7 @@ type TickerInstrumentNameIntervalSubscriptionMessagePayloadParamsData struct {
 	State TickerInstrumentNameIntervalSubscriptionMessagePayloadParamsDataState `json:"state"`
 	Stats TickerInstrumentNameIntervalSubscriptionMessagePayloadParamsDataStats `json:"stats"`
 	// The total amount of outstanding contracts in the corresponding amount units. For perpetual and inverse futures the amount is in USD units. For options and linear futures it is the underlying base currency coin. Always reported with an 8-hour delay, i.e. the open interest as of 8 hours ago, regardless of trade type (on-screen, Block Trade or Block RFQ).
-	OpenInterest float64 `json:"open_interest"`
+	OpenInterest *float64 `json:"open_interest,omitempty"`
 	// The current best bid price, `0` if the bid side is empty
 	BestBidPrice *float64 `json:"best_bid_price"`
 	// It represents the requested order size of all best bids
@@ -2456,7 +2456,7 @@ type TickerInstrumentNameIntervalSubscriptionMessagePayloadParamsData struct {
 	// Optional (not added for spot). The settlement price for the instrument. Only when `state = open`
 	SettlementPrice *float64 `json:"settlement_price,omitempty"`
 	// Estimated delivery price for the market. For more details, see Contract Specification > General Documentation > Expiration Price
-	EstimatedDeliveryPrice float64 `json:"estimated_delivery_price"`
+	EstimatedDeliveryPrice *float64 `json:"estimated_delivery_price,omitempty"`
 	// Whether the mark price has breached the anchor price band. Only present for RWA perpetual instruments when an anchor price is active.
 	IsAnchorBreached *bool `json:"is_anchor_breached,omitempty"`
 	// The lower bound of the anchor price band, computed as `anchor_price * (1 - bandwidth)`. Only present for RWA perpetual instruments when an anchor price and bandwidth are defined.
@@ -2473,7 +2473,7 @@ func (v *TickerInstrumentNameIntervalSubscriptionMessagePayloadParamsData) Unmar
 		return err
 	}
 
-	if err := asyncapirt.RequireKeys("TickerInstrumentNameIntervalSubscriptionMessagePayloadParamsData", members, "instrument_name", "timestamp", "state", "stats", "open_interest", "best_bid_price", "best_bid_amount", "best_ask_price", "best_ask_amount", "index_price", "min_price", "max_price", "mark_price", "last_price", "estimated_delivery_price"); err != nil {
+	if err := asyncapirt.RequireKeys("TickerInstrumentNameIntervalSubscriptionMessagePayloadParamsData", members, "instrument_name", "timestamp", "state", "stats", "best_bid_price", "best_bid_amount", "best_ask_price", "best_ask_amount", "index_price", "min_price", "max_price", "mark_price", "last_price"); err != nil {
 		return err
 	}
 
@@ -11093,8 +11093,8 @@ type InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsData struct {
 	// The time when the instrument was first created (milliseconds since the UNIX epoch).
 	CreationTimestamp int64 `json:"creation_timestamp"`
 	// Specifies minimal price change and, as follows, the number of decimal places for instrument prices.
-	TickSize      float64                                                                          `json:"tick_size"`
-	TickSizeSteps *InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps `json:"tick_size_steps,omitempty"`
+	TickSize      float64                                                                               `json:"tick_size"`
+	TickSizeSteps []InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem `json:"tick_size_steps,omitempty"`
 	// The time when the instrument will expire (milliseconds since the UNIX epoch). Present for perpetuals as well (a far-future timestamp); do not treat a non-zero value as proof the instrument is dated.
 	ExpirationTimestamp int64 `json:"expiration_timestamp"`
 	// The strike value (only for options).
@@ -11208,8 +11208,10 @@ func (v InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsData) Vali
 		}
 	}
 	if v.TickSizeSteps != nil {
-		if err := (*v.TickSizeSteps).Validate(); err != nil {
-			return ctxerrors.Wrap(err, "tick_size_steps")
+		for i0, item0 := range v.TickSizeSteps {
+			if err := item0.Validate(); err != nil {
+				return ctxerrors.Wrap(err, fmt.Sprintf("%s[%d]", "tick_size_steps", i0))
+			}
 		}
 	}
 	if v.OptionType != nil {
@@ -11282,34 +11284,34 @@ func (v InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataSettle
 	return asyncapirt.Invalid("InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataSettlementPeriod", fmt.Sprintf("unknown value %v", v))
 }
 
-type InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps struct {
+type InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem struct {
 	// The price from which the increased tick size applies
 	AbovePrice *float64 `json:"above_price,omitempty"`
 	// Tick size to be used above the price. It must be multiple of the minimum tick size.
 	TickSize *float64 `json:"tick_size,omitempty"`
 }
 
-// UnmarshalJSON decodes InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps strictly. Required properties must be
+// UnmarshalJSON decodes InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem strictly. Required properties must be
 // present and the decoded value must pass Validate.
-func (v *InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps) UnmarshalJSON(data []byte) error {
-	if _, err := asyncapirt.DecodeObject(data, "InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps"); err != nil {
+func (v *InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem) UnmarshalJSON(data []byte) error {
+	if _, err := asyncapirt.DecodeObject(data, "InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem"); err != nil {
 		return err
 	}
 
-	type plain InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps
+	type plain InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem
 
 	var decoded plain
 	if err := json.Unmarshal(data, &decoded); err != nil {
-		return asyncapirt.DecodeError("InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps", err)
+		return asyncapirt.DecodeError("InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem", err)
 	}
 
-	*v = InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps(decoded)
+	*v = InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem(decoded)
 
 	return v.Validate()
 }
 
-// Validate checks the constraints the schema declares for InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps.
-func (v InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeSteps) Validate() error {
+// Validate checks the constraints the schema declares for InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem.
+func (v InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem) Validate() error {
 
 	return nil
 }
@@ -12035,7 +12037,7 @@ type UserOrdersInstrumentNameRawSubscriptionMessagePayloadParamsData struct {
 	Triggered *bool `json:"triggered,omitempty"`
 	// Trigger type (only for trigger orders). Allowed values: `"index_price"`, `"mark_price"`, `"last_price"`.
 	Trigger *UserOrdersInstrumentNameRawSubscriptionMessagePayloadParamsDataTrigger `json:"trigger,omitempty"`
-	// Trigger price (Only for future trigger orders)
+	// Trigger price (Only for trigger orders)
 	TriggerPrice *float64 `json:"trigger_price,omitempty"`
 	// The maximum deviation from the price peak beyond which the order will be triggered (Only for trailing trigger orders)
 	TriggerOffset *float64 `json:"trigger_offset,omitempty"`
@@ -12747,7 +12749,7 @@ type UserOrdersInstrumentNameIntervalSubscriptionMessagePayloadParamsDataItem st
 	Triggered *bool `json:"triggered,omitempty"`
 	// Trigger type (only for trigger orders). Allowed values: `"index_price"`, `"mark_price"`, `"last_price"`.
 	Trigger *UserOrdersInstrumentNameIntervalSubscriptionMessagePayloadParamsDataItemTrigger `json:"trigger,omitempty"`
-	// Trigger price (Only for future trigger orders)
+	// Trigger price (Only for trigger orders)
 	TriggerPrice *float64 `json:"trigger_price,omitempty"`
 	// The maximum deviation from the price peak beyond which the order will be triggered (Only for trailing trigger orders)
 	TriggerOffset *float64 `json:"trigger_offset,omitempty"`
@@ -13456,7 +13458,7 @@ type UserOrdersKindCurrencyRawSubscriptionMessagePayloadParamsData struct {
 	Triggered *bool `json:"triggered,omitempty"`
 	// Trigger type (only for trigger orders). Allowed values: `"index_price"`, `"mark_price"`, `"last_price"`.
 	Trigger *UserOrdersKindCurrencyRawSubscriptionMessagePayloadParamsDataTrigger `json:"trigger,omitempty"`
-	// Trigger price (Only for future trigger orders)
+	// Trigger price (Only for trigger orders)
 	TriggerPrice *float64 `json:"trigger_price,omitempty"`
 	// The maximum deviation from the price peak beyond which the order will be triggered (Only for trailing trigger orders)
 	TriggerOffset *float64 `json:"trigger_offset,omitempty"`
@@ -14168,7 +14170,7 @@ type UserOrdersKindCurrencyIntervalSubscriptionMessagePayloadParamsDataItem stru
 	Triggered *bool `json:"triggered,omitempty"`
 	// Trigger type (only for trigger orders). Allowed values: `"index_price"`, `"mark_price"`, `"last_price"`.
 	Trigger *UserOrdersKindCurrencyIntervalSubscriptionMessagePayloadParamsDataItemTrigger `json:"trigger,omitempty"`
-	// Trigger price (Only for future trigger orders)
+	// Trigger price (Only for trigger orders)
 	TriggerPrice *float64 `json:"trigger_price,omitempty"`
 	// The maximum deviation from the price peak beyond which the order will be triggered (Only for trailing trigger orders)
 	TriggerOffset *float64 `json:"trigger_offset,omitempty"`
@@ -15361,7 +15363,7 @@ type UserChangesInstrumentNameIntervalSubscriptionMessagePayloadParamsDataOrders
 	Triggered *bool `json:"triggered,omitempty"`
 	// Trigger type (only for trigger orders). Allowed values: `"index_price"`, `"mark_price"`, `"last_price"`.
 	Trigger *UserChangesInstrumentNameIntervalSubscriptionMessagePayloadParamsDataOrdersItemTrigger `json:"trigger,omitempty"`
-	// Trigger price (Only for future trigger orders)
+	// Trigger price (Only for trigger orders)
 	TriggerPrice *float64 `json:"trigger_price,omitempty"`
 	// The maximum deviation from the price peak beyond which the order will be triggered (Only for trailing trigger orders)
 	TriggerOffset *float64 `json:"trigger_offset,omitempty"`
@@ -16684,7 +16686,7 @@ type UserChangesKindCurrencyIntervalSubscriptionMessagePayloadParamsDataOrdersIt
 	Triggered *bool `json:"triggered,omitempty"`
 	// Trigger type (only for trigger orders). Allowed values: `"index_price"`, `"mark_price"`, `"last_price"`.
 	Trigger *UserChangesKindCurrencyIntervalSubscriptionMessagePayloadParamsDataOrdersItemTrigger `json:"trigger,omitempty"`
-	// Trigger price (Only for future trigger orders)
+	// Trigger price (Only for trigger orders)
 	TriggerPrice *float64 `json:"trigger_price,omitempty"`
 	// The maximum deviation from the price peak beyond which the order will be triggered (Only for trailing trigger orders)
 	TriggerOffset *float64 `json:"trigger_offset,omitempty"`

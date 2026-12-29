@@ -35,7 +35,8 @@ log() {
 # shellcheck disable=SC2016 # jq variables are not shell expansions
 jq '
   # Published examples show arrays where these schemas declare one object.
-  .components.schemas.instrument.properties.tick_size_steps |= {type:"array",items:.}
+  .components.schemas.instrument.properties.tick_size_steps |=
+      (if .type == "array" then . else {type:"array",items:.} end)
   | .components.schemas.PrivatePositionMoveResponse.properties.result |= {type:"array",items:.}
   # Volatility history rows are [timestamp, volatility] numeric pairs.
   | .components.schemas.PublicGetHistoricalVolatilityResponse.properties.result.items = {

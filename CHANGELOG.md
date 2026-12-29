@@ -2,6 +2,21 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.7.0, 2026-12-29
+
+- Breaking: removed `PublicGetLastSettlementsByCurrency` and `PublicGetLastSettlementsByInstrument` from `Client`, `ClientInterface`, `ClientWithResponses` and `ClientWithResponsesInterface`, with their `WithResponse` variants, request builders, `Parse...Response` functions, and the `Params` and `Response` types. Use the private settlement history methods instead.
+- Breaking: removed `PublicSettlement`, `PublicSettlementResponse`, `PublicSettlementResponseJsonrpc` and `PublicSettlementResponseJsonrpcN20`.
+- Added `PrivateGetBlockRfqAccountQuoteLimits` and `PrivateSetBlockRfqAccountQuoteLimits` to `Client` and `ClientInterface`, and the `WithResponse` methods to `ClientWithResponses`, with the `BlockRfqAccountQuoteLimit` type and the matching params, request and response types.
+- Breaking: removed the enum types `PublicGetOrderBookParamsDepth` and `PublicGetOrderBookByInstrumentIdParamsDepth` with their constants and `Valid` methods.
+- Breaking: the `Resolution` field of `PublicGetTradingviewChartDataParams`, the `Currency` field of `PrivateGetAddressBookParams`, `PrivateRemoveFromAddressBookParams` and `PrivateUpdateInAddressBookParams`, and the `Id` field of `PrivateCancelWithdrawalParams` are now union types. The params structs are no longer comparable. `PublicGetTradingviewChartDataParamsResolution` is removed in favor of `PublicGetTradingviewChartDataParamsResolution0` and `PublicGetTradingviewChartDataParamsResolution1`.
+- Breaking: `Deposit` and `Withdrawal` no longer have their fields directly and are no longer comparable. `PrivateGetDepositsResponse_Result_Data_Item` and `PrivateGetWithdrawalsResponse_Result_Data_Item` are new union types with `AsDeposit` and `AsWithdrawal` methods.
+- Breaking: removed `CustodyNameCobo` and the fields `WithdrawalAddress`, `WithdrawalAddressChange` and `PendingWithdrawalAddres` of `CustodyAccount`.
+- Breaking: changed `PublicGetInstrumentsParams.Currency` to `*CurrencyWithAny`, `PrivateDepositAddressResponse.Result` to a pointer, and `PublicListApiKeysResponse.Result` from `[]ApiKey` to `[]ListedApiKey`.
+- Breaking: `EstimatedDeliveryPrice` and `OpenInterest` in `TickerNotification`, and `OpenInterest` in `TickerNotificationWithBidsAndAsks`, are now pointers. The same fields in the `ws` ticker payload changed from `float64` to `*float64`.
+- Added `OptionKind` to `PublicGetLastTradesByCurrencyParams` and `PublicGetLastTradesByCurrencyAndTimeParams`, and `ChangeId` and `EstimatedDeliveryPrice` to `TickerNotificationWithBidsAndAsks`.
+- Breaking in `ws`: `TickSizeSteps` in `InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsData` is now a slice of `InstrumentCreationKindCurrencySubscriptionMessagePayloadParamsDataTickSizeStepsItem`, and the old `...TickSizeSteps` type is removed.
+- Fixed `scripts/patch-spec.sh` to wrap `tick_size_steps` in an array only when the spec still declares a single object. `Instrument.TickSizeSteps` stays `*[]TickSizeStep`.
+
 ## v0.6.0, 2026-12-22
 
 - Breaking: removed the type `Settlement`. Use `UserSettlement` for private settlement history and `PublicSettlement` for public settlement results.
